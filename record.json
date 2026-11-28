@@ -1,9 +1,9 @@
 {
- "updated": "Nov 28, 2:45 PM ET",
+ "updated": "Nov 28, 4:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 629,
+  "won": 630,
   "lost": 62,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 753,
+   "won": 754,
    "lost": 94
   },
   {
@@ -38,15 +38,15 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 117,
-   "lost": 38,
+   "won": 131,
+   "lost": 46,
    "push": 0
   },
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 167,
-   "lost": 61,
+   "won": 168,
+   "lost": 62,
    "push": 0
   },
   {
@@ -73,6 +73,22 @@
  ],
  "calls": [
   {
+   "when": "Nov 28, 4:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 28, 3:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
    "when": "Nov 28, 2:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -97,11 +113,43 @@
    "result": "won"
   },
   {
+   "when": "Nov 28, 12:45 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "LSU −23.5 — NO",
+   "detail": "LSU @ Arkansas · at 71¢",
+   "result": "won"
+  },
+  {
    "when": "Nov 28, 12:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Northwestern −10.5 — NO",
+   "detail": "Illinois @ Northwestern · at 72¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 12:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Illinois −3.5 — NO",
+   "detail": "Illinois @ Northwestern · at 70¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 28, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Atlético @ Elche · at 65¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 5.5 goals — NO",
+   "detail": "Chicago @ Charlotte · at 85¢",
    "result": "won"
   },
   {
@@ -137,31 +185,7 @@
    "result": "won"
   },
   {
-   "when": "Nov 28, 10:15 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 4.5 goals — NO",
-   "detail": "Athletic @ Málaga · at 86¢",
-   "result": "lost"
-  },
-  {
    "when": "Nov 28, 10:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 10:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 2.5 goals — NO",
-   "detail": "Portsmouth @ Wrexham · at 61¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 8:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
@@ -175,33 +199,23 @@
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 84¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 27, 9:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 27, 9:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Utah −14.5 — YES",
-   "detail": "West Virginia @ Utah · at 76¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 27, 7:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Wisconsin −16.5 — NO",
-   "detail": "Minnesota @ Wisconsin · at 70¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Nov 28, 4:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Nov 28, 3:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
   {
    "when": "Nov 28, 2:45 PM ET",
    "emoji": "🐕",
@@ -224,11 +238,25 @@
    "detail": "called at 94¢"
   },
   {
+   "when": "Nov 28, 12:45 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "LSU −23.5 — NO",
+   "detail": "LSU @ Arkansas · at 71¢"
+  },
+  {
    "when": "Nov 28, 12:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢"
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Illinois −3.5 — NO",
+   "detail": "Illinois @ Northwestern · at 70¢"
+  },
+  {
+   "when": "Nov 28, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 5.5 goals — NO",
+   "detail": "Chicago @ Charlotte · at 85¢"
   },
   {
    "when": "Nov 28, 12:00 PM ET",
@@ -259,20 +287,6 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Nov 28, 10:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 2.5 goals — NO",
-   "detail": "Portsmouth @ Wrexham · at 61¢"
-  },
-  {
-   "when": "Nov 28, 8:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
    "when": "Nov 27, 11:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -287,13 +301,6 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Nov 27, 9:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Utah −14.5 — YES",
-   "detail": "West Virginia @ Utah · at 76¢"
-  },
-  {
    "when": "Nov 27, 3:00 PM ET",
    "emoji": "🏈",
    "kind": "NFL",
@@ -306,13 +313,6 @@
    "kind": "NFL",
    "title": "Broncos −7.5 — NO",
    "detail": "Broncos @ Steelers · at 61¢"
-  },
-  {
-   "when": "Nov 27, 3:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Broncos −6.5 — NO",
-   "detail": "Broncos @ Steelers · at 55¢"
   }
  ]
 }
