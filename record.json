@@ -1,9 +1,9 @@
 {
- "updated": "Nov 29, 12:00 PM ET",
+ "updated": "Nov 29, 12:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 642,
+  "won": 643,
   "lost": 63,
   "since": "Oct 8, 2026"
  },
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 175,
-   "lost": 68,
+   "won": 177,
+   "lost": 72,
    "push": 0
   },
   {
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Nov 29, 12:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
    "when": "Nov 29, 12:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -112,27 +120,35 @@
    "result": "won"
   },
   {
+   "when": "Nov 29, 9:05 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 1.5 goals — YES",
+   "detail": "Newcastle @ Brighton · at 85¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 29, 9:05 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 1.5 goals — YES",
+   "detail": "Hull @ C Palace · at 78¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 9:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Napoli @ Sassuolo · at 78¢",
+   "result": "lost"
+  },
+  {
    "when": "Nov 29, 7:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 7:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Cardiff −1.5 — NO",
-   "detail": "Cardiff @ Swansea · at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 7:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Cardiff @ Swansea · at 58¢",
    "result": "won"
   },
   {
@@ -160,14 +176,6 @@
    "result": "won"
   },
   {
-   "when": "Nov 29, 3:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
    "when": "Nov 28, 11:00 PM ET",
    "emoji": "🎓",
    "kind": "College football",
@@ -182,14 +190,6 @@
    "title": "Hawai'i −20.5 — NO",
    "detail": "Sacramento State @ Hawai'i · at 70¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 28, 10:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Dallas @ Portland · at 58¢",
-   "result": "lost"
   },
   {
    "when": "Nov 28, 10:30 PM ET",
@@ -209,6 +209,13 @@
   }
  ],
  "wins": [
+  {
+   "when": "Nov 29, 12:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
   {
    "when": "Nov 29, 12:00 PM ET",
    "emoji": "🐕",
@@ -238,25 +245,18 @@
    "detail": "called at 85¢"
   },
   {
+   "when": "Nov 29, 9:05 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 1.5 goals — YES",
+   "detail": "Hull @ C Palace · at 78¢"
+  },
+  {
    "when": "Nov 29, 7:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Nov 29, 7:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Cardiff −1.5 — NO",
-   "detail": "Cardiff @ Swansea · at 87¢"
-  },
-  {
-   "when": "Nov 29, 7:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Cardiff @ Swansea · at 58¢"
   },
   {
    "when": "Nov 29, 6:45 AM ET",
@@ -278,13 +278,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Nov 29, 3:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 87¢"
   },
   {
    "when": "Nov 28, 11:00 PM ET",
@@ -320,6 +313,13 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 84¢"
+  },
+  {
+   "when": "Nov 27, 9:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢"
   }
  ]
 }
