@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 10:15 AM ET",
+ "updated": "Nov 29, 11:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 777,
-   "lost": 101
+   "won": 779,
+   "lost": 102
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 173,
+   "won": 175,
    "lost": 68,
    "push": 0
   },
@@ -80,20 +80,28 @@
  ],
  "calls": [
   {
-   "when": "Nov 29, 10:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 10:00 AM ET",
+   "when": "Nov 29, 11:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 87¢",
    "result": "won"
+  },
+  {
+   "when": "Nov 29, 10:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 10:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "lost"
   },
   {
    "when": "Nov 29, 9:45 AM ET",
@@ -104,19 +112,27 @@
    "result": "won"
   },
   {
-   "when": "Nov 29, 9:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
    "when": "Nov 29, 7:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 7:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Cardiff −1.5 — NO",
+   "detail": "Cardiff @ Swansea · at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 7:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Cardiff @ Swansea · at 58¢",
    "result": "won"
   },
   {
@@ -190,38 +206,22 @@
    "title": "Over 144.5 points — YES",
    "detail": "Loyola Marymount @ UC San Diego · at 71¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 28, 9:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Texas State −14.5 — NO",
-   "detail": "Texas State @ Utah State · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 8:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "St. Louis @ LAFC · at 63¢",
-   "result": "lost"
   }
  ],
  "wins": [
   {
-   "when": "Nov 29, 10:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Nov 29, 10:00 AM ET",
+   "when": "Nov 29, 11:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 87¢"
+  },
+  {
+   "when": "Nov 29, 10:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢"
   },
   {
    "when": "Nov 29, 9:45 AM ET",
@@ -231,18 +231,25 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Nov 29, 9:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
    "when": "Nov 29, 7:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢"
+  },
+  {
+   "when": "Nov 29, 7:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Cardiff −1.5 — NO",
+   "detail": "Cardiff @ Swansea · at 87¢"
+  },
+  {
+   "when": "Nov 29, 7:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Cardiff @ Swansea · at 58¢"
   },
   {
    "when": "Nov 29, 6:45 AM ET",
@@ -299,13 +306,6 @@
    "kind": "College football",
    "title": "Texas State −14.5 — NO",
    "detail": "Texas State @ Utah State · at 70¢"
-  },
-  {
-   "when": "Nov 28, 6:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Nashville @ Cincinnati · at 60¢"
   },
   {
    "when": "Nov 27, 11:15 PM ET",
