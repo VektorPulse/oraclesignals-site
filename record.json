@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 3:45 PM ET",
+ "updated": "Nov 29, 5:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 785,
+   "won": 788,
    "lost": 102
   },
   {
@@ -31,8 +31,8 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 95,
-   "lost": 38,
+   "won": 118,
+   "lost": 42,
    "push": 0
   },
   {
@@ -66,7 +66,7 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 120,
+   "won": 122,
    "lost": 55,
    "push": 0
   },
@@ -80,27 +80,27 @@
  ],
  "calls": [
   {
-   "when": "Nov 29, 3:45 PM ET",
+   "when": "Nov 29, 5:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 95¢",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢",
    "result": "won"
   },
   {
-   "when": "Nov 29, 3:30 PM ET",
+   "when": "Nov 29, 4:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢",
+   "detail": "called at 92¢",
    "result": "won"
   },
   {
-   "when": "Nov 29, 2:30 PM ET",
+   "when": "Nov 29, 4:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
+   "detail": "called at 85¢",
    "result": "won"
   },
   {
@@ -117,6 +117,46 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Josh Cuevas 20+ receiving yds — NO",
+   "detail": "Ravens @ Texans · at 71¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Texans −13.5 — NO",
+   "detail": "Ravens @ Texans · at 70¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Texans −10.5 — NO",
+   "detail": "Ravens @ Texans · at 65¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 156.5 points — NO",
+   "detail": "Memphis @ Dayton · at 57¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Memphis −17.5 — NO",
+   "detail": "Memphis @ Dayton · at 82¢",
    "result": "won"
   },
   {
@@ -141,14 +181,6 @@
    "kind": "Soccer",
    "title": "Villarreal −1.5 — NO",
    "detail": "Villarreal @ Celta Vigo · at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 12:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "AS Roma to win — YES",
-   "detail": "Monza @ AS Roma · at 82¢",
    "result": "won"
   },
   {
@@ -174,61 +206,29 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 28, 11:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Hawai'i −6.5 — YES",
-   "detail": "Sacramento State @ Hawai'i · at 68¢",
-   "result": "lost"
-  },
-  {
-   "when": "Nov 28, 11:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Hawai'i −20.5 — NO",
-   "detail": "Sacramento State @ Hawai'i · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 10:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 150.5 points — YES",
-   "detail": "Louisville @ Creighton · at 69¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 144.5 points — YES",
-   "detail": "Loyola Marymount @ UC San Diego · at 71¢",
-   "result": "won"
   }
  ],
  "wins": [
   {
-   "when": "Nov 29, 3:45 PM ET",
+   "when": "Nov 29, 5:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 95¢"
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢"
   },
   {
-   "when": "Nov 29, 3:30 PM ET",
+   "when": "Nov 29, 4:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢"
+   "detail": "called at 92¢"
   },
   {
-   "when": "Nov 29, 2:30 PM ET",
+   "when": "Nov 29, 4:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
+   "detail": "called at 85¢"
   },
   {
    "when": "Nov 29, 1:45 PM ET",
@@ -243,6 +243,41 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Josh Cuevas 20+ receiving yds — NO",
+   "detail": "Ravens @ Texans · at 71¢"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Texans −13.5 — NO",
+   "detail": "Ravens @ Texans · at 70¢"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Texans −10.5 — NO",
+   "detail": "Ravens @ Texans · at 65¢"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 156.5 points — NO",
+   "detail": "Memphis @ Dayton · at 57¢"
+  },
+  {
+   "when": "Nov 29, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Memphis −17.5 — NO",
+   "detail": "Memphis @ Dayton · at 82¢"
   },
   {
    "when": "Nov 29, 12:45 PM ET",
@@ -266,13 +301,6 @@
    "detail": "Villarreal @ Celta Vigo · at 84¢"
   },
   {
-   "when": "Nov 29, 12:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "AS Roma to win — YES",
-   "detail": "Monza @ AS Roma · at 82¢"
-  },
-  {
    "when": "Nov 29, 9:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -292,34 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Nov 28, 11:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Hawai'i −20.5 — NO",
-   "detail": "Sacramento State @ Hawai'i · at 70¢"
-  },
-  {
-   "when": "Nov 28, 10:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 150.5 points — YES",
-   "detail": "Louisville @ Creighton · at 69¢"
-  },
-  {
-   "when": "Nov 28, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 144.5 points — YES",
-   "detail": "Loyola Marymount @ UC San Diego · at 71¢"
-  },
-  {
-   "when": "Nov 28, 9:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Texas State −14.5 — NO",
-   "detail": "Texas State @ Utah State · at 70¢"
   }
  ]
 }
