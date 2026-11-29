@@ -1,9 +1,9 @@
 {
- "updated": "Nov 29, 2:15 AM ET",
+ "updated": "Nov 29, 3:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 636,
+  "won": 638,
   "lost": 63,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 765,
+   "won": 767,
    "lost": 99
   },
   {
@@ -38,8 +38,8 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 174,
-   "lost": 56,
+   "won": 175,
+   "lost": 57,
    "push": 0
   },
   {
@@ -80,27 +80,43 @@
  ],
  "calls": [
   {
+   "when": "Nov 29, 3:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 3:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 3:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 2:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
    "when": "Nov 29, 2:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 1:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "lost"
-  },
-  {
-   "when": "Nov 29, 1:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢",
    "result": "won"
   },
   {
@@ -110,6 +126,22 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢",
    "result": "lost"
+  },
+  {
+   "when": "Nov 28, 11:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Hawai'i −6.5 — YES",
+   "detail": "Sacramento State @ Hawai'i · at 68¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 11:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Hawai'i −20.5 — NO",
+   "detail": "Sacramento State @ Hawai'i · at 70¢",
+   "result": "won"
   },
   {
    "when": "Nov 28, 10:45 PM ET",
@@ -155,22 +187,6 @@
    "when": "Nov 28, 9:30 PM ET",
    "emoji": "🎓",
    "kind": "College football",
-   "title": "Baylor −3.5 — NO",
-   "detail": "Baylor @ Houston · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 9:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Texas State −2.5 — YES",
-   "detail": "Texas State @ Utah State · at 68¢",
-   "result": "lost"
-  },
-  {
-   "when": "Nov 28, 9:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
    "title": "Texas State −14.5 — NO",
    "detail": "Texas State @ Utah State · at 70¢",
    "result": "won"
@@ -190,25 +206,37 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 28, 5:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 5:00 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Nov 29, 3:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Nov 29, 3:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Nov 29, 3:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Nov 29, 2:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
   {
    "when": "Nov 29, 2:15 AM ET",
    "emoji": "🐕",
@@ -217,11 +245,11 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Nov 29, 1:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢"
+   "when": "Nov 28, 11:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Hawai'i −20.5 — NO",
+   "detail": "Sacramento State @ Hawai'i · at 70¢"
   },
   {
    "when": "Nov 28, 10:45 PM ET",
@@ -255,13 +283,6 @@
    "when": "Nov 28, 9:30 PM ET",
    "emoji": "🎓",
    "kind": "College football",
-   "title": "Baylor −3.5 — NO",
-   "detail": "Baylor @ Houston · at 70¢"
-  },
-  {
-   "when": "Nov 28, 9:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
    "title": "Texas State −14.5 — NO",
    "detail": "Texas State @ Utah State · at 70¢"
   },
@@ -287,20 +308,6 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Nov 28, 5:00 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Nov 28, 4:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Nov 27, 11:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -313,13 +320,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Nov 27, 3:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "DK Metcalf 4+ catches — NO",
-   "detail": "Broncos @ Steelers · at 71¢"
   }
  ]
 }
