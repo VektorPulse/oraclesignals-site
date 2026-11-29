@@ -39,14 +39,14 @@
    "label": "College football",
    "emoji": "🎓",
    "won": 169,
-   "lost": 51,
+   "lost": 53,
    "push": 0
   },
   {
    "label": "Soccer",
    "emoji": "⚽",
    "won": 173,
-   "lost": 66,
+   "lost": 67,
    "push": 0
   },
   {
@@ -59,15 +59,15 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 178,
-   "lost": 84,
+   "won": 183,
+   "lost": 89,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
    "won": 117,
-   "lost": 52,
+   "lost": 55,
    "push": 0
   },
   {
@@ -120,6 +120,54 @@
    "result": "lost"
   },
   {
+   "when": "Nov 28, 8:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "St. Louis @ LAFC · at 63¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Houston −18.5 — NO",
+   "detail": "Philadelphia @ Houston · at 68¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Houston −17.5 — NO",
+   "detail": "Philadelphia @ Houston · at 65¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 223.5 points — NO",
+   "detail": "Philadelphia @ Houston · at 58¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 143.5 points — YES",
+   "detail": "Stonehill @ Notre Dame · at 64¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 136.5 points — YES",
+   "detail": "California @ Minnesota · at 68¢",
+   "result": "lost"
+  },
+  {
    "when": "Nov 28, 7:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -131,57 +179,9 @@
    "when": "Nov 28, 7:30 PM ET",
    "emoji": "🎓",
    "kind": "College football",
-   "title": "Pittsburgh −23.5 — NO",
-   "detail": "Pittsburgh @ California · at 82¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 7:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 64.5 points — NO",
-   "detail": "Purdue @ Indiana · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 7:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Indiana −10.5 — YES",
-   "detail": "Purdue @ Indiana · at 80¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 141.5 points — YES",
-   "detail": "Saint Joseph's @ Monmouth · at 64¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 128.5 points — YES",
-   "detail": "Rider @ Army · at 69¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 141.5 points — YES",
-   "detail": "Morehead State @ Charleston Southern · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 6:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Nashville @ Cincinnati · at 60¢",
-   "result": "won"
+   "title": "Alabama −7.5 — YES",
+   "detail": "Auburn @ Alabama · at 66¢",
+   "result": "lost"
   },
   {
    "when": "Nov 28, 5:45 PM ET",
@@ -253,34 +253,6 @@
   },
   {
    "when": "Nov 28, 7:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 64.5 points — NO",
-   "detail": "Purdue @ Indiana · at 75¢"
-  },
-  {
-   "when": "Nov 28, 7:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Indiana −10.5 — YES",
-   "detail": "Purdue @ Indiana · at 80¢"
-  },
-  {
-   "when": "Nov 28, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 141.5 points — YES",
-   "detail": "Saint Joseph's @ Monmouth · at 64¢"
-  },
-  {
-   "when": "Nov 28, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 128.5 points — YES",
-   "detail": "Rider @ Army · at 69¢"
-  },
-  {
-   "when": "Nov 28, 7:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
    "title": "Over 141.5 points — YES",
@@ -292,13 +264,6 @@
    "kind": "Soccer",
    "title": "Over 3.5 goals — NO",
    "detail": "Nashville @ Cincinnati · at 60¢"
-  },
-  {
-   "when": "Nov 28, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Charlotte −11.5 — NO",
-   "detail": "Brooklyn @ Charlotte · at 67¢"
   },
   {
    "when": "Nov 28, 5:45 PM ET",
@@ -320,6 +285,41 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 90¢"
+  },
+  {
+   "when": "Nov 28, 4:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "New England @ Philadelphia · at 58¢"
+  },
+  {
+   "when": "Nov 27, 11:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Nov 27, 9:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Nov 27, 3:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "DK Metcalf 4+ catches — NO",
+   "detail": "Broncos @ Steelers · at 71¢"
+  },
+  {
+   "when": "Nov 27, 3:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Broncos −7.5 — NO",
+   "detail": "Broncos @ Steelers · at 61¢"
   }
  ]
 }
