@@ -1,9 +1,9 @@
 {
- "updated": "Nov 28, 7:15 PM ET",
+ "updated": "Nov 28, 7:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 633,
+  "won": 634,
   "lost": 62,
   "since": "Oct 8, 2026"
  },
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 759,
-   "lost": 95
+   "won": 760,
+   "lost": 96
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -38,14 +38,14 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 151,
+   "won": 159,
    "lost": 51,
    "push": 0
   },
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 171,
+   "won": 172,
    "lost": 66,
    "push": 0
   },
@@ -69,9 +69,40 @@
    "won": 105,
    "lost": 52,
    "push": 0
+  },
+  {
+   "label": "NHL",
+   "emoji": "🏒",
+   "won": 42,
+   "lost": 15,
+   "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Nov 28, 7:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 7:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 28, 7:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
   {
    "when": "Nov 28, 7:15 PM ET",
    "emoji": "🐕",
@@ -81,27 +112,11 @@
    "result": "won"
   },
   {
-   "when": "Nov 28, 6:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "lost"
-  },
-  {
    "when": "Nov 28, 5:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 5:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
    "result": "won"
   },
   {
@@ -121,35 +136,43 @@
    "result": "won"
   },
   {
+   "when": "Nov 28, 4:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "New England @ Philadelphia · at 58¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 28, 4:15 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Oklahoma −6.5 — NO",
+   "detail": "Oklahoma @ Missouri · at 71¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 28, 4:15 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Rutgers −11.5 — NO",
+   "detail": "Michigan State @ Rutgers · at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 28, 4:15 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Michigan State −7.5 — NO",
+   "detail": "Michigan State @ Rutgers · at 69¢",
+   "result": "won"
+  },
+  {
    "when": "Nov 28, 4:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 3:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Wake Forest −27.5 — NO",
-   "detail": "Duke @ Wake Forest · at 79¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 3:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "BYU −7.5 — YES",
-   "detail": "Cincinnati @ BYU · at 71¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 3:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Penn State −16.5 — NO",
-   "detail": "Penn State @ Maryland · at 70¢",
    "result": "won"
   },
   {
@@ -159,14 +182,6 @@
    "title": "Over 4.5 goals — NO",
    "detail": "Alavés @ Real Madrid · at 68¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 28, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Nice −1.5 — NO",
-   "detail": "Troyes @ Nice · at 70¢",
-   "result": "lost"
   },
   {
    "when": "Nov 28, 2:45 PM ET",
@@ -185,14 +200,6 @@
    "result": "won"
   },
   {
-   "when": "Nov 28, 12:00 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 95¢",
-   "result": "won"
-  },
-  {
    "when": "Nov 27, 11:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -202,6 +209,20 @@
   }
  ],
  "wins": [
+  {
+   "when": "Nov 28, 7:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Nov 28, 7:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Nov 28, 7:15 PM ET",
    "emoji": "🐕",
@@ -215,13 +236,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Nov 28, 5:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Nov 28, 5:00 PM ET",
@@ -238,32 +252,39 @@
    "detail": "called at 90¢"
   },
   {
+   "when": "Nov 28, 4:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "New England @ Philadelphia · at 58¢"
+  },
+  {
+   "when": "Nov 28, 4:15 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Oklahoma −6.5 — NO",
+   "detail": "Oklahoma @ Missouri · at 71¢"
+  },
+  {
+   "when": "Nov 28, 4:15 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Rutgers −11.5 — NO",
+   "detail": "Michigan State @ Rutgers · at 86¢"
+  },
+  {
+   "when": "Nov 28, 4:15 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Michigan State −7.5 — NO",
+   "detail": "Michigan State @ Rutgers · at 69¢"
+  },
+  {
    "when": "Nov 28, 4:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢"
-  },
-  {
-   "when": "Nov 28, 3:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Wake Forest −27.5 — NO",
-   "detail": "Duke @ Wake Forest · at 79¢"
-  },
-  {
-   "when": "Nov 28, 3:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "BYU −7.5 — YES",
-   "detail": "Cincinnati @ BYU · at 71¢"
-  },
-  {
-   "when": "Nov 28, 3:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Penn State −16.5 — NO",
-   "detail": "Penn State @ Maryland · at 70¢"
   },
   {
    "when": "Nov 28, 3:00 PM ET",
@@ -287,13 +308,6 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Nov 28, 12:00 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 95¢"
-  },
-  {
    "when": "Nov 27, 11:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -306,13 +320,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Nov 27, 3:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "DK Metcalf 4+ catches — NO",
-   "detail": "Broncos @ Steelers · at 71¢"
   }
  ]
 }
