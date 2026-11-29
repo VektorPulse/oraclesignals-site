@@ -1,9 +1,9 @@
 {
- "updated": "Nov 29, 5:00 PM ET",
+ "updated": "Nov 29, 6:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 645,
+  "won": 646,
   "lost": 63,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 788,
+   "won": 790,
    "lost": 102
   },
   {
@@ -66,7 +66,7 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 122,
+   "won": 123,
    "lost": 55,
    "push": 0
   },
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Nov 29, 6:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 6:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
    "when": "Nov 29, 5:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -88,19 +112,11 @@
    "result": "won"
   },
   {
-   "when": "Nov 29, 4:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 4:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢",
+   "when": "Nov 29, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 151.5 points — YES",
+   "detail": "IU Indianapolis @ Tulsa · at 60¢",
    "result": "won"
   },
   {
@@ -176,14 +192,6 @@
    "result": "won"
   },
   {
-   "when": "Nov 29, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Villarreal −1.5 — NO",
-   "detail": "Villarreal @ Celta Vigo · at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Nov 29, 9:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -198,17 +206,30 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 29, 6:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Nov 29, 6:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Nov 29, 6:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Nov 29, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Nov 29, 5:00 PM ET",
    "emoji": "🐕",
@@ -217,18 +238,11 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Nov 29, 4:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
-   "when": "Nov 29, 4:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢"
+   "when": "Nov 29, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 151.5 points — YES",
+   "detail": "IU Indianapolis @ Tulsa · at 60¢"
   },
   {
    "when": "Nov 29, 1:45 PM ET",
@@ -294,13 +308,6 @@
    "detail": "Villarreal @ Celta Vigo · at 84¢"
   },
   {
-   "when": "Nov 29, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Villarreal −1.5 — NO",
-   "detail": "Villarreal @ Celta Vigo · at 84¢"
-  },
-  {
    "when": "Nov 29, 9:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Nov 29, 6:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢"
   }
  ]
 }
