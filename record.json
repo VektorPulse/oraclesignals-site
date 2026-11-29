@@ -1,5 +1,5 @@
 {
- "updated": "Nov 28, 7:45 PM ET",
+ "updated": "Nov 28, 8:30 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -18,7 +18,7 @@
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
    "won": 760,
-   "lost": 96
+   "lost": 97
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -59,8 +59,8 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 173,
-   "lost": 82,
+   "won": 175,
+   "lost": 83,
    "push": 0
   },
   {
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Nov 28, 8:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "lost"
+  },
   {
    "when": "Nov 28, 7:45 PM ET",
    "emoji": "🐕",
@@ -104,14 +112,6 @@
    "result": "won"
   },
   {
-   "when": "Nov 28, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
    "when": "Nov 28, 5:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -125,6 +125,30 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 28, 5:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Washington −3.5 — NO",
+   "detail": "Orlando @ Washington · at 70¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 28, 5:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Orlando −9.5 — NO",
+   "detail": "Orlando @ Washington · at 67¢",
+   "result": "lost"
+  },
+  {
+   "when": "Nov 28, 5:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 225.5 points — NO",
+   "detail": "Orlando @ Washington · at 65¢",
    "result": "won"
   },
   {
@@ -176,35 +200,11 @@
    "result": "won"
   },
   {
-   "when": "Nov 28, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 4.5 goals — NO",
-   "detail": "Alavés @ Real Madrid · at 68¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 28, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "PSG −2.5 — NO",
-   "detail": "Lorient @ PSG · at 63¢",
-   "result": "won"
-  },
-  {
    "when": "Nov 28, 1:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 27, 11:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢",
    "result": "won"
   }
  ],
@@ -224,13 +224,6 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Nov 28, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
    "when": "Nov 28, 5:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -243,6 +236,20 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 84¢"
+  },
+  {
+   "when": "Nov 28, 5:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Washington −3.5 — NO",
+   "detail": "Orlando @ Washington · at 70¢"
+  },
+  {
+   "when": "Nov 28, 5:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 225.5 points — NO",
+   "detail": "Orlando @ Washington · at 65¢"
   },
   {
    "when": "Nov 28, 4:45 PM ET",
@@ -313,13 +320,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 84¢"
-  },
-  {
-   "when": "Nov 27, 9:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 86¢"
   }
  ]
 }
