@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 2:30 PM ET",
+ "updated": "Nov 29, 3:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 783,
+   "won": 785,
    "lost": 102
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 177,
+   "won": 181,
    "lost": 72,
    "push": 0
   },
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Nov 29, 3:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 3:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
    "when": "Nov 29, 2:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -104,14 +120,6 @@
    "result": "won"
   },
   {
-   "when": "Nov 29, 1:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Nov 29, 12:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -120,11 +128,27 @@
    "result": "won"
   },
   {
+   "when": "Nov 29, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Celta Vigo −1.5 — NO",
+   "detail": "Villarreal @ Celta Vigo · at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Villarreal −1.5 — NO",
+   "detail": "Villarreal @ Celta Vigo · at 84¢",
+   "result": "won"
+  },
+  {
    "when": "Nov 29, 12:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "AS Roma to win — YES",
+   "detail": "Monza @ AS Roma · at 82¢",
    "result": "won"
   },
   {
@@ -134,30 +158,6 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 29, 9:05 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Newcastle @ Brighton · at 85¢",
-   "result": "lost"
-  },
-  {
-   "when": "Nov 29, 9:05 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Hull @ C Palace · at 78¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 9:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Napoli @ Sassuolo · at 78¢",
-   "result": "lost"
   },
   {
    "when": "Nov 29, 7:45 AM ET",
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Nov 29, 3:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 95¢"
+  },
+  {
+   "when": "Nov 29, 3:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
    "when": "Nov 29, 2:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -231,13 +245,6 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Nov 29, 1:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Nov 29, 12:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -245,11 +252,25 @@
    "detail": "called at 86¢"
   },
   {
+   "when": "Nov 29, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Celta Vigo −1.5 — NO",
+   "detail": "Villarreal @ Celta Vigo · at 84¢"
+  },
+  {
+   "when": "Nov 29, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Villarreal −1.5 — NO",
+   "detail": "Villarreal @ Celta Vigo · at 84¢"
+  },
+  {
    "when": "Nov 29, 12:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢"
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "AS Roma to win — YES",
+   "detail": "Monza @ AS Roma · at 82¢"
   },
   {
    "when": "Nov 29, 9:45 AM ET",
@@ -257,13 +278,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Nov 29, 9:05 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Hull @ C Palace · at 78¢"
   },
   {
    "when": "Nov 29, 7:45 AM ET",
@@ -306,20 +320,6 @@
    "kind": "College football",
    "title": "Texas State −14.5 — NO",
    "detail": "Texas State @ Utah State · at 70¢"
-  },
-  {
-   "when": "Nov 27, 11:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Nov 27, 9:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 86¢"
   }
  ]
 }
