@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 9:15 PM ET",
+ "updated": "Nov 29, 10:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 421,
+   "won": 423,
    "lost": 56
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 794,
+   "won": 797,
    "lost": 103
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 66,
+   "won": 67,
    "lost": 5
   }
  ],
@@ -59,14 +59,14 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 190,
-   "lost": 94,
+   "won": 200,
+   "lost": 100,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 130,
+   "won": 131,
    "lost": 55,
    "push": 0
   },
@@ -79,6 +79,54 @@
   }
  ],
  "calls": [
+  {
+   "when": "Nov 29, 10:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 10:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 10:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 9:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 9:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 9:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
   {
    "when": "Nov 29, 9:15 PM ET",
    "emoji": "🪙",
@@ -96,51 +144,11 @@
    "result": "lost"
   },
   {
-   "when": "Nov 29, 9:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "lost"
-  },
-  {
-   "when": "Nov 29, 8:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 8:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 8:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
    "when": "Nov 29, 8:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 7:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
    "result": "won"
   },
   {
@@ -160,27 +168,19 @@
    "result": "won"
   },
   {
-   "when": "Nov 29, 5:30 PM ET",
+   "when": "Nov 29, 6:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 149.5 points — YES",
-   "detail": "Lipscomb @ Ohio State · at 77¢",
+   "kind": "NBA",
+   "title": "Over 237.5 points — NO",
+   "detail": "New Orleans @ Portland · at 68¢",
    "result": "won"
   },
   {
-   "when": "Nov 29, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Christian McCaffrey 6+ catches — NO",
-   "detail": "Seahawks @ 49ers · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Seahawks −6.5 — NO",
-   "detail": "Seahawks @ 49ers · at 70¢",
+   "when": "Nov 29, 6:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Portland −15.5 — NO",
+   "detail": "New Orleans @ Portland · at 66¢",
    "result": "won"
   },
   {
@@ -210,6 +210,48 @@
  ],
  "wins": [
   {
+   "when": "Nov 29, 10:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Nov 29, 10:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Nov 29, 10:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Nov 29, 9:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Nov 29, 9:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Nov 29, 9:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
    "when": "Nov 29, 9:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -217,39 +259,11 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Nov 29, 8:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
-   "when": "Nov 29, 8:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Nov 29, 8:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
    "when": "Nov 29, 8:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Nov 29, 7:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢"
   },
   {
    "when": "Nov 29, 6:30 PM ET",
@@ -266,32 +280,18 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Nov 29, 5:30 PM ET",
+   "when": "Nov 29, 6:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 149.5 points — YES",
-   "detail": "Lipscomb @ Ohio State · at 77¢"
+   "kind": "NBA",
+   "title": "Over 237.5 points — NO",
+   "detail": "New Orleans @ Portland · at 68¢"
   },
   {
-   "when": "Nov 29, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Christian McCaffrey 6+ catches — NO",
-   "detail": "Seahawks @ 49ers · at 72¢"
-  },
-  {
-   "when": "Nov 29, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Seahawks −6.5 — NO",
-   "detail": "Seahawks @ 49ers · at 70¢"
-  },
-  {
-   "when": "Nov 29, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Seahawks −5.5 — NO",
-   "detail": "Seahawks @ 49ers · at 67¢"
+   "when": "Nov 29, 6:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Portland −15.5 — NO",
+   "detail": "New Orleans @ Portland · at 66¢"
   },
   {
    "when": "Nov 29, 1:45 PM ET",
