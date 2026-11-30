@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 1:15 PM ET",
+ "updated": "Nov 30, 2:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -18,12 +18,12 @@
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
    "won": 815,
-   "lost": 103
+   "lost": 104
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 82,
+   "won": 83,
    "lost": 9
   }
  ],
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Nov 30, 2:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 30, 2:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "lost"
+  },
+  {
    "when": "Nov 30, 1:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -109,14 +125,6 @@
    "kind": "Gold call",
    "title": "Gold UP in 15 minutes",
    "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 30, 12:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢",
    "result": "won"
   },
   {
@@ -150,14 +158,6 @@
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 87¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 30, 11:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "lost"
   },
   {
    "when": "Nov 30, 9:45 AM ET",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Nov 30, 2:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
    "when": "Nov 30, 1:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -236,13 +243,6 @@
    "kind": "Gold call",
    "title": "Gold UP in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Nov 30, 12:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢"
   },
   {
    "when": "Nov 30, 12:00 PM ET",
