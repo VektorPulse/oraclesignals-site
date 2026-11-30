@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 7:15 PM ET",
+ "updated": "Nov 29, 8:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 417,
+   "won": 419,
    "lost": 56
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 792,
+   "won": 793,
    "lost": 102
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 65,
+   "won": 66,
    "lost": 5
   }
  ],
@@ -31,8 +31,8 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 118,
-   "lost": 42,
+   "won": 131,
+   "lost": 44,
    "push": 0
   },
   {
@@ -59,14 +59,14 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 186,
-   "lost": 90,
+   "won": 190,
+   "lost": 94,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 127,
+   "won": 128,
    "lost": 55,
    "push": 0
   },
@@ -79,6 +79,38 @@
   }
  ],
  "calls": [
+  {
+   "when": "Nov 29, 8:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 8:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 8:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 7:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
   {
    "when": "Nov 29, 7:15 PM ET",
    "emoji": "🪙",
@@ -120,59 +152,27 @@
    "result": "won"
   },
   {
-   "when": "Nov 29, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
+   "when": "Nov 29, 4:25 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Christian McCaffrey 6+ catches — NO",
+   "detail": "Seahawks @ 49ers · at 72¢",
    "result": "won"
   },
   {
-   "when": "Nov 29, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Cleveland −6.5 — NO",
-   "detail": "Miami @ Cleveland · at 69¢",
+   "when": "Nov 29, 4:25 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Seahawks −6.5 — NO",
+   "detail": "Seahawks @ 49ers · at 70¢",
    "result": "won"
   },
   {
-   "when": "Nov 29, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 246.5 points — NO",
-   "detail": "Miami @ Cleveland · at 67¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Peyton Watson 2+ assists — YES",
-   "detail": "Miami @ Cleveland · at 63¢",
-   "result": "lost"
-  },
-  {
-   "when": "Nov 29, 3:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Florida State −16.5 — YES",
-   "detail": "West Florida @ Florida State · at 80¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 3:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 182.5 points — NO",
-   "detail": "Tennessee State @ Oklahoma State · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 2:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 151.5 points — YES",
-   "detail": "IU Indianapolis @ Tulsa · at 60¢",
+   "when": "Nov 29, 4:25 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Seahawks −5.5 — NO",
+   "detail": "Seahawks @ 49ers · at 67¢",
    "result": "won"
   },
   {
@@ -210,6 +210,34 @@
  ],
  "wins": [
   {
+   "when": "Nov 29, 8:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Nov 29, 8:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Nov 29, 8:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Nov 29, 7:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
    "when": "Nov 29, 7:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -245,46 +273,25 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Nov 29, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢"
+   "when": "Nov 29, 4:25 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Christian McCaffrey 6+ catches — NO",
+   "detail": "Seahawks @ 49ers · at 72¢"
   },
   {
-   "when": "Nov 29, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Cleveland −6.5 — NO",
-   "detail": "Miami @ Cleveland · at 69¢"
+   "when": "Nov 29, 4:25 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Seahawks −6.5 — NO",
+   "detail": "Seahawks @ 49ers · at 70¢"
   },
   {
-   "when": "Nov 29, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 246.5 points — NO",
-   "detail": "Miami @ Cleveland · at 67¢"
-  },
-  {
-   "when": "Nov 29, 3:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Florida State −16.5 — YES",
-   "detail": "West Florida @ Florida State · at 80¢"
-  },
-  {
-   "when": "Nov 29, 3:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 182.5 points — NO",
-   "detail": "Tennessee State @ Oklahoma State · at 72¢"
-  },
-  {
-   "when": "Nov 29, 2:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 151.5 points — YES",
-   "detail": "IU Indianapolis @ Tulsa · at 60¢"
+   "when": "Nov 29, 4:25 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Seahawks −5.5 — NO",
+   "detail": "Seahawks @ 49ers · at 67¢"
   },
   {
    "when": "Nov 29, 1:45 PM ET",
@@ -299,13 +306,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢"
-  },
-  {
-   "when": "Nov 29, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Josh Cuevas 20+ receiving yds — NO",
-   "detail": "Ravens @ Texans · at 71¢"
   },
   {
    "when": "Nov 29, 12:45 PM ET",
