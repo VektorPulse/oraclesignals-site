@@ -1,5 +1,5 @@
 {
- "updated": "Nov 29, 10:15 PM ET",
+ "updated": "Nov 29, 10:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 423,
+   "won": 424,
    "lost": 56
   },
   {
@@ -66,7 +66,7 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 131,
+   "won": 133,
    "lost": 55,
    "push": 0
   },
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Nov 29, 10:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
   {
    "when": "Nov 29, 10:15 PM ET",
    "emoji": "🐕",
@@ -128,14 +136,6 @@
    "result": "won"
   },
   {
-   "when": "Nov 29, 9:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Nov 29, 9:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -149,6 +149,14 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 29, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 152.5 points — NO",
+   "detail": "Norfolk State @ Washington · at 69¢",
    "result": "won"
   },
   {
@@ -173,14 +181,6 @@
    "kind": "NBA",
    "title": "Over 237.5 points — NO",
    "detail": "New Orleans @ Portland · at 68¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 29, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Portland −15.5 — NO",
-   "detail": "New Orleans @ Portland · at 66¢",
    "result": "won"
   },
   {
@@ -209,6 +209,13 @@
   }
  ],
  "wins": [
+  {
+   "when": "Nov 29, 10:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 91¢"
+  },
   {
    "when": "Nov 29, 10:15 PM ET",
    "emoji": "🐕",
@@ -252,18 +259,18 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Nov 29, 9:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Nov 29, 8:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢"
+  },
+  {
+   "when": "Nov 29, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 152.5 points — NO",
+   "detail": "Norfolk State @ Washington · at 69¢"
   },
   {
    "when": "Nov 29, 6:30 PM ET",
@@ -285,13 +292,6 @@
    "kind": "NBA",
    "title": "Over 237.5 points — NO",
    "detail": "New Orleans @ Portland · at 68¢"
-  },
-  {
-   "when": "Nov 29, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Portland −15.5 — NO",
-   "detail": "New Orleans @ Portland · at 66¢"
   },
   {
    "when": "Nov 29, 1:45 PM ET",
