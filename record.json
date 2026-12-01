@@ -1,5 +1,5 @@
 {
- "updated": "Nov 30, 10:15 PM ET",
+ "updated": "Nov 30, 11:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 454,
+   "won": 457,
    "lost": 59
   },
   {
@@ -59,15 +59,15 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 204,
-   "lost": 102,
+   "won": 215,
+   "lost": 106,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 135,
-   "lost": 57,
+   "won": 137,
+   "lost": 61,
    "push": 0
   },
   {
@@ -80,11 +80,27 @@
  ],
  "calls": [
   {
-   "when": "Nov 30, 10:15 PM ET",
+   "when": "Nov 30, 11:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 30, 10:45 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
    "title": "Gold UP in 15 minutes",
-   "detail": "called at 86¢",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Nov 30, 10:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 91¢",
    "result": "won"
   },
   {
@@ -92,14 +108,6 @@
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "lost"
-  },
-  {
-   "when": "Nov 30, 10:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
    "detail": "called at 90¢",
    "result": "lost"
   },
@@ -109,14 +117,6 @@
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 95¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 30, 9:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 85¢",
    "result": "won"
   },
   {
@@ -168,20 +168,20 @@
    "result": "won"
   },
   {
+   "when": "Nov 30, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 229.5 points — NO",
+   "detail": "Los Angeles @ Houston · at 66¢",
+   "result": "won"
+  },
+  {
    "when": "Nov 30, 7:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 95¢",
    "result": "won"
-  },
-  {
-   "when": "Nov 30, 6:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "UConn −50.5 — NO",
-   "detail": "Rider @ UConn · at 71¢",
-   "result": "lost"
   },
   {
    "when": "Nov 30, 6:15 PM ET",
@@ -210,11 +210,25 @@
  ],
  "wins": [
   {
-   "when": "Nov 30, 10:15 PM ET",
+   "when": "Nov 30, 11:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Nov 30, 10:45 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
    "title": "Gold UP in 15 minutes",
-   "detail": "called at 86¢"
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Nov 30, 10:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 91¢"
   },
   {
    "when": "Nov 30, 10:00 PM ET",
@@ -222,13 +236,6 @@
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 95¢"
-  },
-  {
-   "when": "Nov 30, 9:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 85¢"
   },
   {
    "when": "Nov 30, 9:30 PM ET",
@@ -266,18 +273,25 @@
    "detail": "called at 85¢"
   },
   {
+   "when": "Nov 30, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 229.5 points — NO",
+   "detail": "Los Angeles @ Houston · at 66¢"
+  },
+  {
+   "when": "Nov 30, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Los Angeles −1.5 — NO",
+   "detail": "Los Angeles @ Houston · at 71¢"
+  },
+  {
    "when": "Nov 30, 7:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 95¢"
-  },
-  {
-   "when": "Nov 30, 6:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 133.5 points — YES",
-   "detail": "Rider @ UConn · at 64¢"
   },
   {
    "when": "Nov 30, 6:15 PM ET",
@@ -301,25 +315,11 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Nov 30, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Espanyol −1.5 — NO",
-   "detail": "Getafe @ Espanyol · at 79¢"
-  },
-  {
    "when": "Nov 30, 2:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Nov 29, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 228.5 points — NO",
-   "detail": "Minnesota @ Sacramento · at 68¢"
   }
  ]
 }
