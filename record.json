@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 1:15 AM ET",
+ "updated": "Dec 1, 1:45 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 457,
+   "won": 458,
    "lost": 61
   },
   {
@@ -23,7 +23,7 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 92,
+   "won": 93,
    "lost": 10
   }
  ],
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 222,
+   "won": 225,
    "lost": 107,
    "push": 0
   },
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 1, 1:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 1, 1:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
   {
    "when": "Dec 1, 1:15 AM ET",
    "emoji": "🐕",
@@ -144,28 +160,12 @@
    "result": "lost"
   },
   {
-   "when": "Nov 30, 11:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 30, 9:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Nov 30, 9:00 PM ET",
+   "when": "Nov 30, 10:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 135.5 points — YES",
-   "detail": "Montana @ Arizona State · at 67¢",
-   "result": "lost"
+   "kind": "NBA",
+   "title": "Over 236.5 points — NO",
+   "detail": "New Orleans @ Sacramento · at 70¢",
+   "result": "won"
   },
   {
    "when": "Nov 30, 8:15 PM ET",
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Dec 1, 1:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 1, 1:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
    "when": "Dec 1, 1:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -245,39 +259,25 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Nov 30, 11:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
-   "when": "Nov 30, 9:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Nov 30, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Arizona State −25.5 — NO",
-   "detail": "Montana @ Arizona State · at 62¢"
-  },
-  {
-   "when": "Nov 30, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Buccaneers −7.5 — NO",
-   "detail": "Panthers @ Buccaneers · at 67¢"
-  },
-  {
-   "when": "Nov 30, 8:00 PM ET",
+   "when": "Nov 30, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "San Antonio −20.5 — NO",
-   "detail": "San Antonio @ Milwaukee · at 70¢"
+   "title": "Over 236.5 points — NO",
+   "detail": "New Orleans @ Sacramento · at 70¢"
+  },
+  {
+   "when": "Nov 30, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Sacramento −4.5 — NO",
+   "detail": "New Orleans @ Sacramento · at 69¢"
+  },
+  {
+   "when": "Nov 30, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Sacramento −3.5 — NO",
+   "detail": "New Orleans @ Sacramento · at 67¢"
   },
   {
    "when": "Nov 30, 7:30 PM ET",
