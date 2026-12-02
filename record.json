@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 11:15 PM ET",
+ "updated": "Dec 2, 12:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,13 +11,13 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 480,
+   "won": 482,
    "lost": 67
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 853,
+   "won": 854,
    "lost": 107
   },
   {
@@ -59,26 +59,50 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 234,
-   "lost": 110,
+   "won": 237,
+   "lost": 113,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 150,
-   "lost": 66,
+   "won": 153,
+   "lost": 69,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
    "won": 42,
-   "lost": 15,
+   "lost": 18,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 2, 12:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 1, 11:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 1, 11:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
   {
    "when": "Dec 1, 11:15 PM ET",
    "emoji": "🪙",
@@ -137,43 +161,19 @@
   },
   {
    "when": "Dec 1, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Toronto −4.5 — NO",
+   "detail": "Toronto @ Houston · at 77¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 1, 8:30 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 1, 7:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 1, 7:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 1, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Miami −8.5 — NO",
-   "detail": "Atlanta @ Miami · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 1, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Atlanta −6.5 — NO",
-   "detail": "Atlanta @ Miami · at 70¢",
-   "result": "won"
   },
   {
    "when": "Dec 1, 7:15 PM ET",
@@ -209,6 +209,27 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 2, 12:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 1, 11:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 1, 11:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
   {
    "when": "Dec 1, 11:15 PM ET",
    "emoji": "🪙",
@@ -259,39 +280,18 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 1, 7:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 1, 7:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 1, 7:30 PM ET",
+   "when": "Dec 1, 8:30 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Miami −8.5 — NO",
-   "detail": "Atlanta @ Miami · at 72¢"
+   "title": "Toronto −4.5 — NO",
+   "detail": "Toronto @ Houston · at 77¢"
   },
   {
-   "when": "Dec 1, 7:30 PM ET",
+   "when": "Dec 1, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Atlanta −6.5 — NO",
-   "detail": "Atlanta @ Miami · at 70¢"
-  },
-  {
-   "when": "Dec 1, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 241.5 points — NO",
-   "detail": "Atlanta @ Miami · at 67¢"
+   "title": "New York −12.5 — NO",
+   "detail": "New York @ Chicago · at 63¢"
   },
   {
    "when": "Dec 1, 7:15 PM ET",
