@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 5:15 AM ET",
+ "updated": "Dec 2, 5:45 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,14 +17,14 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 859,
+   "won": 860,
    "lost": 108
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
    "won": 122,
-   "lost": 12
+   "lost": 13
   }
  ],
  "sports": [
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 2, 5:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 2, 5:45 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 2, 5:15 AM ET",
    "emoji": "🔥",
@@ -144,28 +160,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 2, 3:00 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 2, 2:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 84¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 2, 2:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "lost"
   },
   {
    "when": "Dec 2, 1:30 AM ET",
@@ -209,6 +209,13 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 2, 5:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 2, 5:15 AM ET",
    "emoji": "🔥",
@@ -264,13 +271,6 @@
    "kind": "Gold call",
    "title": "Gold UP in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 2, 3:00 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 88¢"
   },
   {
    "when": "Dec 2, 2:00 AM ET",
