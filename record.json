@@ -1,5 +1,5 @@
 {
- "updated": "Dec 1, 7:15 PM ET",
+ "updated": "Dec 1, 8:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 477,
+   "won": 479,
    "lost": 67
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 850,
+   "won": 851,
    "lost": 107
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 111,
+   "won": 112,
    "lost": 11
   }
  ],
@@ -80,6 +80,38 @@
  ],
  "calls": [
   {
+   "when": "Dec 1, 8:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 1, 7:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 1, 7:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 1, 7:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 1, 7:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -128,30 +160,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 1, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 1, 5:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 1, 4:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 1, 3:30 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -165,14 +173,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 1, 3:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 87¢",
    "result": "won"
   },
   {
@@ -209,6 +209,34 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 1, 8:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 1, 7:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 1, 7:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 1, 7:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
   {
    "when": "Dec 1, 7:15 PM ET",
    "emoji": "₿",
@@ -252,13 +280,6 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 1, 4:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
    "when": "Dec 1, 3:30 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -271,13 +292,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 1, 3:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 87¢"
   },
   {
    "when": "Dec 1, 1:45 PM ET",
@@ -306,20 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Nov 30, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 236.5 points — NO",
-   "detail": "New Orleans @ Sacramento · at 70¢"
-  },
-  {
-   "when": "Nov 30, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Sacramento −4.5 — NO",
-   "detail": "New Orleans @ Sacramento · at 69¢"
   }
  ]
 }
