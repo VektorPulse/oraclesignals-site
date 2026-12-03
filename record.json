@@ -1,9 +1,9 @@
 {
- "updated": "Dec 3, 2:45 AM ET",
+ "updated": "Dec 3, 5:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 692,
+  "won": 693,
   "lost": 69,
   "since": "Oct 8, 2026"
  },
@@ -12,7 +12,7 @@
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
    "won": 517,
-   "lost": 73
+   "lost": 74
   },
   {
    "label": "DOGE 15-minute calls",
@@ -23,7 +23,7 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 141,
+   "won": 142,
    "lost": 17
   }
  ],
@@ -79,6 +79,30 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 3, 5:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 3, 5:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 3, 3:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 3, 2:45 AM ET",
    "emoji": "🪙",
@@ -144,14 +168,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 3, 1:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 3, 12:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -176,14 +192,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 2, 11:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "lost"
-  },
-  {
    "when": "Dec 2, 8:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -198,17 +206,23 @@
    "title": "Over 221.5 points — NO",
    "detail": "Toronto @ San Antonio · at 65¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 2, 7:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 3, 5:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 3, 5:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
   {
    "when": "Dec 3, 2:45 AM ET",
    "emoji": "🪙",
@@ -259,13 +273,6 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 3, 1:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
    "when": "Dec 3, 12:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "College basketball",
    "title": "Xavier −26.5 — YES",
    "detail": "Texas Southern @ Xavier · at 78¢"
-  },
-  {
-   "when": "Dec 2, 5:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢"
   }
  ]
 }
