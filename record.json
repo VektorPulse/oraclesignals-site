@@ -1,5 +1,5 @@
 {
- "updated": "Dec 2, 10:15 PM ET",
+ "updated": "Dec 2, 11:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 514,
-   "lost": 71
+   "won": 515,
+   "lost": 72
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 878,
+   "won": 879,
    "lost": 111
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 135,
+   "won": 137,
    "lost": 14
   }
  ],
@@ -59,15 +59,15 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 246,
+   "won": 255,
    "lost": 115,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 161,
-   "lost": 71,
+   "won": 162,
+   "lost": 74,
    "push": 0
   },
   {
@@ -79,6 +79,46 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 2, 11:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 2, 11:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 2, 11:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 2, 10:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 2, 10:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
   {
    "when": "Dec 2, 10:15 PM ET",
    "emoji": "🐕",
@@ -112,30 +152,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 2, 8:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 2, 8:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 2, 8:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 2, 8:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -144,12 +160,12 @@
    "result": "lost"
   },
   {
-   "when": "Dec 2, 8:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "lost"
+   "when": "Dec 2, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 212.5 points — NO",
+   "detail": "Charlotte @ Boston · at 64¢",
+   "result": "won"
   },
   {
    "when": "Dec 2, 7:15 PM ET",
@@ -157,14 +173,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 2, 6:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢",
    "result": "won"
   },
   {
@@ -181,14 +189,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 2, 3:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Barcelona −2.5 — NO",
-   "detail": "Atlético @ Barcelona · at 72¢",
    "result": "won"
   },
   {
@@ -209,6 +209,34 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 2, 11:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 2, 11:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 2, 10:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 2, 10:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 2, 10:15 PM ET",
    "emoji": "🐕",
@@ -238,25 +266,18 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 2, 8:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 84¢"
+   "when": "Dec 2, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 212.5 points — NO",
+   "detail": "Charlotte @ Boston · at 64¢"
   },
   {
-   "when": "Dec 2, 8:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 2, 8:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢"
+   "when": "Dec 2, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Boston −18.5 — NO",
+   "detail": "Charlotte @ Boston · at 70¢"
   },
   {
    "when": "Dec 2, 7:15 PM ET",
@@ -264,13 +285,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 2, 6:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢"
   },
   {
    "when": "Dec 2, 5:15 PM ET",
@@ -285,13 +299,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 92¢"
-  },
-  {
-   "when": "Dec 2, 3:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Barcelona −2.5 — NO",
-   "detail": "Atlético @ Barcelona · at 72¢"
   },
   {
    "when": "Dec 2, 2:15 PM ET",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 1, 11:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 221.5 points — NO",
-   "detail": "Minnesota @ Portland · at 62¢"
   }
  ]
 }
