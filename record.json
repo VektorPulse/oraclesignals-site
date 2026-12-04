@@ -1,5 +1,5 @@
 {
- "updated": "Dec 3, 7:15 PM ET",
+ "updated": "Dec 3, 8:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 534,
+   "won": 535,
    "lost": 75
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 898,
+   "won": 900,
    "lost": 116
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 154,
+   "won": 155,
    "lost": 17
   }
  ],
@@ -80,6 +80,38 @@
  ],
  "calls": [
   {
+   "when": "Dec 3, 8:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 3, 8:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 3, 7:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 3, 7:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 3, 7:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -104,22 +136,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 3, 6:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 3, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 3, 6:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -129,26 +145,10 @@
   },
   {
    "when": "Dec 3, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 3, 5:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 3, 4:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 93¢",
    "result": "won"
   },
   {
@@ -210,6 +210,34 @@
  ],
  "wins": [
   {
+   "when": "Dec 3, 8:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 3, 8:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 95¢"
+  },
+  {
+   "when": "Dec 3, 7:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Dec 3, 7:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
    "when": "Dec 3, 7:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -231,20 +259,6 @@
    "detail": "called at 95¢"
   },
   {
-   "when": "Dec 3, 6:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 3, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Dec 3, 6:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -253,24 +267,10 @@
   },
   {
    "when": "Dec 3, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 3, 5:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 3, 4:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 93¢"
   },
   {
    "when": "Dec 3, 9:00 AM ET",
