@@ -1,10 +1,10 @@
 {
- "updated": "Dec 4, 10:45 PM ET",
+ "updated": "Dec 5, 12:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
   "won": 712,
-  "lost": 72,
+  "lost": 73,
   "since": "Oct 8, 2026"
  },
  "coins": [
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 940,
+   "won": 941,
    "lost": 120
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 5, 12:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 4, 11:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 4, 10:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -101,14 +117,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 4, 10:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
    "result": "won"
   },
   {
@@ -160,14 +168,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 4, 4:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 4, 4:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 5, 12:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
    "when": "Dec 4, 10:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -222,13 +229,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 4, 10:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 4, 10:00 PM ET",
