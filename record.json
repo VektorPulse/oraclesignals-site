@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 11:00 AM ET",
+ "updated": "Dec 5, 12:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -18,7 +18,7 @@
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
    "won": 956,
-   "lost": 121
+   "lost": 122
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Dec 5, 12:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 5, 11:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -109,14 +117,6 @@
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 9:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢",
    "result": "won"
   },
   {
@@ -238,13 +238,6 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 5, 9:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
    "when": "Dec 5, 7:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -320,6 +313,13 @@
    "kind": "NBA",
    "title": "San Antonio −17.5 — NO",
    "detail": "Toronto @ San Antonio · at 62¢"
+  },
+  {
+   "when": "Dec 2, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Xavier −26.5 — YES",
+   "detail": "Texas Southern @ Xavier · at 78¢"
   }
  ]
 }
