@@ -1,9 +1,9 @@
 {
- "updated": "Dec 6, 8:00 AM ET",
+ "updated": "Dec 6, 10:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 732,
+  "won": 734,
   "lost": 75,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 984,
+   "won": 985,
    "lost": 123
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 184,
+   "won": 186,
    "lost": 74,
    "push": 0
   },
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Dec 6, 10:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 10:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 9:45 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 6, 8:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -93,6 +117,22 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Torino to win — NO",
+   "detail": "Torino @ Genoa · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 1.5 goals — YES",
+   "detail": "Torino @ Genoa · at 68¢",
    "result": "won"
   },
   {
@@ -112,14 +152,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 6:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 6, 5:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -134,22 +166,6 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 92¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 6, 2:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 11:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
   },
   {
    "when": "Dec 5, 11:30 PM ET",
@@ -190,25 +206,30 @@
    "title": "UC San Diego to win — NO",
    "detail": "UC San Diego @ UC Irvine · at 74¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Utah @ Los Angeles · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Dallas to win — YES",
-   "detail": "Dallas @ Vancouver · at 78¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 6, 10:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 6, 10:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 6, 9:45 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 6, 8:00 AM ET",
    "emoji": "🐕",
@@ -222,6 +243,20 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 6, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Torino to win — NO",
+   "detail": "Torino @ Genoa · at 74¢"
+  },
+  {
+   "when": "Dec 6, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 1.5 goals — YES",
+   "detail": "Torino @ Genoa · at 68¢"
   },
   {
    "when": "Dec 6, 6:15 AM ET",
@@ -238,13 +273,6 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 6, 6:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
    "when": "Dec 6, 5:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -257,20 +285,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 5, 11:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
-   "when": "Dec 5, 11:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢"
   },
   {
    "when": "Dec 5, 11:30 PM ET",
@@ -306,20 +320,6 @@
    "kind": "College basketball",
    "title": "UC San Diego to win — NO",
    "detail": "UC San Diego @ UC Irvine · at 74¢"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Utah @ Los Angeles · at 73¢"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Dallas to win — YES",
-   "detail": "Dallas @ Vancouver · at 78¢"
   }
  ]
 }
