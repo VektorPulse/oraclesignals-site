@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 12:00 AM ET",
+ "updated": "Dec 6, 1:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 973,
+   "won": 976,
    "lost": 123
   },
   {
@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 177,
+   "won": 180,
    "lost": 57,
    "push": 0
   },
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 178,
-   "lost": 80,
+   "won": 180,
+   "lost": 82,
    "push": 0
   },
   {
@@ -80,11 +80,27 @@
  ],
  "calls": [
   {
-   "when": "Dec 6, 12:00 AM ET",
+   "when": "Dec 6, 1:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 12:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
    "result": "won"
   },
   {
@@ -96,14 +112,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 5, 11:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 5, 11:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -112,12 +120,28 @@
    "result": "won"
   },
   {
-   "when": "Dec 5, 11:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢",
+   "when": "Dec 5, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Seattle U −9.5 — NO",
+   "detail": "Seattle U @ San José State · at 74¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 5, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "UC Riverside −14.5 — NO",
+   "detail": "California Baptist @ UC Riverside · at 74¢",
    "result": "won"
+  },
+  {
+   "when": "Dec 5, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Utah Tech −9.5 — NO",
+   "detail": "Idaho State @ Utah Tech · at 74¢",
+   "result": "lost"
   },
   {
    "when": "Dec 5, 8:30 PM ET",
@@ -125,38 +149,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 8:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Oregon State −24.5 — NO",
-   "detail": "Southern Miss @ Oregon State · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 8:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Hampton to win — NO",
-   "detail": "Howard @ Hampton · at 77¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 8:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Weber State −2.5 — NO",
-   "detail": "Weber State @ Southern Utah · at 68¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 31.5 points — YES",
-   "detail": "UCLA @ Indiana · at 76¢",
    "result": "won"
   },
   {
@@ -168,20 +160,28 @@
    "result": "won"
   },
   {
+   "when": "Dec 5, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "UTSA −14.5 — NO",
+   "detail": "North Texas @ UTSA · at 76¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 48.5 points — YES",
+   "detail": "North Texas @ UTSA · at 73¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 5, 7:30 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Draw — NO",
    "detail": "Columbus @ New England · at 72¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 5, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Boston −7.5 — NO",
-   "detail": "Boston @ Detroit · at 57¢",
-   "result": "lost"
   },
   {
    "when": "Dec 5, 7:15 PM ET",
@@ -210,11 +210,25 @@
  ],
  "wins": [
   {
-   "when": "Dec 6, 12:00 AM ET",
+   "when": "Dec 6, 1:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 6, 12:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 6, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
   },
   {
    "when": "Dec 5, 11:45 PM ET",
@@ -224,13 +238,6 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 5, 11:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Dec 5, 11:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -238,11 +245,11 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Dec 5, 11:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢"
+   "when": "Dec 5, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "UC Riverside −14.5 — NO",
+   "detail": "California Baptist @ UC Riverside · at 74¢"
   },
   {
    "when": "Dec 5, 8:30 PM ET",
@@ -252,39 +259,25 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 5, 8:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Oregon State −24.5 — NO",
-   "detail": "Southern Miss @ Oregon State · at 72¢"
-  },
-  {
-   "when": "Dec 5, 8:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Hampton to win — NO",
-   "detail": "Howard @ Hampton · at 77¢"
-  },
-  {
-   "when": "Dec 5, 8:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Weber State −2.5 — NO",
-   "detail": "Weber State @ Southern Utah · at 68¢"
-  },
-  {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 31.5 points — YES",
-   "detail": "UCLA @ Indiana · at 76¢"
-  },
-  {
    "when": "Dec 5, 8:00 PM ET",
    "emoji": "🎓",
    "kind": "College football",
    "title": "Indiana −24.5 — NO",
    "detail": "UCLA @ Indiana · at 77¢"
+  },
+  {
+   "when": "Dec 5, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "UTSA −14.5 — NO",
+   "detail": "North Texas @ UTSA · at 76¢"
+  },
+  {
+   "when": "Dec 5, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 48.5 points — YES",
+   "detail": "North Texas @ UTSA · at 73¢"
   },
   {
    "when": "Dec 5, 7:30 PM ET",
@@ -306,6 +299,13 @@
    "kind": "NHL",
    "title": "Over 7.5 goals — NO",
    "detail": "Toronto @ Carolina · at 70¢"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Winnipeg −2.5 — NO",
+   "detail": "Winnipeg @ Vegas · at 87¢"
   },
   {
    "when": "Dec 5, 6:30 PM ET",
