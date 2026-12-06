@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 11:45 AM ET",
+ "updated": "Dec 6, 1:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 987,
+   "won": 989,
    "lost": 123
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 189,
-   "lost": 74,
+   "won": 201,
+   "lost": 75,
    "push": 0
   },
   {
@@ -80,19 +80,27 @@
  ],
  "calls": [
   {
+   "when": "Dec 6, 1:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 12:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 6, 11:45 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 11:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
    "result": "won"
   },
   {
@@ -112,14 +120,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 10:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 6, 9:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -128,35 +128,35 @@
    "result": "won"
   },
   {
+   "when": "Dec 6, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 5.5 goals — NO",
+   "detail": "Dortmund @ Schalke · at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Dortmund −2.5 — NO",
+   "detail": "Dortmund @ Schalke · at 82¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 9:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Lyon @ Troyes · at 73¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 6, 7:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 7:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Burnley −1.5 — NO",
-   "detail": "Preston @ Burnley · at 68¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 7:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Preston @ Burnley · at 64¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 6:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Torino @ Genoa · at 68¢",
    "result": "won"
   },
   {
@@ -210,18 +210,25 @@
  ],
  "wins": [
   {
+   "when": "Dec 6, 1:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 6, 12:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
    "when": "Dec 6, 11:45 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 6, 11:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
   },
   {
    "when": "Dec 6, 11:00 AM ET",
@@ -238,13 +245,6 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 6, 10:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
    "when": "Dec 6, 9:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -252,32 +252,32 @@
    "detail": "called at 90¢"
   },
   {
+   "when": "Dec 6, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 5.5 goals — NO",
+   "detail": "Dortmund @ Schalke · at 92¢"
+  },
+  {
+   "when": "Dec 6, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Dortmund −2.5 — NO",
+   "detail": "Dortmund @ Schalke · at 82¢"
+  },
+  {
+   "when": "Dec 6, 9:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Lyon @ Troyes · at 73¢"
+  },
+  {
    "when": "Dec 6, 7:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 6, 7:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Burnley −1.5 — NO",
-   "detail": "Preston @ Burnley · at 68¢"
-  },
-  {
-   "when": "Dec 6, 7:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Preston @ Burnley · at 64¢"
-  },
-  {
-   "when": "Dec 6, 6:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Torino @ Genoa · at 68¢"
   },
   {
    "when": "Dec 6, 6:15 AM ET",
