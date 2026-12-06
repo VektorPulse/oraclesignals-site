@@ -1,9 +1,9 @@
 {
- "updated": "Dec 6, 10:00 AM ET",
+ "updated": "Dec 6, 11:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 734,
+  "won": 735,
   "lost": 75,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 985,
+   "won": 986,
    "lost": 123
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 186,
+   "won": 189,
    "lost": 74,
    "push": 0
   },
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 6, 11:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 11:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
   {
    "when": "Dec 6, 10:00 AM ET",
    "emoji": "₿",
@@ -120,11 +136,19 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 6:30 AM ET",
+   "when": "Dec 6, 7:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Torino to win — NO",
-   "detail": "Torino @ Genoa · at 74¢",
+   "title": "Burnley −1.5 — NO",
+   "detail": "Preston @ Burnley · at 68¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 7:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Preston @ Burnley · at 64¢",
    "result": "won"
   },
   {
@@ -144,28 +168,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 6:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 6, 5:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 6, 4:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "lost"
   },
   {
    "when": "Dec 5, 11:30 PM ET",
@@ -198,17 +206,23 @@
    "title": "Colorado State −2.5 — NO",
    "detail": "Colorado State @ Colorado · at 69¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "UC San Diego to win — NO",
-   "detail": "UC San Diego @ UC Irvine · at 74¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 6, 11:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 6, 11:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 6, 10:00 AM ET",
    "emoji": "₿",
@@ -245,11 +259,18 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Dec 6, 6:30 AM ET",
+   "when": "Dec 6, 7:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Torino to win — NO",
-   "detail": "Torino @ Genoa · at 74¢"
+   "title": "Burnley −1.5 — NO",
+   "detail": "Preston @ Burnley · at 68¢"
+  },
+  {
+   "when": "Dec 6, 7:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Preston @ Burnley · at 64¢"
   },
   {
    "when": "Dec 6, 6:30 AM ET",
@@ -266,25 +287,11 @@
    "detail": "called at 93¢"
   },
   {
-   "when": "Dec 6, 6:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
    "when": "Dec 6, 5:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 6, 2:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 89¢"
   },
   {
    "when": "Dec 5, 11:30 PM ET",
@@ -313,13 +320,6 @@
    "kind": "College basketball",
    "title": "Colorado State −2.5 — NO",
    "detail": "Colorado State @ Colorado · at 69¢"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "UC San Diego to win — NO",
-   "detail": "UC San Diego @ UC Irvine · at 74¢"
   }
  ]
 }
