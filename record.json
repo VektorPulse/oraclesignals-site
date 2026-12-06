@@ -1,9 +1,9 @@
 {
- "updated": "Dec 6, 1:15 AM ET",
+ "updated": "Dec 6, 2:45 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 728,
+  "won": 729,
   "lost": 74,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 976,
+   "won": 977,
    "lost": 123
   },
   {
@@ -66,7 +66,7 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 182,
+   "won": 183,
    "lost": 82,
    "push": 0
   },
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 6, 2:45 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 2:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
   {
    "when": "Dec 6, 1:15 AM ET",
    "emoji": "🐕",
@@ -96,14 +112,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 12:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 5, 11:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -117,6 +125,14 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 11:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Gonzaga −4.5 — NO",
+   "detail": "Gonzaga @ UCLA · at 68¢",
    "result": "won"
   },
   {
@@ -168,14 +184,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Dallas @ Vancouver · at 74¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 5, 8:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -198,17 +206,23 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 5, 5:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 6, 2:45 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 6, 2:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
   {
    "when": "Dec 6, 1:15 AM ET",
    "emoji": "🐕",
@@ -224,13 +238,6 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 6, 12:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
    "when": "Dec 5, 11:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -243,6 +250,13 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 5, 11:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Gonzaga −4.5 — NO",
+   "detail": "Gonzaga @ UCLA · at 68¢"
   },
   {
    "when": "Dec 5, 10:00 PM ET",
@@ -287,13 +301,6 @@
    "detail": "Dallas @ Vancouver · at 78¢"
   },
   {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Dallas @ Vancouver · at 74¢"
-  },
-  {
    "when": "Dec 5, 8:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 5, 5:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 88¢"
   }
  ]
 }
