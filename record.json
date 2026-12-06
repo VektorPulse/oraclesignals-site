@@ -1,9 +1,9 @@
 {
- "updated": "Dec 6, 3:15 PM ET",
+ "updated": "Dec 6, 4:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 737,
+  "won": 739,
   "lost": 75,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 990,
+   "won": 993,
    "lost": 123
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 206,
-   "lost": 76,
+   "won": 211,
+   "lost": 79,
    "push": 0
   },
   {
@@ -66,7 +66,7 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 183,
+   "won": 189,
    "lost": 82,
    "push": 0
   },
@@ -80,11 +80,43 @@
  ],
  "calls": [
   {
-   "when": "Dec 6, 3:15 PM ET",
+   "when": "Dec 6, 4:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 4:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 4:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 3:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
    "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 3:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 90¢",
    "result": "won"
   },
   {
@@ -104,44 +136,52 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 1:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
+   "when": "Dec 6, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Valencia to win — NO",
+   "detail": "Valencia @ Getafe · at 69¢",
+   "result": "lost"
   },
   {
    "when": "Dec 6, 12:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 11:30 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Spurs to win — NO",
-   "detail": "Arsenal @ Spurs · at 77¢",
-   "result": "won"
+   "title": "Over 2.5 goals — NO",
+   "detail": "Valencia @ Getafe · at 68¢",
+   "result": "lost"
   },
   {
-   "when": "Dec 6, 11:30 AM ET",
+   "when": "Dec 6, 12:00 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Draw — NO",
-   "detail": "Stuttgart @ Elversberg · at 78¢",
+   "detail": "Cincinnati @ Charlotte · at 75¢",
    "result": "won"
   },
   {
-   "when": "Dec 6, 11:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 4.5 goals — NO",
-   "detail": "Stuttgart @ Elversberg · at 70¢",
-   "result": "lost"
+   "when": "Dec 6, 12:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "South Carolina −19.5 — NO",
+   "detail": "UT Martin @ South Carolina · at 68¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 12:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Florida −20.5 — YES",
+   "detail": "Vermont @ Florida · at 83¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 12:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 149.5 points — NO",
+   "detail": "Vermont @ Florida · at 73¢",
+   "result": "won"
   },
   {
    "when": "Dec 6, 11:00 AM ET",
@@ -160,61 +200,49 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 9:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 7:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 11:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Gonzaga −4.5 — NO",
-   "detail": "Gonzaga @ UCLA · at 68¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 5, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
    "title": "Portland −6.5 — NO",
    "detail": "Memphis @ Portland · at 57¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Portland −5.5 — NO",
-   "detail": "Memphis @ Portland · at 54¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Colorado State −2.5 — NO",
-   "detail": "Colorado State @ Colorado · at 69¢",
-   "result": "won"
   }
  ],
  "wins": [
   {
-   "when": "Dec 6, 3:15 PM ET",
+   "when": "Dec 6, 4:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 6, 4:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 6, 4:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 6, 3:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
    "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 6, 3:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 90¢"
   },
   {
    "when": "Dec 6, 3:00 PM ET",
@@ -231,32 +259,32 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 6, 1:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 6, 12:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 6, 11:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Spurs to win — NO",
-   "detail": "Arsenal @ Spurs · at 77¢"
-  },
-  {
-   "when": "Dec 6, 11:30 AM ET",
+   "when": "Dec 6, 12:00 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Draw — NO",
-   "detail": "Stuttgart @ Elversberg · at 78¢"
+   "detail": "Cincinnati @ Charlotte · at 75¢"
+  },
+  {
+   "when": "Dec 6, 12:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "South Carolina −19.5 — NO",
+   "detail": "UT Martin @ South Carolina · at 68¢"
+  },
+  {
+   "when": "Dec 6, 12:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Florida −20.5 — YES",
+   "detail": "Vermont @ Florida · at 83¢"
+  },
+  {
+   "when": "Dec 6, 12:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 149.5 points — NO",
+   "detail": "Vermont @ Florida · at 73¢"
   },
   {
    "when": "Dec 6, 11:00 AM ET",
@@ -271,27 +299,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 6, 9:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 6, 7:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 5, 11:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Gonzaga −4.5 — NO",
-   "detail": "Gonzaga @ UCLA · at 68¢"
   },
   {
    "when": "Dec 5, 10:00 PM ET",
@@ -309,17 +316,10 @@
   },
   {
    "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Colorado State −2.5 — NO",
-   "detail": "Colorado State @ Colorado · at 69¢"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "UC San Diego to win — NO",
-   "detail": "UC San Diego @ UC Irvine · at 74¢"
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Utah @ Los Angeles · at 73¢"
   }
  ]
 }
