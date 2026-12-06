@@ -1,9 +1,9 @@
 {
- "updated": "Dec 5, 11:00 PM ET",
+ "updated": "Dec 6, 12:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 726,
+  "won": 728,
   "lost": 74,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 970,
+   "won": 973,
    "lost": 123
   },
   {
@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 175,
+   "won": 177,
    "lost": 57,
    "push": 0
   },
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 169,
-   "lost": 78,
+   "won": 178,
+   "lost": 80,
    "push": 0
   },
   {
@@ -80,19 +80,43 @@
  ],
  "calls": [
   {
-   "when": "Dec 5, 11:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 10:15 PM ET",
+   "when": "Dec 6, 12:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 11:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 11:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 11:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 11:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢",
    "result": "won"
   },
   {
@@ -105,10 +129,42 @@
   },
   {
    "when": "Dec 5, 8:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Oregon State −24.5 — NO",
+   "detail": "Southern Miss @ Oregon State · at 72¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Hampton to win — NO",
+   "detail": "Howard @ Hampton · at 77¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Weber State −2.5 — NO",
+   "detail": "Weber State @ Southern Utah · at 68¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 31.5 points — YES",
+   "detail": "UCLA @ Indiana · at 76¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Indiana −24.5 — NO",
+   "detail": "UCLA @ Indiana · at 77¢",
    "result": "won"
   },
   {
@@ -128,51 +184,11 @@
    "result": "lost"
   },
   {
-   "when": "Dec 5, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Boston −6.5 — NO",
-   "detail": "Boston @ Detroit · at 55¢",
-   "result": "lost"
-  },
-  {
    "when": "Dec 5, 7:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Charleston Southern −6.5 — NO",
-   "detail": "Charleston Southern @ South Carolina State · at 68¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Duquesne −16.5 — NO",
-   "detail": "Kansas City @ Duquesne · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Boise State −1.5 — NO",
-   "detail": "Boise State @ Wichita State · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Toronto @ Carolina · at 70¢",
    "result": "won"
   },
   {
@@ -190,38 +206,43 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 88¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 5, 1:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 95¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 1:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
   }
  ],
  "wins": [
   {
-   "when": "Dec 5, 11:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 5, 10:15 PM ET",
+   "when": "Dec 6, 12:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢"
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 5, 11:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Dec 5, 11:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 5, 11:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 5, 11:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢"
   },
   {
    "when": "Dec 5, 8:30 PM ET",
@@ -232,10 +253,38 @@
   },
   {
    "when": "Dec 5, 8:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢"
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Oregon State −24.5 — NO",
+   "detail": "Southern Miss @ Oregon State · at 72¢"
+  },
+  {
+   "when": "Dec 5, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Hampton to win — NO",
+   "detail": "Howard @ Hampton · at 77¢"
+  },
+  {
+   "when": "Dec 5, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Weber State −2.5 — NO",
+   "detail": "Weber State @ Southern Utah · at 68¢"
+  },
+  {
+   "when": "Dec 5, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 31.5 points — YES",
+   "detail": "UCLA @ Indiana · at 76¢"
+  },
+  {
+   "when": "Dec 5, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Indiana −24.5 — NO",
+   "detail": "UCLA @ Indiana · at 77¢"
   },
   {
    "when": "Dec 5, 7:30 PM ET",
@@ -253,45 +302,10 @@
   },
   {
    "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Charleston Southern −6.5 — NO",
-   "detail": "Charleston Southern @ South Carolina State · at 68¢"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Duquesne −16.5 — NO",
-   "detail": "Kansas City @ Duquesne · at 73¢"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Boise State −1.5 — NO",
-   "detail": "Boise State @ Wichita State · at 70¢"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
    "title": "Over 7.5 goals — NO",
    "detail": "Toronto @ Carolina · at 70¢"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Winnipeg −2.5 — NO",
-   "detail": "Winnipeg @ Vegas · at 87¢"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Winnipeg @ Vegas · at 72¢"
   },
   {
    "when": "Dec 5, 6:30 PM ET",
@@ -305,20 +319,6 @@
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 5, 1:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 95¢"
-  },
-  {
-   "when": "Dec 5, 1:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢"
   }
  ]
