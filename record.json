@@ -59,21 +59,21 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 271,
+   "won": 273,
    "lost": 122,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 180,
+   "won": 182,
    "lost": 82,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 52,
+   "won": 57,
    "lost": 19,
    "push": 0
   }
@@ -120,28 +120,60 @@
    "result": "won"
   },
   {
-   "when": "Dec 5, 9:00 PM ET",
+   "when": "Dec 5, 10:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Seattle U −9.5 — NO",
-   "detail": "Seattle U @ San José State · at 74¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 5, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "UC Riverside −14.5 — NO",
-   "detail": "California Baptist @ UC Riverside · at 74¢",
+   "kind": "NBA",
+   "title": "Portland −6.5 — NO",
+   "detail": "Memphis @ Portland · at 57¢",
    "result": "won"
   },
   {
-   "when": "Dec 5, 9:00 PM ET",
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Portland −5.5 — NO",
+   "detail": "Memphis @ Portland · at 54¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Utah Tech −9.5 — NO",
-   "detail": "Idaho State @ Utah Tech · at 74¢",
-   "result": "lost"
+   "title": "Colorado State −2.5 — NO",
+   "detail": "Colorado State @ Colorado · at 69¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "UC San Diego to win — NO",
+   "detail": "UC San Diego @ UC Irvine · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Utah @ Los Angeles · at 73¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Dallas to win — YES",
+   "detail": "Dallas @ Vancouver · at 78¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Dallas @ Vancouver · at 74¢",
+   "result": "won"
   },
   {
    "when": "Dec 5, 8:30 PM ET",
@@ -149,38 +181,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Indiana −24.5 — NO",
-   "detail": "UCLA @ Indiana · at 77¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "UTSA −14.5 — NO",
-   "detail": "North Texas @ UTSA · at 76¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 48.5 points — YES",
-   "detail": "North Texas @ UTSA · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 7:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Columbus @ New England · at 72¢",
    "result": "won"
   },
   {
@@ -245,11 +245,53 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Dec 5, 9:00 PM ET",
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Portland −6.5 — NO",
+   "detail": "Memphis @ Portland · at 57¢"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Portland −5.5 — NO",
+   "detail": "Memphis @ Portland · at 54¢"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "UC Riverside −14.5 — NO",
-   "detail": "California Baptist @ UC Riverside · at 74¢"
+   "title": "Colorado State −2.5 — NO",
+   "detail": "Colorado State @ Colorado · at 69¢"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "UC San Diego to win — NO",
+   "detail": "UC San Diego @ UC Irvine · at 74¢"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Utah @ Los Angeles · at 73¢"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Dallas to win — YES",
+   "detail": "Dallas @ Vancouver · at 78¢"
+  },
+  {
+   "when": "Dec 5, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Dallas @ Vancouver · at 74¢"
   },
   {
    "when": "Dec 5, 8:30 PM ET",
@@ -259,53 +301,11 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Indiana −24.5 — NO",
-   "detail": "UCLA @ Indiana · at 77¢"
-  },
-  {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "UTSA −14.5 — NO",
-   "detail": "North Texas @ UTSA · at 76¢"
-  },
-  {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 48.5 points — YES",
-   "detail": "North Texas @ UTSA · at 73¢"
-  },
-  {
-   "when": "Dec 5, 7:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Columbus @ New England · at 72¢"
-  },
-  {
    "when": "Dec 5, 7:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Toronto @ Carolina · at 70¢"
-  },
-  {
-   "when": "Dec 5, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Winnipeg −2.5 — NO",
-   "detail": "Winnipeg @ Vegas · at 87¢"
   },
   {
    "when": "Dec 5, 6:30 PM ET",
