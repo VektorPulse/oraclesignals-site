@@ -1,9 +1,9 @@
 {
- "updated": "Dec 6, 4:15 PM ET",
+ "updated": "Dec 6, 4:30 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 739,
+  "won": 740,
   "lost": 75,
   "since": "Oct 8, 2026"
  },
@@ -31,8 +31,8 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 137,
-   "lost": 47,
+   "won": 146,
+   "lost": 55,
    "push": 0
   },
   {
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 189,
-   "lost": 82,
+   "won": 203,
+   "lost": 87,
    "push": 0
   },
   {
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 6, 4:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
   {
    "when": "Dec 6, 4:15 PM ET",
    "emoji": "₿",
@@ -136,6 +144,54 @@
    "result": "won"
   },
   {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Buccaneers −10.5 — NO",
+   "detail": "Chargers @ Buccaneers · at 68¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Xavier Restrepo 3+ catches — NO",
+   "detail": "Commanders @ Titans · at 75¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Commanders −9.5 — NO",
+   "detail": "Commanders @ Titans · at 70¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 137.5 points — YES",
+   "detail": "Massachusetts @ Wake Forest · at 71¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 137.5 points — YES",
+   "detail": "Princeton @ Northeastern · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Princeton −7.5 — NO",
+   "detail": "Princeton @ Northeastern · at 74¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 6, 12:30 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
@@ -144,71 +200,22 @@
    "result": "lost"
   },
   {
-   "when": "Dec 6, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 2.5 goals — NO",
-   "detail": "Valencia @ Getafe · at 68¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 6, 12:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Cincinnati @ Charlotte · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 12:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "South Carolina −19.5 — NO",
-   "detail": "UT Martin @ South Carolina · at 68¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 12:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Florida −20.5 — YES",
-   "detail": "Vermont @ Florida · at 83¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 12:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 149.5 points — NO",
-   "detail": "Vermont @ Florida · at 73¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 6, 11:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 90¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 6, 10:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Portland −6.5 — NO",
-   "detail": "Memphis @ Portland · at 57¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 6, 4:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 6, 4:15 PM ET",
    "emoji": "₿",
@@ -259,6 +266,41 @@
    "detail": "called at 88¢"
   },
   {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Buccaneers −10.5 — NO",
+   "detail": "Chargers @ Buccaneers · at 68¢"
+  },
+  {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Commanders −9.5 — NO",
+   "detail": "Commanders @ Titans · at 70¢"
+  },
+  {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 137.5 points — YES",
+   "detail": "Massachusetts @ Wake Forest · at 71¢"
+  },
+  {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 137.5 points — YES",
+   "detail": "Princeton @ Northeastern · at 74¢"
+  },
+  {
+   "when": "Dec 6, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Princeton −7.5 — NO",
+   "detail": "Princeton @ Northeastern · at 74¢"
+  },
+  {
    "when": "Dec 6, 12:00 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
@@ -266,35 +308,7 @@
    "detail": "Cincinnati @ Charlotte · at 75¢"
   },
   {
-   "when": "Dec 6, 12:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "South Carolina −19.5 — NO",
-   "detail": "UT Martin @ South Carolina · at 68¢"
-  },
-  {
-   "when": "Dec 6, 12:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Florida −20.5 — YES",
-   "detail": "Vermont @ Florida · at 83¢"
-  },
-  {
-   "when": "Dec 6, 12:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 149.5 points — NO",
-   "detail": "Vermont @ Florida · at 73¢"
-  },
-  {
    "when": "Dec 6, 11:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 6, 10:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
@@ -306,20 +320,6 @@
    "kind": "NBA",
    "title": "Portland −6.5 — NO",
    "detail": "Memphis @ Portland · at 57¢"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Portland −5.5 — NO",
-   "detail": "Memphis @ Portland · at 54¢"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Utah @ Los Angeles · at 73¢"
   }
  ]
 }
