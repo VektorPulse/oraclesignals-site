@@ -1,9 +1,9 @@
 {
- "updated": "Dec 6, 4:30 PM ET",
+ "updated": "Dec 6, 6:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 740,
+  "won": 744,
   "lost": 75,
   "since": "Oct 8, 2026"
  },
@@ -17,13 +17,13 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 993,
+   "won": 995,
    "lost": 123
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 171,
+   "won": 172,
    "lost": 19
   }
  ],
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 211,
+   "won": 215,
    "lost": 79,
    "push": 0
   },
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 203,
-   "lost": 87,
+   "won": 213,
+   "lost": 93,
    "push": 0
   },
   {
@@ -79,6 +79,62 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 6, 6:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 6:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 6:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 6:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 5:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 5:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 5:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
   {
    "when": "Dec 6, 4:30 PM ET",
    "emoji": "₿",
@@ -104,111 +160,104 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 4:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 3:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 3:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 3:00 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 1:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Buccaneers −10.5 — NO",
-   "detail": "Chargers @ Buccaneers · at 68¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Xavier Restrepo 3+ catches — NO",
-   "detail": "Commanders @ Titans · at 75¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Commanders −9.5 — NO",
-   "detail": "Commanders @ Titans · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 137.5 points — YES",
-   "detail": "Massachusetts @ Wake Forest · at 71¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 137.5 points — YES",
-   "detail": "Princeton @ Northeastern · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Princeton −7.5 — NO",
-   "detail": "Princeton @ Northeastern · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 12:30 PM ET",
+   "when": "Dec 6, 2:45 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Valencia to win — NO",
-   "detail": "Valencia @ Getafe · at 69¢",
+   "title": "Draw — NO",
+   "detail": "Parma @ Milan · at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Nice −1.5 — NO",
+   "detail": "Nice @ Marseille · at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Nice to win — NO",
+   "detail": "Nice @ Marseille · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 157.5 points — NO",
+   "detail": "Navy @ Air Force · at 73¢",
    "result": "lost"
   },
   {
-   "when": "Dec 6, 11:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢",
+   "when": "Dec 6, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Saint Louis −30.5 — NO",
+   "detail": "Southeast Missouri State @ Saint Louis · at 69¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 154.5 points — YES",
+   "detail": "Southeast Missouri State @ Saint Louis · at 67¢",
    "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 6, 6:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 6, 6:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 6, 6:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 6, 6:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 6, 5:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 6, 5:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 6, 5:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 6, 4:30 PM ET",
    "emoji": "₿",
@@ -231,39 +280,39 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 6, 4:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢"
+   "when": "Dec 6, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Parma @ Milan · at 85¢"
   },
   {
-   "when": "Dec 6, 3:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢"
+   "when": "Dec 6, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Nice −1.5 — NO",
+   "detail": "Nice @ Marseille · at 90¢"
   },
   {
-   "when": "Dec 6, 3:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢"
+   "when": "Dec 6, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Nice to win — NO",
+   "detail": "Nice @ Marseille · at 74¢"
   },
   {
-   "when": "Dec 6, 3:00 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 92¢"
+   "when": "Dec 6, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Saint Louis −30.5 — NO",
+   "detail": "Southeast Missouri State @ Saint Louis · at 69¢"
   },
   {
-   "when": "Dec 6, 1:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 88¢"
+   "when": "Dec 6, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 154.5 points — YES",
+   "detail": "Southeast Missouri State @ Saint Louis · at 67¢"
   },
   {
    "when": "Dec 6, 1:00 PM ET",
@@ -271,55 +320,6 @@
    "kind": "NFL",
    "title": "Buccaneers −10.5 — NO",
    "detail": "Chargers @ Buccaneers · at 68¢"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Commanders −9.5 — NO",
-   "detail": "Commanders @ Titans · at 70¢"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 137.5 points — YES",
-   "detail": "Massachusetts @ Wake Forest · at 71¢"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 137.5 points — YES",
-   "detail": "Princeton @ Northeastern · at 74¢"
-  },
-  {
-   "when": "Dec 6, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Princeton −7.5 — NO",
-   "detail": "Princeton @ Northeastern · at 74¢"
-  },
-  {
-   "when": "Dec 6, 12:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Cincinnati @ Charlotte · at 75¢"
-  },
-  {
-   "when": "Dec 6, 11:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 5, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Portland −6.5 — NO",
-   "detail": "Memphis @ Portland · at 57¢"
   }
  ]
 }
