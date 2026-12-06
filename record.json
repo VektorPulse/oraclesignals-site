@@ -1,5 +1,5 @@
 {
- "updated": "Dec 5, 10:15 PM ET",
+ "updated": "Dec 5, 11:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 969,
+   "won": 970,
    "lost": 123
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 183,
+   "won": 184,
    "lost": 74,
    "push": 0
   },
@@ -60,25 +60,33 @@
    "label": "NBA",
    "emoji": "🏀",
    "won": 271,
-   "lost": 120,
+   "lost": 122,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 162,
-   "lost": 74,
+   "won": 169,
+   "lost": 78,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 42,
-   "lost": 18,
+   "won": 52,
+   "lost": 19,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 5, 11:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
   {
    "when": "Dec 5, 10:15 PM ET",
    "emoji": "🐕",
@@ -104,12 +112,28 @@
    "result": "won"
   },
   {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢",
+   "when": "Dec 5, 7:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Columbus @ New England · at 72¢",
    "result": "won"
+  },
+  {
+   "when": "Dec 5, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Boston −7.5 — NO",
+   "detail": "Boston @ Detroit · at 57¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 5, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Boston −6.5 — NO",
+   "detail": "Boston @ Detroit · at 55¢",
+   "result": "lost"
   },
   {
    "when": "Dec 5, 7:15 PM ET",
@@ -117,6 +141,38 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Charleston Southern −6.5 — NO",
+   "detail": "Charleston Southern @ South Carolina State · at 68¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Duquesne −16.5 — NO",
+   "detail": "Kansas City @ Duquesne · at 73¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Boise State −1.5 — NO",
+   "detail": "Boise State @ Wichita State · at 70¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Toronto @ Carolina · at 70¢",
    "result": "won"
   },
   {
@@ -150,65 +206,16 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 4, 10:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 4, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 4, 4:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 4, 3:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 4, 2:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 4, 2:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 2, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 221.5 points — NO",
-   "detail": "Toronto @ San Antonio · at 65¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 5, 11:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
   {
    "when": "Dec 5, 10:15 PM ET",
    "emoji": "🐕",
@@ -231,11 +238,11 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 5, 8:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢"
+   "when": "Dec 5, 7:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Columbus @ New England · at 72¢"
   },
   {
    "when": "Dec 5, 7:15 PM ET",
@@ -243,6 +250,48 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Charleston Southern −6.5 — NO",
+   "detail": "Charleston Southern @ South Carolina State · at 68¢"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Duquesne −16.5 — NO",
+   "detail": "Kansas City @ Duquesne · at 73¢"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Boise State −1.5 — NO",
+   "detail": "Boise State @ Wichita State · at 70¢"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Toronto @ Carolina · at 70¢"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Winnipeg −2.5 — NO",
+   "detail": "Winnipeg @ Vegas · at 87¢"
+  },
+  {
+   "when": "Dec 5, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Winnipeg @ Vegas · at 72¢"
   },
   {
    "when": "Dec 5, 6:30 PM ET",
@@ -271,55 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 4, 10:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 4, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 4, 4:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 4, 3:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
-   "when": "Dec 4, 2:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 2, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "San Antonio −18.5 — NO",
-   "detail": "Toronto @ San Antonio · at 64¢"
-  },
-  {
-   "when": "Dec 2, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "San Antonio −17.5 — NO",
-   "detail": "Toronto @ San Antonio · at 62¢"
   }
  ]
 }
