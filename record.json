@@ -1,9 +1,9 @@
 {
- "updated": "Dec 7, 10:15 AM ET",
+ "updated": "Dec 7, 11:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 754,
+  "won": 755,
   "lost": 75,
   "since": "Oct 8, 2026"
  },
@@ -11,13 +11,13 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 579,
+   "won": 580,
    "lost": 81
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1005,
+   "won": 1006,
    "lost": 127
   },
   {
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Dec 7, 11:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 10:45 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 10:30 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 7, 10:15 AM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -136,22 +160,6 @@
    "result": "lost"
   },
   {
-   "when": "Dec 7, 7:45 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 95¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 7, 7:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 7, 7:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -198,17 +206,30 @@
    "title": "Jamal Murray 30+ points — NO",
    "detail": "Sacramento @ Denver · at 75¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 6, 8:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 7, 11:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 7, 10:45 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 7, 10:30 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 95¢"
+  },
   {
    "when": "Dec 7, 10:15 AM ET",
    "emoji": "🪙",
@@ -243,20 +264,6 @@
    "kind": "Gold call",
    "title": "Gold DOWN in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 7, 7:45 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 95¢"
-  },
-  {
-   "when": "Dec 7, 7:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢"
   },
   {
    "when": "Dec 7, 7:00 AM ET",
@@ -306,13 +313,6 @@
    "kind": "NBA",
    "title": "Denver −20.5 — NO",
    "detail": "Sacramento @ Denver · at 70¢"
-  },
-  {
-   "when": "Dec 6, 8:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 85¢"
   },
   {
    "when": "Dec 6, 8:20 PM ET",
