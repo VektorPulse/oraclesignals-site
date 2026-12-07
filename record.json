@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 3:00 PM ET",
+ "updated": "Dec 7, 4:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 588,
+   "won": 590,
    "lost": 82
   },
   {
@@ -23,7 +23,7 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 195,
+   "won": 196,
    "lost": 20
   }
  ],
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 218,
+   "won": 220,
    "lost": 80,
    "push": 0
   },
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Dec 7, 4:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 3:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 3:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 7, 3:00 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -96,22 +120,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 7, 2:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 7, 2:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 7, 1:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -152,11 +160,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 7, 1:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢",
+   "when": "Dec 7, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Sassuolo @ Venezia · at 72¢",
    "result": "won"
   },
   {
@@ -198,17 +206,30 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 6, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jamal Murray 30+ points — NO",
-   "detail": "Sacramento @ Denver · at 75¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 7, 4:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 7, 3:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 7, 3:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 7, 3:00 PM ET",
    "emoji": "🪙",
@@ -222,13 +243,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 7, 2:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 93¢"
   },
   {
    "when": "Dec 7, 1:45 PM ET",
@@ -266,11 +280,11 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 7, 1:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢"
+   "when": "Dec 7, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Sassuolo @ Venezia · at 72¢"
   },
   {
    "when": "Dec 7, 10:45 AM ET",
@@ -306,20 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 6, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jamal Murray 30+ points — NO",
-   "detail": "Sacramento @ Denver · at 75¢"
-  },
-  {
-   "when": "Dec 6, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Denver −20.5 — NO",
-   "detail": "Sacramento @ Denver · at 70¢"
   }
  ]
 }
