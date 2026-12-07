@@ -1,9 +1,9 @@
 {
- "updated": "Dec 6, 7:15 PM ET",
+ "updated": "Dec 6, 8:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 746,
+  "won": 748,
   "lost": 75,
   "since": "Oct 8, 2026"
  },
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 564,
+   "won": 565,
    "lost": 78
   },
   {
@@ -23,7 +23,7 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 173,
+   "won": 174,
    "lost": 19
   }
  ],
@@ -31,8 +31,8 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 146,
-   "lost": 55,
+   "won": 151,
+   "lost": 57,
    "push": 0
   },
   {
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 219,
-   "lost": 93,
+   "won": 229,
+   "lost": 98,
    "push": 0
   },
   {
@@ -79,6 +79,38 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 6, 8:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 8:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 7:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 6, 7:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
   {
    "when": "Dec 6, 7:15 PM ET",
    "emoji": "🪙",
@@ -136,14 +168,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 6:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 6, 6:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -176,39 +200,43 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 5:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 5:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jabari Smith Jr. 10+ points — YES",
-   "detail": "Phoenix @ Houston · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Phoenix to win — NO",
-   "detail": "Phoenix @ Houston · at 80¢",
+   "when": "Dec 6, 4:25 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Vikings to win — YES",
+   "detail": "Panthers @ Vikings · at 74¢",
    "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 6, 8:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 6, 8:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 6, 7:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 6, 7:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
   {
    "when": "Dec 6, 7:15 PM ET",
    "emoji": "🪙",
@@ -259,13 +287,6 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Dec 6, 6:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
    "when": "Dec 6, 6:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -294,32 +315,11 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 6, 5:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 6, 5:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 6, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jabari Smith Jr. 10+ points — YES",
-   "detail": "Phoenix @ Houston · at 75¢"
-  },
-  {
-   "when": "Dec 6, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Phoenix to win — NO",
-   "detail": "Phoenix @ Houston · at 80¢"
+   "when": "Dec 6, 4:25 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Vikings to win — YES",
+   "detail": "Panthers @ Vikings · at 74¢"
   }
  ]
 }
