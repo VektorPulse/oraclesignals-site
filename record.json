@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 4:15 PM ET",
+ "updated": "Dec 7, 5:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,13 +17,13 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1011,
+   "won": 1013,
    "lost": 128
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 196,
+   "won": 197,
    "lost": 20
   }
  ],
@@ -73,12 +73,36 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 69,
+   "won": 71,
    "lost": 20,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 7, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 4:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 4:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
   {
    "when": "Dec 7, 4:15 PM ET",
    "emoji": "🪙",
@@ -128,14 +152,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 7, 1:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 7, 1:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -144,27 +160,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 7, 1:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 7, 1:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 7, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Sassuolo @ Venezia · at 72¢",
+   "when": "Dec 7, 1:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Colorado @ New York · at 74¢",
    "result": "won"
   },
   {
@@ -210,6 +210,27 @@
  ],
  "wins": [
   {
+   "when": "Dec 7, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 7, 4:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 7, 4:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
    "when": "Dec 7, 4:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -252,13 +273,6 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 7, 1:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
    "when": "Dec 7, 1:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -266,25 +280,11 @@
    "detail": "called at 91¢"
   },
   {
-   "when": "Dec 7, 1:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 7, 1:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 7, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Sassuolo @ Venezia · at 72¢"
+   "when": "Dec 7, 1:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Colorado @ New York · at 74¢"
   },
   {
    "when": "Dec 7, 10:45 AM ET",
