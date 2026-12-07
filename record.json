@@ -1,5 +1,5 @@
 {
- "updated": "Dec 6, 9:15 PM ET",
+ "updated": "Dec 6, 10:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -12,7 +12,7 @@
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
    "won": 567,
-   "lost": 78
+   "lost": 79
   },
   {
    "label": "DOGE 15-minute calls",
@@ -23,7 +23,7 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 177,
+   "won": 178,
    "lost": 19
   }
  ],
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 216,
+   "won": 218,
    "lost": 80,
    "push": 0
   },
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 277,
+   "won": 280,
    "lost": 122,
    "push": 0
   },
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 6, 10:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 6, 10:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
   {
    "when": "Dec 6, 9:15 PM ET",
    "emoji": "₿",
@@ -128,14 +144,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 8:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 6, 8:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -149,14 +157,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 6, 7:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 94¢",
    "result": "won"
   },
   {
@@ -192,23 +192,30 @@
    "result": "won"
   },
   {
-   "when": "Dec 6, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
+   "when": "Dec 6, 6:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 1.5 goals — YES",
+   "detail": "San Jose @ Vancouver · at 85¢",
    "result": "won"
   },
   {
-   "when": "Dec 6, 5:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Milwaukee −6.5 — NO",
-   "detail": "Milwaukee @ Utah · at 74¢",
+   "when": "Dec 6, 6:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Vancouver to win — YES",
+   "detail": "San Jose @ Vancouver · at 70¢",
    "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 6, 10:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 6, 9:15 PM ET",
    "emoji": "₿",
@@ -252,13 +259,6 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 6, 8:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
    "when": "Dec 6, 8:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -271,13 +271,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 6, 7:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 94¢"
   },
   {
    "when": "Dec 6, 7:00 PM ET",
@@ -308,18 +301,25 @@
    "detail": "called at 87¢"
   },
   {
+   "when": "Dec 6, 6:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 1.5 goals — YES",
+   "detail": "San Jose @ Vancouver · at 85¢"
+  },
+  {
+   "when": "Dec 6, 6:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Vancouver to win — YES",
+   "detail": "San Jose @ Vancouver · at 70¢"
+  },
+  {
    "when": "Dec 6, 6:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 6, 5:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Milwaukee −6.5 — NO",
-   "detail": "Milwaukee @ Utah · at 74¢"
   }
  ]
 }
