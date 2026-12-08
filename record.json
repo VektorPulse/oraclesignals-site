@@ -1,9 +1,9 @@
 {
- "updated": "Dec 8, 12:15 AM ET",
+ "updated": "Dec 8, 1:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 756,
+  "won": 757,
   "lost": 76,
   "since": "Oct 8, 2026"
  },
@@ -11,20 +11,20 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 596,
+   "won": 599,
    "lost": 84
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1022,
+   "won": 1023,
    "lost": 129
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
    "won": 202,
-   "lost": 22
+   "lost": 23
   }
  ],
  "sports": [
@@ -66,19 +66,67 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 249,
-   "lost": 111,
+   "won": 250,
+   "lost": 113,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 73,
+   "won": 75,
    "lost": 23,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 8, 1:15 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 1:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 12:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 12:30 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 12:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 8, 12:15 AM ET",
    "emoji": "🐕",
@@ -93,30 +141,6 @@
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 7, 11:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 7, 11:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 7, 11:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
    "result": "won"
   },
   {
@@ -136,14 +160,6 @@
    "result": "lost"
   },
   {
-   "when": "Dec 7, 10:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "lost"
-  },
-  {
    "when": "Dec 7, 9:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -152,20 +168,12 @@
    "result": "lost"
   },
   {
-   "when": "Dec 7, 9:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 91¢",
+   "when": "Dec 7, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Oklahoma −30.5 — NO",
+   "detail": "Alabama State @ Oklahoma · at 70¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 7, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Over 63.5 points — NO",
-   "detail": "Cowboys @ Seahawks · at 81¢",
-   "result": "won"
   },
   {
    "when": "Dec 7, 1:30 PM ET",
@@ -198,17 +206,44 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 91¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 7, 3:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 8, 1:15 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 8, 1:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 8, 12:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 8, 12:30 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 8, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 8, 12:15 AM ET",
    "emoji": "🐕",
@@ -225,59 +260,31 @@
   },
   {
    "when": "Dec 7, 11:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 7, 11:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 7, 11:30 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 89¢"
   },
   {
-   "when": "Dec 7, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Over 63.5 points — NO",
-   "detail": "Cowboys @ Seahawks · at 81¢"
-  },
-  {
-   "when": "Dec 7, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Noah Clowney 6+ rebounds — NO",
-   "detail": "Brooklyn @ Chicago · at 75¢"
-  },
-  {
-   "when": "Dec 7, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 219.5 points — YES",
-   "detail": "Golden State @ New Orleans · at 79¢"
-  },
-  {
-   "when": "Dec 7, 8:00 PM ET",
+   "when": "Dec 7, 9:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Ole Miss −12.5 — YES",
-   "detail": "William & Mary @ Ole Miss · at 79¢"
+   "title": "Over 149.5 points — NO",
+   "detail": "Alabama State @ Oklahoma · at 72¢"
   },
   {
-   "when": "Dec 7, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 166.5 points — NO",
-   "detail": "William & Mary @ Ole Miss · at 73¢"
+   "when": "Dec 7, 9:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Vancouver to win — NO",
+   "detail": "Washington @ Vancouver · at 73¢"
+  },
+  {
+   "when": "Dec 7, 9:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Washington @ Vancouver · at 69¢"
   },
   {
    "when": "Dec 7, 1:30 PM ET",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 7, 2:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 90¢"
   }
  ]
 }
