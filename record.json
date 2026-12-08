@@ -1,5 +1,5 @@
 {
- "updated": "Dec 8, 4:15 PM ET",
+ "updated": "Dec 8, 5:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,14 +11,14 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 626,
+   "won": 629,
    "lost": 86
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1035,
-   "lost": 130
+   "won": 1038,
+   "lost": 131
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -80,35 +80,51 @@
  ],
  "calls": [
   {
-   "when": "Dec 8, 4:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 3:45 PM ET",
+   "when": "Dec 8, 5:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 92¢",
    "result": "won"
   },
   {
-   "when": "Dec 8, 3:30 PM ET",
+   "when": "Dec 8, 5:00 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 3:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
+   "title": "Gold UP in 15 minutes",
    "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 4:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 4:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 8, 4:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢",
    "result": "won"
   },
   {
@@ -117,14 +133,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 2:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 92¢",
    "result": "won"
   },
   {
@@ -141,14 +149,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 1:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 95¢",
    "result": "won"
   },
   {
@@ -210,32 +210,39 @@
  ],
  "wins": [
   {
-   "when": "Dec 8, 4:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 8, 3:45 PM ET",
+   "when": "Dec 8, 5:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 92¢"
   },
   {
-   "when": "Dec 8, 3:30 PM ET",
+   "when": "Dec 8, 5:00 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 8, 3:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
+   "title": "Gold UP in 15 minutes",
    "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 8, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 8, 4:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 95¢"
+  },
+  {
+   "when": "Dec 8, 4:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢"
   },
   {
    "when": "Dec 8, 3:15 PM ET",
@@ -243,13 +250,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 8, 2:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 92¢"
   },
   {
    "when": "Dec 8, 2:45 PM ET",
@@ -266,18 +266,18 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 8, 1:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 95¢"
-  },
-  {
    "when": "Dec 8, 12:45 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Both teams score — YES",
    "detail": "Feyenoord @ Viking FK · at 74¢"
+  },
+  {
+   "when": "Dec 8, 12:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 2.5 goals — YES",
+   "detail": "Sabah @ Villarreal · at 79¢"
   },
   {
    "when": "Dec 8, 6:15 AM ET",
