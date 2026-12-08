@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 10:15 PM ET",
+ "updated": "Dec 7, 10:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -24,7 +24,7 @@
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
    "won": 201,
-   "lost": 21
+   "lost": 22
   }
  ],
  "sports": [
@@ -59,26 +59,34 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 287,
-   "lost": 124,
+   "won": 291,
+   "lost": 125,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 234,
-   "lost": 102,
+   "won": 247,
+   "lost": 111,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 71,
-   "lost": 20,
+   "won": 73,
+   "lost": 23,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 7, 10:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 7, 10:15 PM ET",
    "emoji": "🔥",
@@ -152,19 +160,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 7, 7:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 7, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Sevilla to win — YES",
-   "detail": "Málaga @ Sevilla · at 68¢",
+   "when": "Dec 7, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Brandon Miller 2+ threes — YES",
+   "detail": "Charlotte @ Toronto · at 76¢",
    "result": "won"
   },
   {
@@ -245,18 +245,39 @@
    "detail": "called at 93¢"
   },
   {
-   "when": "Dec 7, 7:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 94¢"
+   "when": "Dec 7, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Brandon Miller 2+ threes — YES",
+   "detail": "Charlotte @ Toronto · at 76¢"
   },
   {
-   "when": "Dec 7, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Sevilla to win — YES",
-   "detail": "Málaga @ Sevilla · at 68¢"
+   "when": "Dec 7, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 193.5 points — YES",
+   "detail": "Charlotte @ Toronto · at 84¢"
+  },
+  {
+   "when": "Dec 7, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 141.5 points — YES",
+   "detail": "Florida Gulf Coast @ Loyola Marymount · at 60¢"
+  },
+  {
+   "when": "Dec 7, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 120.5 points — YES",
+   "detail": "Mercyhurst @ Coppin State · at 73¢"
+  },
+  {
+   "when": "Dec 7, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Mercyhurst −6.5 — NO",
+   "detail": "Mercyhurst @ Coppin State · at 67¢"
   },
   {
    "when": "Dec 7, 1:30 PM ET",
@@ -264,20 +285,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 7, 1:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Colorado @ New York · at 74¢"
-  },
-  {
-   "when": "Dec 7, 1:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Colorado −1.5 — NO",
-   "detail": "Colorado @ New York · at 65¢"
   },
   {
    "when": "Dec 7, 10:45 AM ET",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 6, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jamal Murray 30+ points — NO",
-   "detail": "Sacramento @ Denver · at 75¢"
   }
  ]
 }
