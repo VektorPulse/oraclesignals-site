@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 5:00 PM ET",
+ "updated": "Dec 7, 7:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 590,
+   "won": 591,
    "lost": 82
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1013,
+   "won": 1015,
    "lost": 128
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 197,
+   "won": 200,
    "lost": 20
   }
  ],
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 221,
-   "lost": 81,
+   "won": 223,
+   "lost": 82,
    "push": 0
   },
   {
@@ -80,26 +80,58 @@
  ],
  "calls": [
   {
-   "when": "Dec 7, 5:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
+   "when": "Dec 7, 7:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
    "detail": "called at 87¢",
    "result": "won"
   },
   {
-   "when": "Dec 7, 4:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 91¢",
+   "when": "Dec 7, 7:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 94¢",
    "result": "won"
   },
   {
-   "when": "Dec 7, 4:30 PM ET",
+   "when": "Dec 7, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 7:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 6:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 6:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 7, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
    "detail": "called at 87¢",
    "result": "won"
   },
@@ -120,43 +152,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 7, 3:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 7, 3:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 7, 2:45 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Fiorentina −2.5 — NO",
-   "detail": "Cagliari @ Fiorentina · at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 7, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Cagliari @ Fiorentina · at 69¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 7, 2:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢",
+   "title": "Sevilla to win — YES",
+   "detail": "Málaga @ Sevilla · at 68¢",
    "result": "won"
   },
   {
@@ -210,24 +210,52 @@
  ],
  "wins": [
   {
+   "when": "Dec 7, 7:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 7, 7:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 7, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 7, 7:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 7, 6:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 7, 6:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
    "when": "Dec 7, 5:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 7, 4:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 7, 4:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
    "detail": "called at 87¢"
   },
   {
@@ -245,39 +273,11 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Dec 7, 3:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
    "when": "Dec 7, 3:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 7, 2:45 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Fiorentina −2.5 — NO",
-   "detail": "Cagliari @ Fiorentina · at 87¢"
-  },
-  {
-   "when": "Dec 7, 2:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 7, 1:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
+   "title": "Sevilla to win — YES",
+   "detail": "Málaga @ Sevilla · at 68¢"
   },
   {
    "when": "Dec 7, 1:30 PM ET",
