@@ -1,9 +1,9 @@
 {
- "updated": "Dec 8, 5:15 AM ET",
+ "updated": "Dec 8, 6:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 760,
+  "won": 761,
   "lost": 76,
   "since": "Oct 8, 2026"
  },
@@ -11,13 +11,13 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 604,
+   "won": 606,
    "lost": 85
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1028,
+   "won": 1029,
    "lost": 129
   },
   {
@@ -80,6 +80,38 @@
  ],
  "calls": [
   {
+   "when": "Dec 8, 6:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 6:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 5:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 5:30 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 8, 5:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -120,22 +152,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 8, 4:45 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 4:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 8, 4:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -149,14 +165,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 4:00 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 90¢",
    "result": "won"
   },
   {
@@ -198,17 +206,37 @@
    "title": "Oklahoma −30.5 — NO",
    "detail": "Alabama State @ Oklahoma · at 70¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 7, 1:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 8, 6:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 8, 6:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 8, 5:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 8, 5:30 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 8, 5:15 AM ET",
    "emoji": "🐕",
@@ -238,20 +266,6 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 8, 4:45 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 8, 4:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
    "when": "Dec 8, 4:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -264,13 +278,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 8, 4:00 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 90¢"
   },
   {
    "when": "Dec 8, 3:45 AM ET",
@@ -309,13 +316,6 @@
   },
   {
    "when": "Dec 7, 1:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 7, 10:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
