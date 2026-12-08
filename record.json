@@ -1,17 +1,17 @@
 {
- "updated": "Dec 8, 6:15 AM ET",
+ "updated": "Dec 8, 7:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
   "won": 761,
-  "lost": 76,
+  "lost": 77,
   "since": "Oct 8, 2026"
  },
  "coins": [
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 606,
+   "won": 609,
    "lost": 85
   },
   {
@@ -23,7 +23,7 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 205,
+   "won": 208,
    "lost": 23
   }
  ],
@@ -80,6 +80,62 @@
  ],
  "calls": [
   {
+   "when": "Dec 8, 7:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 8, 7:15 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 7:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 7:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 7:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 6:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 8, 6:45 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 8, 6:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -96,34 +152,10 @@
    "result": "won"
   },
   {
-   "when": "Dec 8, 5:45 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 5:30 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 8, 5:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 5:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 84¢",
    "result": "won"
   },
@@ -134,14 +166,6 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 90¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 8, 5:00 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "lost"
   },
   {
    "when": "Dec 8, 5:00 AM ET",
@@ -168,36 +192,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 8, 3:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 2:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 8, 1:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 89¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 7, 9:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "lost"
   },
   {
    "when": "Dec 7, 9:00 PM ET",
@@ -209,6 +209,48 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 8, 7:15 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 8, 7:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 8, 7:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 8, 7:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 8, 6:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 8, 6:45 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 8, 6:15 AM ET",
    "emoji": "₿",
@@ -224,31 +266,10 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 8, 5:45 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 8, 5:30 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
    "when": "Dec 8, 5:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 8, 5:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 84¢"
   },
   {
@@ -280,20 +301,6 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 8, 3:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 8, 2:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Dec 8, 1:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -306,13 +313,6 @@
    "kind": "College basketball",
    "title": "Over 149.5 points — NO",
    "detail": "Alabama State @ Oklahoma · at 72¢"
-  },
-  {
-   "when": "Dec 7, 9:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Vancouver to win — NO",
-   "detail": "Washington @ Vancouver · at 73¢"
   },
   {
    "when": "Dec 7, 1:30 PM ET",
