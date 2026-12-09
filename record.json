@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 1:45 PM ET",
+ "updated": "Dec 9, 3:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,14 +11,14 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 652,
+   "won": 653,
    "lost": 89
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
    "won": 1064,
-   "lost": 132
+   "lost": 133
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 317,
-   "lost": 127,
+   "won": 318,
+   "lost": 128,
    "push": 0
   },
   {
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 9, 3:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 9, 2:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
   {
    "when": "Dec 9, 1:45 PM ET",
    "emoji": "🐕",
@@ -113,14 +129,6 @@
   },
   {
    "when": "Dec 9, 12:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 9, 12:30 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
@@ -136,12 +144,20 @@
    "result": "won"
   },
   {
-   "when": "Dec 9, 12:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
+   "when": "Dec 9, 11:00 AM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 141.5 points — YES",
+   "detail": "UMass Lowell @ Sacred Heart · at 70¢",
    "result": "lost"
+  },
+  {
+   "when": "Dec 9, 11:00 AM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "UMass Lowell −6.5 — NO",
+   "detail": "UMass Lowell @ Sacred Heart · at 65¢",
+   "result": "won"
   },
   {
    "when": "Dec 9, 10:45 AM ET",
@@ -160,14 +176,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 9, 9:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 9, 7:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -181,14 +189,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 143.5 points — YES",
-   "detail": "Mercer @ Arizona State · at 70¢",
    "result": "won"
   },
   {
@@ -209,6 +209,13 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 9, 2:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 93¢"
+  },
   {
    "when": "Dec 9, 1:45 PM ET",
    "emoji": "🐕",
@@ -232,13 +239,6 @@
   },
   {
    "when": "Dec 9, 12:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 9, 12:30 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
@@ -250,6 +250,13 @@
    "kind": "Gold call",
    "title": "Gold DOWN in 15 minutes",
    "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 9, 11:00 AM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "UMass Lowell −6.5 — NO",
+   "detail": "UMass Lowell @ Sacred Heart · at 65¢"
   },
   {
    "when": "Dec 9, 10:45 AM ET",
@@ -290,15 +297,8 @@
    "when": "Dec 8, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Over 143.5 points — YES",
-   "detail": "Mercer @ Arizona State · at 70¢"
-  },
-  {
-   "when": "Dec 8, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "San José State −15.5 — NO",
-   "detail": "Long Beach State @ San José State · at 75¢"
+   "title": "Over 153.5 points — NO",
+   "detail": "Long Beach State @ San José State · at 72¢"
   },
   {
    "when": "Dec 8, 6:15 AM ET",
