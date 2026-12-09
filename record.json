@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 12:15 AM ET",
+ "updated": "Dec 9, 1:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,14 +17,14 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1043,
+   "won": 1044,
    "lost": 132
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 224,
-   "lost": 24
+   "won": 226,
+   "lost": 25
   }
  ],
  "sports": [
@@ -59,15 +59,15 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 297,
+   "won": 299,
    "lost": 126,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 293,
-   "lost": 125,
+   "won": 311,
+   "lost": 127,
    "push": 0
   },
   {
@@ -79,6 +79,38 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 9, 1:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 9, 1:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 9, 12:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 9, 12:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
   {
    "when": "Dec 9, 12:15 AM ET",
    "emoji": "🐕",
@@ -112,30 +144,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 8, 11:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 10:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 10:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 8, 9:45 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -144,19 +152,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 8, 9:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 8, 8:00 PM ET",
+   "when": "Dec 8, 9:30 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 138.5 points — YES",
-   "detail": "Milwaukee @ South Dakota State · at 70¢",
+   "kind": "NBA",
+   "title": "Taylor Hendricks 5+ points — YES",
+   "detail": "San Antonio @ Memphis · at 76¢",
    "result": "won"
   },
   {
@@ -210,6 +210,27 @@
  ],
  "wins": [
   {
+   "when": "Dec 9, 1:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 9, 12:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 9, 12:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
    "when": "Dec 9, 12:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -238,27 +259,6 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 8, 11:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 8, 10:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 8, 10:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
    "when": "Dec 8, 9:45 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -266,18 +266,18 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 8, 9:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 94¢"
+   "when": "Dec 8, 9:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Taylor Hendricks 5+ points — YES",
+   "detail": "San Antonio @ Memphis · at 76¢"
   },
   {
-   "when": "Dec 8, 8:00 PM ET",
+   "when": "Dec 8, 9:30 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 138.5 points — YES",
-   "detail": "Milwaukee @ South Dakota State · at 70¢"
+   "kind": "NBA",
+   "title": "San Antonio to win — YES",
+   "detail": "San Antonio @ Memphis · at 79¢"
   },
   {
    "when": "Dec 8, 6:15 AM ET",
