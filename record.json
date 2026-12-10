@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 3:15 PM ET",
+ "updated": "Dec 10, 4:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,13 +11,13 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 683,
-   "lost": 91
+   "won": 684,
+   "lost": 92
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1084,
+   "won": 1085,
    "lost": 138
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 272,
-   "lost": 99,
+   "won": 288,
+   "lost": 102,
    "push": 0
   },
   {
@@ -79,6 +79,30 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 10, 4:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 10, 4:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 10, 3:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
   {
    "when": "Dec 10, 3:15 PM ET",
    "emoji": "🐕",
@@ -113,14 +137,6 @@
   },
   {
    "when": "Dec 10, 1:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 10, 1:45 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
@@ -136,19 +152,11 @@
    "result": "lost"
   },
   {
-   "when": "Dec 10, 1:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 10, 1:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 88¢",
+   "when": "Dec 10, 12:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Celje @ Omonia · at 75¢",
    "result": "won"
   },
   {
@@ -198,17 +206,23 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 9, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Saint Mary's −22.5 — NO",
-   "detail": "New Mexico State @ Saint Mary's · at 68¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 10, 4:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 10, 3:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 10, 3:00 PM ET",
    "emoji": "🪙",
@@ -232,31 +246,31 @@
   },
   {
    "when": "Dec 10, 1:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 10, 1:45 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 10, 1:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢"
+   "when": "Dec 10, 12:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Celje @ Omonia · at 75¢"
   },
   {
-   "when": "Dec 10, 1:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 88¢"
+   "when": "Dec 10, 12:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Rennes −1.5 — NO",
+   "detail": "Dinamo Zagreb @ Rennes · at 68¢"
+  },
+  {
+   "when": "Dec 10, 12:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 2.5 goals — YES",
+   "detail": "Dinamo Zagreb @ Rennes · at 65¢"
   },
   {
    "when": "Dec 10, 8:45 AM ET",
@@ -294,13 +308,6 @@
    "detail": "New Mexico State @ Saint Mary's · at 68¢"
   },
   {
-   "when": "Dec 9, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 154.5 points — YES",
-   "detail": "Utah State @ BYU · at 73¢"
-  },
-  {
    "when": "Dec 9, 9:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 9, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Lille @ Stuttgart · at 76¢"
   }
  ]
 }
