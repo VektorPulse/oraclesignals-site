@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 4:15 PM ET",
+ "updated": "Dec 10, 4:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1085,
-   "lost": 138
+   "won": 1086,
+   "lost": 139
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 10, 4:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 10, 4:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 10, 4:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -102,14 +118,6 @@
    "title": "Gold DOWN in 15 minutes",
    "detail": "called at 90¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 10, 3:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "lost"
   },
   {
    "when": "Dec 10, 3:00 PM ET",
@@ -142,14 +150,6 @@
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 88¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 10, 1:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "lost"
   },
   {
    "when": "Dec 10, 12:45 PM ET",
@@ -209,6 +209,13 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 10, 4:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 10, 4:00 PM ET",
    "emoji": "🐕",
@@ -299,13 +306,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 9, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Saint Mary's −22.5 — NO",
-   "detail": "New Mexico State @ Saint Mary's · at 68¢"
   },
   {
    "when": "Dec 9, 9:00 PM ET",
