@@ -6,9 +6,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://t.whop.tw https://static.cloudflareinsights.com; connect-src 'self' https://t.whop.tw https://cloudflareinsights.com https://api.oraclesignals.app; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Oracle Signals · BTC calls, sports picks and the Oracle bot</title>
-<meta name="description" content="Live Bitcoin and DOGE 15-minute calls, sports picks priced against Kalshi, and the Oracle Telegram bot. Every call graded in public. 3 days free.">
+<meta name="description" content="Live Bitcoin and DOGE 15-minute calls, sports picks priced against Kalshi, and the Oracle Telegram bot. Every call graded in public. 7 days free.">
 <meta property="og:title" content="Oracle Signals">
-<meta property="og:description" content="BTC calls · sports picks · the Oracle bot. Every call graded in public. 3 days free.">
+<meta property="og:description" content="BTC calls · sports picks · the Oracle bot. Every call graded in public. 7 days free.">
 <meta property="og:image" content="https://oraclesignals.app/assets/og.png?v=2">
 <meta property="og:url" content="https://oraclesignals.app/">
 <meta property="og:type" content="website">
@@ -577,7 +577,7 @@ footer { padding-block: 60px 40px; color: var(--muted); font-size: 13.5px; }
         <h1 style="margin-top:20px">Prediction-market calls, <em>graded in public.</em></h1>
         <p class="lede">BTC and DOGE 15-minute calls, sports picks priced against Kalshi and the sharp books, and a Telegram bot that trades your own account. Posted before the result, graded after, losses included.</p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="#plans">Start your 3-day free trial <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-gold" href="#plans">Start your 7-day free trial <span class="arrow" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="#record">See the record</a>
         </div>
         <div class="fact">
@@ -795,11 +795,11 @@ footer { padding-block: 60px 40px; color: var(--muted); font-size: 13.5px; }
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow">Plans</div>
-        <h2>Pick your plan. <em>The first 3 days are free.</em></h2>
+        <h2>Pick your plan. <em>The first 7 days are free.</em></h2>
         <p class="lede">Cancel in Whop before the trial ends and you pay nothing. Payments are handled by Whop; we never see your card.</p>
       </div>
       <div class="plans" id="plan-row"></div>
-      <p class="plans-note">Not sure? Start with <b>⭐ The Oracle</b>: the free 3 days show you everything, and you can cancel in Whop before they end.</p>
+      <p class="plans-note">Not sure? Start with <b>⭐ The Oracle</b>: the free 7 days show you everything, and you can cancel in Whop before they end.</p>
     </div>
   </section>
 
@@ -808,10 +808,10 @@ footer { padding-block: 60px 40px; color: var(--muted); font-size: 13.5px; }
     <div class="wrap">
       <div class="section-head"><div class="eyebrow">Getting in</div><h2>Four steps, <em>about two minutes.</em></h2></div>
       <ol class="how" style="padding:0;margin:0">
-        <li class="glass"><b>Pick a plan</b><span>Start the 3-day free trial on Whop.</span></li>
+        <li class="glass"><b>Pick a plan</b><span>Start the 7-day free trial on Whop.</span></li>
         <li class="glass"><b>Connect Discord</b><span>Whop adds you to the server and opens your plan's channels.</span></li>
         <li class="glass"><b>Claim the bot</b><span>On Automaton or The Oracle, tap 🎟 in 💎│get-access and the bot link comes to your DMs.</span></li>
-        <li class="glass"><b>Stay or cancel</b><span>Keep going after 3 days, or cancel in Whop before then and pay nothing.</span></li>
+        <li class="glass"><b>Stay or cancel</b><span>Keep going after 7 days, or cancel in Whop before then and pay nothing.</span></li>
       </ol>
     </div>
   </section>
@@ -828,7 +828,7 @@ footer { padding-block: 60px 40px; color: var(--muted); font-size: 13.5px; }
   <section class="section" style="padding-top:20px" data-stage="7">
     <div class="wrap">
       <div class="close glass">
-        <h2>Try everything <em>free for 3 days.</em></h2>
+        <h2>Try everything <em>free for 7 days.</em></h2>
         <p>Every call, every pick and the bot. Cancel in Whop before the trial ends and you pay nothing.</p>
         <a class="btn btn-gold" href="#plans">See plans <span class="arrow" aria-hidden="true">→</span></a>
       </div>
@@ -1293,7 +1293,7 @@ const PLANS = [
     feat: ["BTC and DOGE 15-minute calls and heads-ups", "Gold calls if it passes its test", "The live board and daily record", "Lobby and chat"] },
   { id: "oracle", emo: "⭐", name: "The Oracle", what: "Picks + Calls + the Bot", price: 49, url: "https://whop.com/oraclesignals/everything-80-07d2/", featured: true,
     save: "Save $19 a month vs buying separately",
-    feat: ["The whole Discord: every call and every pick", "The Oracle Telegram bot on your own Kalshi account", "Practice mode first, your own limits", "Try all of it free for 3 days"] },
+    feat: ["The whole Discord: every call and every pick", "The Oracle Telegram bot on your own Kalshi account", "Practice mode first, your own limits", "Try all of it free for 7 days"] },
   { id: "foresight", emo: "🔮", name: "Foresight", what: "Picks + Calls", price: 39, url: "https://whop.com/oraclesignals/picks-calls/", save: "Save $9 a month",
     feat: ["The whole Discord", "Everything in Prophecy and Omen"] },
   { id: "automaton", emo: "🤖", name: "Automaton", what: "The Oracle Bot", price: 29, url: "https://whop.com/oraclesignals/the-oracle-bot/",
@@ -1312,7 +1312,7 @@ for (const p of PLANS) {
   more.append(ul); if (p.save) more.append(el("div", "save", p.save));
   c.append(more);
   const price = el("div", "price"); price.append(el("b", "num", `$${p.price}`), el("small", "", "/mo")); c.append(price);
-  c.append(el("div", "trial", "3 days free"));
+  c.append(el("div", "trial", "7 days free"));
   const a = el("a", "btn btn-gold cta", "Start free trial "); a.href = p.url; a.rel = "noopener"; a.append(el("span", "arrow", "→")); c.append(a);
   c.append(el("div", "hint", fine.matches ? "Hover to see what's inside" : "Tap to see what's inside"));
   c.addEventListener("pointerenter", () => { if (fine.matches && innerWidth > 980) openPlan(c); });
@@ -1325,8 +1325,8 @@ for (const p of PLANS) {
 
 /* ---------------- FAQ ---------------- */
 const FAQ = [
-  ["Which plan should I pick?", "If you're not sure, start with ⭐ The Oracle: it has every call, every pick and the bot, so the free 3 days show you all of it. Only want one thing? Omen is the crypto calls, Prophecy the sports picks, Automaton the bot."],
-  ["What happens after the 3 days?", "Your plan renews monthly at its price unless you cancel in Whop before the trial ends. Cancel during the trial and you pay nothing. See the <a href='refund.html'>refund policy</a>."],
+  ["Which plan should I pick?", "If you're not sure, start with ⭐ The Oracle: it has every call, every pick and the bot, so the free 7 days show you all of it. Only want one thing? Omen is the crypto calls, Prophecy the sports picks, Automaton the bot."],
+  ["What happens after the 7 days?", "Your plan renews monthly at its price unless you cancel in Whop before the trial ends. Cancel during the trial and you pay nothing. See the <a href='refund.html'>refund policy</a>."],
   ["Is this financial advice?", "No. Oracle Signals shares calls, picks and tools for education and entertainment. You decide what to trade or bet, and you can lose money."],
   ["Do I need a Kalshi account?", "Only to trade the calls or use the bot with real money. Kalshi is a US exchange regulated by the CFTC; you open and fund your own account there. Oracle Signals is not affiliated with Kalshi."],
   ["Can the bot touch my money?", "It places trades on your Kalshi account only within the limits you set, and it never withdraws money. Your Kalshi key is stored encrypted, and you can disconnect at any time, which deletes it."],
@@ -1526,7 +1526,7 @@ function render(me, viewing) {
     const a = el("a", "btn btn-ghost", plan.live ? "Manage billing on Whop ↗" : "Renew on Whop ↗"); a.href = plan.manage; a.rel = "noopener"; c1.append(a);
   } else {
     c1.append(el("div", "pn", sub ? "No plan yet" : "Couldn't reach Whop"),
-              el("div", "m-sub", sub ? "Start a 3-day free trial to unlock calls, picks and the bot." : "Your plan will show here again in a moment."));
+              el("div", "m-sub", sub ? "Start a 7-day free trial to unlock calls, picks and the bot." : "Your plan will show here again in a moment."));
     const a = el("a", "btn btn-gold", "See plans"); a.href = "#plans"; a.addEventListener("click", closeMember); c1.append(a);
   }
   // 2 · referrals
