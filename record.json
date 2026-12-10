@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 1:15 AM ET",
+ "updated": "Dec 10, 2:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,20 +11,20 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 667,
+   "won": 668,
    "lost": 90
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1072,
+   "won": 1073,
    "lost": 135
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 248,
-   "lost": 27
+   "won": 249,
+   "lost": 28
   }
  ],
  "sports": [
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 348,
-   "lost": 143,
+   "won": 353,
+   "lost": 146,
    "push": 0
   },
   {
@@ -79,6 +79,38 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 10, 2:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 10, 2:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 10, 2:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 10, 1:45 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
   {
    "when": "Dec 10, 1:15 AM ET",
    "emoji": "₿",
@@ -101,22 +133,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 10, 12:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 10, 12:30 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 88¢",
    "result": "won"
   },
   {
@@ -144,19 +160,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 9, 11:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 9, 11:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
+   "when": "Dec 9, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Saint Mary's −22.5 — NO",
+   "detail": "New Mexico State @ Saint Mary's · at 68¢",
    "result": "won"
   },
   {
@@ -165,14 +173,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 89¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 9, 9:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Los Angeles −2.5 — NO",
-   "detail": "San Jose @ Los Angeles · at 69¢",
    "result": "lost"
   },
   {
@@ -210,6 +210,27 @@
  ],
  "wins": [
   {
+   "when": "Dec 10, 2:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Dec 10, 2:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 10, 1:45 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
    "when": "Dec 10, 1:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -222,20 +243,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 10, 12:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 10, 12:30 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 88¢"
   },
   {
    "when": "Dec 10, 12:15 AM ET",
@@ -259,18 +266,18 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 9, 11:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢"
+   "when": "Dec 9, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Saint Mary's −22.5 — NO",
+   "detail": "New Mexico State @ Saint Mary's · at 68¢"
   },
   {
-   "when": "Dec 9, 11:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
+   "when": "Dec 9, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 154.5 points — YES",
+   "detail": "Utah State @ BYU · at 73¢"
   },
   {
    "when": "Dec 9, 9:00 PM ET",
@@ -287,13 +294,6 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 9, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 127.5 points — YES",
-   "detail": "New Hampshire @ Marquette · at 69¢"
-  },
-  {
    "when": "Dec 9, 7:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -301,18 +301,18 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 9, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 136.5 points — YES",
-   "detail": "James Madison @ North Carolina A&T · at 74¢"
-  },
-  {
    "when": "Dec 9, 3:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 9, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Lille @ Stuttgart · at 76¢"
   },
   {
    "when": "Dec 9, 9:45 AM ET",
