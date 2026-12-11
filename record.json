@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 8:15 PM ET",
+ "updated": "Dec 10, 9:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,20 +11,20 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 688,
+   "won": 689,
    "lost": 92
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
    "won": 1089,
-   "lost": 139
+   "lost": 140
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
    "won": 262,
-   "lost": 29
+   "lost": 30
   }
  ],
  "sports": [
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Dec 10, 9:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 10, 9:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 10, 8:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 10, 8:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -112,14 +136,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 10, 7:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 10, 6:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -136,27 +152,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 10, 6:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 10, 4:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
    "title": "Lamar −8.5 — NO",
    "detail": "Lamar @ Portland · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 10, 4:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 151.5 points — YES",
-   "detail": "Lamar @ Portland · at 74¢",
    "result": "won"
   },
   {
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 10, 8:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
    "when": "Dec 10, 8:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -238,13 +245,6 @@
    "detail": "called at 89¢"
   },
   {
-   "when": "Dec 10, 7:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
    "when": "Dec 10, 6:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -259,13 +259,6 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 10, 6:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
    "when": "Dec 10, 4:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
@@ -278,6 +271,13 @@
    "kind": "College basketball",
    "title": "Over 151.5 points — YES",
    "detail": "Lamar @ Portland · at 74¢"
+  },
+  {
+   "when": "Dec 10, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Sparta @ RB Salzburg · at 77¢"
   },
   {
    "when": "Dec 10, 8:45 AM ET",
