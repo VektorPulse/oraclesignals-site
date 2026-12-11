@@ -1,9 +1,9 @@
 {
- "updated": "Dec 11, 5:15 AM ET",
+ "updated": "Dec 11, 6:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 777,
+  "won": 778,
   "lost": 82,
   "since": "Oct 8, 2026"
  },
@@ -17,13 +17,13 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1097,
+   "won": 1098,
    "lost": 140
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 272,
+   "won": 274,
    "lost": 31
   }
  ],
@@ -80,6 +80,38 @@
  ],
  "calls": [
   {
+   "when": "Dec 11, 6:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 11, 6:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 11, 6:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 11, 5:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 11, 5:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -120,28 +152,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 11, 4:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 11, 4:30 AM ET",
    "emoji": "🪙",
    "kind": "Gold call",
    "title": "Gold UP in 15 minutes",
    "detail": "called at 86¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 11, 4:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
   },
   {
    "when": "Dec 11, 4:00 AM ET",
@@ -176,14 +192,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 11, 2:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 11, 1:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -198,17 +206,37 @@
    "title": "Over 207.5 points — YES",
    "detail": "Utah @ Los Angeles · at 82¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 10, 10:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 11, 6:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 11, 6:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 11, 6:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 11, 5:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 92¢"
+  },
   {
    "when": "Dec 11, 5:15 AM ET",
    "emoji": "🐕",
@@ -245,20 +273,6 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 11, 4:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 11, 4:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
    "when": "Dec 11, 4:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -287,13 +301,6 @@
    "detail": "called at 93¢"
   },
   {
-   "when": "Dec 11, 2:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
    "when": "Dec 11, 1:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "NBA",
    "title": "Ayo Dosunmu 6+ rebounds — NO",
    "detail": "Minnesota @ Sacramento · at 75¢"
-  },
-  {
-   "when": "Dec 10, 8:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 94¢"
   }
  ]
 }
