@@ -1,5 +1,5 @@
 {
- "updated": "Dec 10, 11:15 PM ET",
+ "updated": "Dec 11, 12:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,27 +11,27 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 691,
+   "won": 692,
    "lost": 95
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1091,
+   "won": 1092,
    "lost": 140
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
    "won": 265,
-   "lost": 30
+   "lost": 31
   }
  ],
  "sports": [
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 153,
+   "won": 154,
    "lost": 58,
    "push": 0
   },
@@ -59,14 +59,14 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 309,
-   "lost": 130,
+   "won": 312,
+   "lost": 131,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 366,
+   "won": 374,
    "lost": 149,
    "push": 0
   },
@@ -79,6 +79,30 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 11, 12:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 10, 11:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 10, 11:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 10, 11:15 PM ET",
    "emoji": "🪙",
@@ -113,14 +137,6 @@
   },
   {
    "when": "Dec 10, 10:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 10, 10:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
@@ -136,27 +152,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 10, 9:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 10, 9:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 10, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Brooklyn −7.5 — NO",
-   "detail": "New Orleans @ Brooklyn · at 71¢",
+   "when": "Dec 10, 8:15 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Vikings −10.5 — NO",
+   "detail": "Vikings @ Patriots · at 71¢",
    "result": "won"
   },
   {
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Dec 11, 12:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 10, 11:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
    "when": "Dec 10, 11:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -238,46 +252,32 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Dec 10, 9:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 91¢"
+   "when": "Dec 10, 8:15 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Vikings −10.5 — NO",
+   "detail": "Vikings @ Patriots · at 71¢"
   },
   {
-   "when": "Dec 10, 7:30 PM ET",
+   "when": "Dec 10, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Brooklyn −7.5 — NO",
-   "detail": "New Orleans @ Brooklyn · at 71¢"
+   "title": "Robert Williams III 10+ points — NO",
+   "detail": "Portland @ Dallas · at 75¢"
   },
   {
-   "when": "Dec 10, 7:30 PM ET",
+   "when": "Dec 10, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Jaylon Tyson 1+ threes — YES",
-   "detail": "Cleveland @ Miami · at 76¢"
+   "title": "Over 212.5 points — YES",
+   "detail": "Portland @ Dallas · at 80¢"
   },
   {
-   "when": "Dec 10, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 243.5 points — NO",
-   "detail": "Cleveland @ Miami · at 70¢"
-  },
-  {
-   "when": "Dec 10, 7:00 PM ET",
+   "when": "Dec 10, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Over 118.5 points — YES",
-   "detail": "Vermont @ Merrimack · at 71¢"
-  },
-  {
-   "when": "Dec 10, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Virginia Tech −23.5 — YES",
-   "detail": "Maryland Eastern Shore @ Virginia Tech · at 80¢"
+   "title": "Over 138.5 points — YES",
+   "detail": "Nicholls @ Rice · at 73¢"
   },
   {
    "when": "Dec 10, 8:45 AM ET",
