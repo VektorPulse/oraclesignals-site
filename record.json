@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 12:00 AM ET",
+ "updated": "Dec 11, 12:30 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,13 +17,13 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1092,
+   "won": 1093,
    "lost": 140
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 265,
+   "won": 266,
    "lost": 31
   }
  ],
@@ -59,26 +59,42 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 312,
+   "won": 314,
    "lost": 131,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 374,
+   "won": 378,
    "lost": 149,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 100,
-   "lost": 42,
+   "won": 103,
+   "lost": 47,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 11, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 11, 12:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
   {
    "when": "Dec 11, 12:00 AM ET",
    "emoji": "🐕",
@@ -128,14 +144,6 @@
    "result": "lost"
   },
   {
-   "when": "Dec 10, 10:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 10, 10:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -144,20 +152,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 10, 10:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 10, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Vikings −10.5 — NO",
-   "detail": "Vikings @ Patriots · at 71¢",
-   "result": "won"
+   "when": "Dec 10, 9:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 8.5 goals — NO",
+   "detail": "Washington @ Seattle · at 76¢",
+   "result": "lost"
   },
   {
    "when": "Dec 10, 10:45 AM ET",
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Dec 11, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 11, 12:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
    "when": "Dec 11, 12:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -231,13 +245,6 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Dec 10, 10:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
    "when": "Dec 10, 10:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -245,39 +252,32 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 10, 10:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 10, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Vikings −10.5 — NO",
-   "detail": "Vikings @ Patriots · at 71¢"
-  },
-  {
-   "when": "Dec 10, 8:00 PM ET",
+   "when": "Dec 10, 9:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Robert Williams III 10+ points — NO",
-   "detail": "Portland @ Dallas · at 75¢"
+   "title": "Aday Mara 15+ points — NO",
+   "detail": "Oklahoma City @ Phoenix · at 75¢"
   },
   {
-   "when": "Dec 10, 8:00 PM ET",
+   "when": "Dec 10, 9:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Over 212.5 points — YES",
-   "detail": "Portland @ Dallas · at 80¢"
+   "title": "Over 206.5 points — YES",
+   "detail": "Oklahoma City @ Phoenix · at 84¢"
   },
   {
-   "when": "Dec 10, 8:00 PM ET",
+   "when": "Dec 10, 9:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Over 138.5 points — YES",
-   "detail": "Nicholls @ Rice · at 73¢"
+   "title": "Over 177.5 points — NO",
+   "detail": "Cal State Fullerton @ Idaho State · at 75¢"
+  },
+  {
+   "when": "Dec 10, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Idaho State −5.5 — NO",
+   "detail": "Cal State Fullerton @ Idaho State · at 72¢"
   },
   {
    "when": "Dec 10, 8:45 AM ET",
