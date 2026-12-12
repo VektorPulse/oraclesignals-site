@@ -1,9 +1,9 @@
 {
- "updated": "Dec 12, 12:45 PM ET",
+ "updated": "Dec 12, 1:30 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 782,
+  "won": 783,
   "lost": 85,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1137,
+   "won": 1138,
    "lost": 149
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 316,
-   "lost": 122,
+   "won": 335,
+   "lost": 127,
    "push": 0
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 12, 1:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 1:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 12, 12:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -104,35 +120,27 @@
    "result": "won"
   },
   {
-   "when": "Dec 12, 11:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 12, 9:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 2.5 goals — YES",
-   "detail": "RB Leipzig @ Cologne · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 9:30 AM ET",
+   "when": "Dec 12, 10:15 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Over 4.5 goals — NO",
-   "detail": "Elversberg @ Paderborn · at 76¢",
+   "detail": "Rayo @ Villarreal · at 76¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 10:15 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Both teams score — YES",
+   "detail": "Rayo @ Villarreal · at 65¢",
    "result": "lost"
   },
   {
-   "when": "Dec 12, 9:30 AM ET",
+   "when": "Dec 12, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Elversberg @ Paderborn · at 75¢",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Millwall @ Wolves · at 65¢",
    "result": "won"
   },
   {
@@ -198,17 +206,23 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 84¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 11, 9:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 12, 1:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 12, 1:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 12, 12:45 PM ET",
    "emoji": "🐕",
@@ -231,18 +245,18 @@
    "detail": "called at 95¢"
   },
   {
-   "when": "Dec 12, 9:30 AM ET",
+   "when": "Dec 12, 10:15 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Over 2.5 goals — YES",
-   "detail": "RB Leipzig @ Cologne · at 72¢"
+   "title": "Over 4.5 goals — NO",
+   "detail": "Rayo @ Villarreal · at 76¢"
   },
   {
-   "when": "Dec 12, 9:30 AM ET",
+   "when": "Dec 12, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Elversberg @ Paderborn · at 75¢"
+   "title": "Over 3.5 goals — NO",
+   "detail": "Millwall @ Wolves · at 65¢"
   },
   {
    "when": "Dec 12, 4:30 AM ET",
@@ -287,13 +301,6 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 11, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "San Antonio −8.5 — NO",
-   "detail": "San Antonio @ Boston · at 70¢"
-  },
-  {
    "when": "Dec 11, 10:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 11, 5:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 89¢"
   }
  ]
 }
