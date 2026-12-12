@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 12:15 PM ET",
+ "updated": "Dec 12, 12:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1136,
+   "won": 1137,
    "lost": 149
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 309,
-   "lost": 121,
+   "won": 316,
+   "lost": 122,
    "push": 0
   },
   {
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Dec 12, 12:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 12, 12:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -104,35 +112,27 @@
    "result": "lost"
   },
   {
-   "when": "Dec 12, 10:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢",
+   "when": "Dec 12, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 2.5 goals — YES",
+   "detail": "RB Leipzig @ Cologne · at 72¢",
    "result": "won"
   },
   {
-   "when": "Dec 12, 8:00 AM ET",
+   "when": "Dec 12, 9:30 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Levante −1.5 — NO",
-   "detail": "Alavés @ Levante · at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 8:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Alavés @ Levante · at 73¢",
+   "title": "Over 4.5 goals — NO",
+   "detail": "Elversberg @ Paderborn · at 76¢",
    "result": "lost"
   },
   {
-   "when": "Dec 12, 7:30 AM ET",
+   "when": "Dec 12, 9:30 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Draw — NO",
-   "detail": "West Brom @ Stoke · at 70¢",
+   "detail": "Elversberg @ Paderborn · at 75¢",
    "result": "won"
   },
   {
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 12, 12:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
    "when": "Dec 12, 12:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -224,25 +231,18 @@
    "detail": "called at 95¢"
   },
   {
-   "when": "Dec 12, 10:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
-   "when": "Dec 12, 8:00 AM ET",
+   "when": "Dec 12, 9:30 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Levante −1.5 — NO",
-   "detail": "Alavés @ Levante · at 86¢"
+   "title": "Over 2.5 goals — YES",
+   "detail": "RB Leipzig @ Cologne · at 72¢"
   },
   {
-   "when": "Dec 12, 7:30 AM ET",
+   "when": "Dec 12, 9:30 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Draw — NO",
-   "detail": "West Brom @ Stoke · at 70¢"
+   "detail": "Elversberg @ Paderborn · at 75¢"
   },
   {
    "when": "Dec 12, 4:30 AM ET",
