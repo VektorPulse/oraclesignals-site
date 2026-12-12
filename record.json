@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 11:00 PM ET",
+ "updated": "Dec 12, 12:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1122,
+   "won": 1124,
    "lost": 146
   },
   {
@@ -59,15 +59,15 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 318,
-   "lost": 134,
+   "won": 319,
+   "lost": 135,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 391,
-   "lost": 152,
+   "won": 395,
+   "lost": 155,
    "push": 0
   },
   {
@@ -80,19 +80,27 @@
  ],
  "calls": [
   {
+   "when": "Dec 12, 12:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 11, 11:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 11, 11:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 11, 9:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
    "result": "won"
   },
   {
@@ -104,35 +112,43 @@
    "result": "won"
   },
   {
-   "when": "Dec 11, 9:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
+   "when": "Dec 11, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Jayson Tatum 10+ rebounds — NO",
+   "detail": "San Antonio @ Boston · at 75¢",
    "result": "lost"
   },
   {
-   "when": "Dec 11, 7:30 PM ET",
+   "when": "Dec 11, 8:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 128.5 points — YES",
-   "detail": "North Carolina Central @ Drake · at 74¢",
+   "kind": "NBA",
+   "title": "San Antonio −8.5 — NO",
+   "detail": "San Antonio @ Boston · at 70¢",
    "result": "won"
   },
   {
-   "when": "Dec 11, 7:30 PM ET",
+   "when": "Dec 11, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Drake −22.5 — NO",
-   "detail": "North Carolina Central @ Drake · at 67¢",
+   "title": "Wyoming −5.5 — NO",
+   "detail": "Wyoming @ Colorado State · at 67¢",
    "result": "won"
   },
   {
-   "when": "Dec 11, 7:00 PM ET",
+   "when": "Dec 11, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Columbia −3.5 — YES",
-   "detail": "Army @ Columbia · at 75¢",
+   "title": "Purdue −4.5 — NO",
+   "detail": "Tennessee @ Purdue · at 73¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 11, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 127.5 points — YES",
+   "detail": "Tennessee @ Purdue · at 72¢",
    "result": "won"
   },
   {
@@ -141,22 +157,6 @@
    "kind": "NHL",
    "title": "Over 7.5 goals — NO",
    "detail": "Calgary @ Philadelphia · at 76¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 11, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "New York to win — NO",
-   "detail": "New York @ Carolina · at 79¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 11, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "New York @ Carolina · at 72¢",
    "result": "won"
   },
   {
@@ -210,18 +210,25 @@
  ],
  "wins": [
   {
+   "when": "Dec 12, 12:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 11, 11:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
    "when": "Dec 11, 11:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 11, 9:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢"
   },
   {
    "when": "Dec 11, 9:30 PM ET",
@@ -231,25 +238,25 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 11, 7:30 PM ET",
+   "when": "Dec 11, 8:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 128.5 points — YES",
-   "detail": "North Carolina Central @ Drake · at 74¢"
+   "kind": "NBA",
+   "title": "San Antonio −8.5 — NO",
+   "detail": "San Antonio @ Boston · at 70¢"
   },
   {
-   "when": "Dec 11, 7:30 PM ET",
+   "when": "Dec 11, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Drake −22.5 — NO",
-   "detail": "North Carolina Central @ Drake · at 67¢"
+   "title": "Wyoming −5.5 — NO",
+   "detail": "Wyoming @ Colorado State · at 67¢"
   },
   {
-   "when": "Dec 11, 7:00 PM ET",
+   "when": "Dec 11, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Columbia −3.5 — YES",
-   "detail": "Army @ Columbia · at 75¢"
+   "title": "Over 127.5 points — YES",
+   "detail": "Tennessee @ Purdue · at 72¢"
   },
   {
    "when": "Dec 11, 7:00 PM ET",
@@ -271,13 +278,6 @@
    "kind": "NHL",
    "title": "Over 7.5 goals — NO",
    "detail": "New York @ Carolina · at 72¢"
-  },
-  {
-   "when": "Dec 11, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 11, 10:45 AM ET",
