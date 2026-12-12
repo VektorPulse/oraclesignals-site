@@ -1,9 +1,9 @@
 {
- "updated": "Dec 12, 11:00 AM ET",
+ "updated": "Dec 12, 12:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 781,
+  "won": 782,
   "lost": 85,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1135,
+   "won": 1136,
    "lost": 149
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 307,
-   "lost": 119,
+   "won": 309,
+   "lost": 121,
    "push": 0
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 12, 12:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 12:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 12, 11:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -96,27 +112,19 @@
    "result": "won"
   },
   {
-   "when": "Dec 12, 9:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢",
+   "when": "Dec 12, 8:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Levante −1.5 — NO",
+   "detail": "Alavés @ Levante · at 86¢",
    "result": "won"
   },
   {
-   "when": "Dec 12, 7:30 AM ET",
+   "when": "Dec 12, 8:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "QPR −1.5 — NO",
-   "detail": "Watford @ QPR · at 63¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 7:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "West Brom @ Stoke · at 70¢",
+   "title": "Draw — NO",
+   "detail": "Alavés @ Levante · at 73¢",
    "result": "lost"
   },
   {
@@ -198,17 +206,23 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 11, 8:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 12, 12:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 12, 12:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 95¢"
+  },
   {
    "when": "Dec 12, 10:45 AM ET",
    "emoji": "🐕",
@@ -217,18 +231,11 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 12, 9:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 12, 7:30 AM ET",
+   "when": "Dec 12, 8:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "QPR −1.5 — NO",
-   "detail": "Watford @ QPR · at 63¢"
+   "title": "Levante −1.5 — NO",
+   "detail": "Alavés @ Levante · at 86¢"
   },
   {
    "when": "Dec 12, 7:30 AM ET",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 11, 3:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 88¢"
   }
  ]
 }
