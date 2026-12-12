@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 7:15 PM ET",
+ "updated": "Dec 11, 8:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1117,
-   "lost": 144
+   "won": 1119,
+   "lost": 145
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -80,27 +80,27 @@
  ],
  "calls": [
   {
-   "when": "Dec 11, 7:15 PM ET",
+   "when": "Dec 11, 8:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 92¢",
-   "result": "won"
+   "result": "lost"
   },
   {
-   "when": "Dec 11, 6:30 PM ET",
+   "when": "Dec 11, 7:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
+   "detail": "called at 85¢",
    "result": "won"
   },
   {
-   "when": "Dec 11, 6:00 PM ET",
+   "when": "Dec 11, 7:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
+   "detail": "called at 93¢",
    "result": "won"
   },
   {
@@ -210,25 +210,18 @@
  ],
  "wins": [
   {
-   "when": "Dec 11, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
-   "when": "Dec 11, 6:30 PM ET",
+   "when": "Dec 11, 7:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
+   "detail": "called at 85¢"
   },
   {
-   "when": "Dec 11, 6:00 PM ET",
+   "when": "Dec 11, 7:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
+   "detail": "called at 93¢"
   },
   {
    "when": "Dec 11, 5:00 PM ET",
@@ -278,6 +271,13 @@
    "kind": "College basketball",
    "title": "Over 154.5 points — NO",
    "detail": "Denver @ UTSA · at 72¢"
+  },
+  {
+   "when": "Dec 11, 12:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "UTSA −6.5 — NO",
+   "detail": "Denver @ UTSA · at 68¢"
   },
   {
    "when": "Dec 11, 10:45 AM ET",
