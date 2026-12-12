@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 12:00 AM ET",
+ "updated": "Dec 12, 2:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1124,
-   "lost": 146
+   "won": 1125,
+   "lost": 148
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -66,65 +66,81 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 398,
-   "lost": 156,
+   "won": 401,
+   "lost": 159,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 107,
+   "won": 109,
    "lost": 51,
    "push": 0
   }
  ],
  "calls": [
   {
-   "when": "Dec 12, 12:00 AM ET",
+   "when": "Dec 12, 2:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 12, 2:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 11, 11:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 11, 11:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 84¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 12, 1:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢",
    "result": "won"
   },
   {
-   "when": "Dec 11, 9:30 PM ET",
+   "when": "Dec 11, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "San Diego −23.5 — NO",
-   "detail": "Prairie View A&M @ San Diego · at 66¢",
+   "title": "Over 138.5 points — YES",
+   "detail": "Northern Iowa @ UC Irvine · at 71¢",
    "result": "won"
   },
   {
-   "when": "Dec 11, 9:30 PM ET",
+   "when": "Dec 11, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Oregon State −6.5 — YES",
-   "detail": "Lamar @ Oregon State · at 78¢",
+   "title": "San Diego State −20.5 — NO",
+   "detail": "Montana State @ San Diego State · at 75¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 11, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 136.5 points — YES",
+   "detail": "Montana State @ San Diego State · at 75¢",
    "result": "won"
   },
   {
-   "when": "Dec 11, 9:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 159.5 points — YES",
-   "detail": "Lamar @ Oregon State · at 69¢",
+   "when": "Dec 11, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Los Angeles @ San Jose · at 72¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 11, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Los Angeles −1.5 — NO",
+   "detail": "Los Angeles @ San Jose · at 67¢",
    "result": "won"
   },
   {
@@ -142,22 +158,6 @@
    "title": "Jayson Tatum 10+ rebounds — NO",
    "detail": "San Antonio @ Boston · at 75¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 11, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "San Antonio −8.5 — NO",
-   "detail": "San Antonio @ Boston · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 11, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Calgary @ Philadelphia · at 76¢",
-   "result": "won"
   },
   {
    "when": "Dec 11, 4:45 PM ET",
@@ -210,46 +210,39 @@
  ],
  "wins": [
   {
-   "when": "Dec 12, 12:00 AM ET",
+   "when": "Dec 12, 1:30 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢"
+   "detail": "called at 90¢"
   },
   {
-   "when": "Dec 11, 11:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 11, 11:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 11, 9:30 PM ET",
+   "when": "Dec 11, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "San Diego −23.5 — NO",
-   "detail": "Prairie View A&M @ San Diego · at 66¢"
+   "title": "Over 138.5 points — YES",
+   "detail": "Northern Iowa @ UC Irvine · at 71¢"
   },
   {
-   "when": "Dec 11, 9:30 PM ET",
+   "when": "Dec 11, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Oregon State −6.5 — YES",
-   "detail": "Lamar @ Oregon State · at 78¢"
+   "title": "Over 136.5 points — YES",
+   "detail": "Montana State @ San Diego State · at 75¢"
   },
   {
-   "when": "Dec 11, 9:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 159.5 points — YES",
-   "detail": "Lamar @ Oregon State · at 69¢"
+   "when": "Dec 11, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Los Angeles @ San Jose · at 72¢"
+  },
+  {
+   "when": "Dec 11, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Los Angeles −1.5 — NO",
+   "detail": "Los Angeles @ San Jose · at 67¢"
   },
   {
    "when": "Dec 11, 9:30 PM ET",
@@ -270,14 +263,21 @@
    "emoji": "🏒",
    "kind": "NHL",
    "title": "Over 7.5 goals — NO",
-   "detail": "Calgary @ Philadelphia · at 76¢"
+   "detail": "New York @ Carolina · at 72¢"
   },
   {
-   "when": "Dec 11, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "New York to win — NO",
-   "detail": "New York @ Carolina · at 79¢"
+   "when": "Dec 11, 5:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 11, 4:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 94¢"
   },
   {
    "when": "Dec 11, 10:45 AM ET",
