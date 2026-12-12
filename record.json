@@ -1,5 +1,5 @@
 {
- "updated": "Dec 11, 8:15 PM ET",
+ "updated": "Dec 11, 9:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1119,
-   "lost": 145
+   "won": 1120,
+   "lost": 146
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -80,28 +80,28 @@
  ],
  "calls": [
   {
+   "when": "Dec 11, 9:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 11, 8:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 11, 8:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 92¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 11, 7:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 11, 7:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
   },
   {
    "when": "Dec 11, 5:00 PM ET",
@@ -210,18 +210,11 @@
  ],
  "wins": [
   {
-   "when": "Dec 11, 7:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 11, 7:30 PM ET",
+   "when": "Dec 11, 8:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 93¢"
+   "detail": "called at 90¢"
   },
   {
    "when": "Dec 11, 5:00 PM ET",
@@ -320,6 +313,13 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 10, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 207.5 points — YES",
+   "detail": "Utah @ Los Angeles · at 82¢"
   }
  ]
 }
