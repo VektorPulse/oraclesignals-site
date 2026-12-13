@@ -1,9 +1,9 @@
 {
- "updated": "Dec 12, 11:15 PM ET",
+ "updated": "Dec 13, 12:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 786,
+  "won": 788,
   "lost": 85,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1145,
+   "won": 1146,
    "lost": 150
   },
   {
@@ -59,26 +59,50 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 322,
-   "lost": 137,
+   "won": 325,
+   "lost": 138,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 492,
-   "lost": 190,
+   "won": 498,
+   "lost": 192,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
    "won": 123,
-   "lost": 60,
+   "lost": 61,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 13, 12:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 12:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 11:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
   {
    "when": "Dec 12, 11:15 PM ET",
    "emoji": "🐕",
@@ -104,12 +128,52 @@
    "result": "lost"
   },
   {
-   "when": "Dec 12, 10:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Donovan Mitchell 4+ assists — YES",
+   "detail": "Golden State @ Cleveland · at 74¢",
    "result": "won"
+  },
+  {
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Cleveland −8.5 — NO",
+   "detail": "Golden State @ Cleveland · at 69¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Yale to win — NO",
+   "detail": "UC Santa Barbara @ Yale · at 76¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 165.5 points — NO",
+   "detail": "Southern Illinois @ Little Rock · at 77¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Southern Illinois −10.5 — NO",
+   "detail": "Southern Illinois @ Little Rock · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 6.5 goals — NO",
+   "detail": "St. Louis @ Dallas · at 59¢",
+   "result": "lost"
   },
   {
    "when": "Dec 12, 7:30 PM ET",
@@ -123,57 +187,9 @@
    "when": "Dec 12, 7:30 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Over 222.5 points — NO",
-   "detail": "Orlando @ Philadelphia · at 71¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
    "title": "VJ Edgecombe 3+ threes — NO",
    "detail": "Orlando @ Philadelphia · at 76¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 12, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Duquesne −30.5 — NO",
-   "detail": "Canisius @ Duquesne · at 76¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 146.5 points — NO",
-   "detail": "Canisius @ Duquesne · at 76¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 12, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 201.5 points — YES",
-   "detail": "Charlotte @ Washington · at 80¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 12, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Florida −2.5 — NO",
-   "detail": "Florida @ Detroit · at 71¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Utah @ Chicago · at 73¢",
-   "result": "lost"
   },
   {
    "when": "Dec 12, 6:15 PM ET",
@@ -190,25 +206,30 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 12, 12:00 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 95¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 6:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 13, 12:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 13, 12:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 12, 11:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
   {
    "when": "Dec 12, 11:15 PM ET",
    "emoji": "🐕",
@@ -224,11 +245,32 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 12, 10:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Donovan Mitchell 4+ assists — YES",
+   "detail": "Golden State @ Cleveland · at 74¢"
+  },
+  {
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Cleveland −8.5 — NO",
+   "detail": "Golden State @ Cleveland · at 69¢"
+  },
+  {
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Yale to win — NO",
+   "detail": "UC Santa Barbara @ Yale · at 76¢"
+  },
+  {
+   "when": "Dec 12, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Southern Illinois −10.5 — NO",
+   "detail": "Southern Illinois @ Little Rock · at 75¢"
   },
   {
    "when": "Dec 12, 7:30 PM ET",
@@ -241,29 +283,8 @@
    "when": "Dec 12, 7:30 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Over 222.5 points — NO",
-   "detail": "Orlando @ Philadelphia · at 71¢"
-  },
-  {
-   "when": "Dec 12, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
    "title": "VJ Edgecombe 3+ threes — NO",
    "detail": "Orlando @ Philadelphia · at 76¢"
-  },
-  {
-   "when": "Dec 12, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Duquesne −30.5 — NO",
-   "detail": "Canisius @ Duquesne · at 76¢"
-  },
-  {
-   "when": "Dec 12, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Florida −2.5 — NO",
-   "detail": "Florida @ Detroit · at 71¢"
   },
   {
    "when": "Dec 12, 6:30 PM ET",
@@ -294,32 +315,11 @@
    "detail": "Navy @ Army · at 74¢"
   },
   {
-   "when": "Dec 12, 3:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 33.5 points — YES",
-   "detail": "Navy @ Army · at 61¢"
-  },
-  {
    "when": "Dec 12, 1:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 12, 12:00 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 95¢"
-  },
-  {
-   "when": "Dec 12, 4:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 94¢"
   }
  ]
 }
