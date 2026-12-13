@@ -1,9 +1,9 @@
 {
- "updated": "Dec 12, 10:15 PM ET",
+ "updated": "Dec 12, 11:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 785,
+  "won": 786,
   "lost": 85,
   "since": "Oct 8, 2026"
  },
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1144,
-   "lost": 149
+   "won": 1145,
+   "lost": 150
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -59,40 +59,56 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 320,
-   "lost": 136,
+   "won": 322,
+   "lost": 137,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 491,
-   "lost": 189,
+   "won": 492,
+   "lost": 190,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 117,
-   "lost": 53,
+   "won": 123,
+   "lost": 60,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 12, 11:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 10:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 10:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 12, 10:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 8:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
    "result": "won"
   },
   {
@@ -104,35 +120,59 @@
    "result": "won"
   },
   {
-   "when": "Dec 12, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
+   "when": "Dec 12, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 222.5 points — NO",
+   "detail": "Orlando @ Philadelphia · at 71¢",
    "result": "won"
   },
   {
-   "when": "Dec 12, 6:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Charlotte @ New England · at 75¢",
+   "when": "Dec 12, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "VJ Edgecombe 3+ threes — NO",
+   "detail": "Orlando @ Philadelphia · at 76¢",
    "result": "won"
   },
   {
-   "when": "Dec 12, 6:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Charlotte @ New England · at 66¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 6:30 PM ET",
+   "when": "Dec 12, 7:30 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Over 159.5 points — NO",
-   "detail": "DePaul @ Saint Louis · at 77¢",
+   "title": "Duquesne −30.5 — NO",
+   "detail": "Canisius @ Duquesne · at 76¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 146.5 points — NO",
+   "detail": "Canisius @ Duquesne · at 76¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 12, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 201.5 points — YES",
+   "detail": "Charlotte @ Washington · at 80¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 12, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Florida −2.5 — NO",
+   "detail": "Florida @ Detroit · at 71¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Utah @ Chicago · at 73¢",
    "result": "lost"
   },
   {
@@ -142,38 +182,6 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 12, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Richmond −14.5 — NO",
-   "detail": "Elon @ Richmond · at 75¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 12, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 136.5 points — YES",
-   "detail": "Elon @ Richmond · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 5:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Nate Ament 2+ assists — NO",
-   "detail": "Milwaukee @ Memphis · at 78¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 5:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 235.5 points — NO",
-   "detail": "Milwaukee @ Memphis · at 71¢",
-   "result": "lost"
   },
   {
    "when": "Dec 12, 1:30 PM ET",
@@ -198,30 +206,29 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 12, 4:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 12, 11:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 95¢"
+  },
+  {
+   "when": "Dec 12, 10:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 12, 10:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 12, 8:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢"
   },
   {
    "when": "Dec 12, 7:30 PM ET",
@@ -231,11 +238,32 @@
    "detail": "called at 90¢"
   },
   {
+   "when": "Dec 12, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 222.5 points — NO",
+   "detail": "Orlando @ Philadelphia · at 71¢"
+  },
+  {
+   "when": "Dec 12, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "VJ Edgecombe 3+ threes — NO",
+   "detail": "Orlando @ Philadelphia · at 76¢"
+  },
+  {
+   "when": "Dec 12, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Duquesne −30.5 — NO",
+   "detail": "Canisius @ Duquesne · at 76¢"
+  },
+  {
    "when": "Dec 12, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Florida −2.5 — NO",
+   "detail": "Florida @ Detroit · at 71¢"
   },
   {
    "when": "Dec 12, 6:30 PM ET",
@@ -259,39 +287,18 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 12, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 136.5 points — YES",
-   "detail": "Elon @ Richmond · at 75¢"
+   "when": "Dec 12, 3:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Army −5.5 — NO",
+   "detail": "Navy @ Army · at 74¢"
   },
   {
-   "when": "Dec 12, 5:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Nate Ament 2+ assists — NO",
-   "detail": "Milwaukee @ Memphis · at 78¢"
-  },
-  {
-   "when": "Dec 12, 3:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Pittsburgh @ Tampa Bay · at 74¢"
-  },
-  {
-   "when": "Dec 12, 3:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Minnesota −2.5 — NO",
-   "detail": "Winnipeg @ Minnesota · at 72¢"
-  },
-  {
-   "when": "Dec 12, 3:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Winnipeg @ Minnesota · at 73¢"
+   "when": "Dec 12, 3:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 33.5 points — YES",
+   "detail": "Navy @ Army · at 61¢"
   },
   {
    "when": "Dec 12, 1:30 PM ET",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 11, 10:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 84¢"
   }
  ]
 }
