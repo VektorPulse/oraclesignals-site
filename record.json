@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 355,
+   "won": 357,
    "lost": 131,
    "push": 0
   },
@@ -59,8 +59,8 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 325,
-   "lost": 138,
+   "won": 327,
+   "lost": 139,
    "push": 0
   },
   {
@@ -73,7 +73,7 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 123,
+   "won": 125,
    "lost": 61,
    "push": 0
   }
@@ -128,52 +128,60 @@
    "result": "lost"
   },
   {
-   "when": "Dec 12, 8:00 PM ET",
+   "when": "Dec 12, 9:30 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Donovan Mitchell 4+ assists — YES",
-   "detail": "Golden State @ Cleveland · at 74¢",
+   "title": "Utah −3.5 — NO",
+   "detail": "Denver @ Utah · at 74¢",
    "result": "won"
   },
   {
-   "when": "Dec 12, 8:00 PM ET",
+   "when": "Dec 12, 9:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Vancouver −2.5 — NO",
+   "detail": "St. Louis @ Vancouver · at 82¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 9:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "St. Louis @ Vancouver · at 65¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 9:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Cleveland −8.5 — NO",
-   "detail": "Golden State @ Cleveland · at 69¢",
+   "title": "Rudy Gobert 14+ rebounds — NO",
+   "detail": "Minnesota @ Phoenix · at 73¢",
    "result": "won"
   },
   {
-   "when": "Dec 12, 8:00 PM ET",
+   "when": "Dec 12, 9:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Yale to win — NO",
-   "detail": "UC Santa Barbara @ Yale · at 76¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 165.5 points — NO",
-   "detail": "Southern Illinois @ Little Rock · at 77¢",
+   "kind": "NBA",
+   "title": "Over 224.5 points — NO",
+   "detail": "Minnesota @ Phoenix · at 69¢",
    "result": "lost"
   },
   {
-   "when": "Dec 12, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Southern Illinois −10.5 — NO",
-   "detail": "Southern Illinois @ Little Rock · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 8:00 PM ET",
+   "when": "Dec 12, 9:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
-   "title": "Over 6.5 goals — NO",
-   "detail": "St. Louis @ Dallas · at 59¢",
-   "result": "lost"
+   "title": "Over 8.5 goals — NO",
+   "detail": "Washington @ Colorado · at 77¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 9:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Colorado −1.5 — NO",
+   "detail": "Washington @ Colorado · at 66¢",
+   "result": "won"
   },
   {
    "when": "Dec 12, 7:30 PM ET",
@@ -181,14 +189,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "VJ Edgecombe 3+ threes — NO",
-   "detail": "Orlando @ Philadelphia · at 76¢",
    "result": "won"
   },
   {
@@ -245,18 +245,46 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 12, 8:00 PM ET",
+   "when": "Dec 12, 9:30 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Donovan Mitchell 4+ assists — YES",
-   "detail": "Golden State @ Cleveland · at 74¢"
+   "title": "Utah −3.5 — NO",
+   "detail": "Denver @ Utah · at 74¢"
   },
   {
-   "when": "Dec 12, 8:00 PM ET",
+   "when": "Dec 12, 9:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Vancouver −2.5 — NO",
+   "detail": "St. Louis @ Vancouver · at 82¢"
+  },
+  {
+   "when": "Dec 12, 9:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "St. Louis @ Vancouver · at 65¢"
+  },
+  {
+   "when": "Dec 12, 9:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Cleveland −8.5 — NO",
-   "detail": "Golden State @ Cleveland · at 69¢"
+   "title": "Rudy Gobert 14+ rebounds — NO",
+   "detail": "Minnesota @ Phoenix · at 73¢"
+  },
+  {
+   "when": "Dec 12, 9:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 8.5 goals — NO",
+   "detail": "Washington @ Colorado · at 77¢"
+  },
+  {
+   "when": "Dec 12, 9:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Colorado −1.5 — NO",
+   "detail": "Washington @ Colorado · at 66¢"
   },
   {
    "when": "Dec 12, 8:00 PM ET",
@@ -280,39 +308,11 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 12, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "VJ Edgecombe 3+ threes — NO",
-   "detail": "Orlando @ Philadelphia · at 76¢"
-  },
-  {
-   "when": "Dec 12, 6:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Charlotte @ New England · at 75¢"
-  },
-  {
-   "when": "Dec 12, 6:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Charlotte @ New England · at 66¢"
-  },
-  {
    "when": "Dec 12, 6:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 12, 3:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Army −5.5 — NO",
-   "detail": "Navy @ Army · at 74¢"
   },
   {
    "when": "Dec 12, 1:30 PM ET",
