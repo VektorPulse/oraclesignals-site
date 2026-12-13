@@ -1,9 +1,9 @@
 {
- "updated": "Dec 13, 2:45 AM ET",
+ "updated": "Dec 13, 4:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 788,
+  "won": 789,
   "lost": 85,
   "since": "Oct 8, 2026"
  },
@@ -18,7 +18,7 @@
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
    "won": 1149,
-   "lost": 150
+   "lost": 151
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 505,
-   "lost": 193,
+   "won": 506,
+   "lost": 196,
    "push": 0
   },
   {
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 13, 4:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 13, 3:30 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
   {
    "when": "Dec 13, 2:45 AM ET",
    "emoji": "🐕",
@@ -96,14 +112,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 13, 1:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 13, 12:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -118,6 +126,30 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢",
    "result": "won"
+  },
+  {
+   "when": "Dec 12, 11:59 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 144.5 points — NO",
+   "detail": "SE Louisiana @ Hawai'i · at 73¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 11:59 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 157.5 points — YES",
+   "detail": "Santa Clara @ Murray State · at 71¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 12, 11:59 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Murray State −9.5 — NO",
+   "detail": "Santa Clara @ Murray State · at 70¢",
+   "result": "lost"
   },
   {
    "when": "Dec 12, 10:45 PM ET",
@@ -141,30 +173,6 @@
    "kind": "NBA",
    "title": "Atlanta −6.5 — NO",
    "detail": "Atlanta @ Portland · at 70¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 12, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Creighton −7.5 — NO",
-   "detail": "Gonzaga @ Creighton · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 161.5 points — YES",
-   "detail": "Winthrop @ Utah State · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Utah State −40.5 — NO",
-   "detail": "Winthrop @ Utah State · at 74¢",
    "result": "lost"
   },
   {
@@ -198,17 +206,16 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 12, 1:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 13, 3:30 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 13, 2:45 AM ET",
    "emoji": "🐕",
@@ -222,13 +229,6 @@
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 95¢"
-  },
-  {
-   "when": "Dec 13, 1:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 13, 12:15 AM ET",
@@ -245,6 +245,13 @@
    "detail": "called at 87¢"
   },
   {
+   "when": "Dec 12, 11:59 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 144.5 points — NO",
+   "detail": "SE Louisiana @ Hawai'i · at 73¢"
+  },
+  {
    "when": "Dec 12, 10:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -257,20 +264,6 @@
    "kind": "NBA",
    "title": "Deni Avdija 6+ rebounds — YES",
    "detail": "Atlanta @ Portland · at 74¢"
-  },
-  {
-   "when": "Dec 12, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Creighton −7.5 — NO",
-   "detail": "Gonzaga @ Creighton · at 73¢"
-  },
-  {
-   "when": "Dec 12, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 161.5 points — YES",
-   "detail": "Winthrop @ Utah State · at 74¢"
   },
   {
    "when": "Dec 12, 9:30 PM ET",
@@ -308,6 +301,13 @@
    "detail": "called at 90¢"
   },
   {
+   "when": "Dec 12, 6:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Charlotte @ New England · at 66¢"
+  },
+  {
    "when": "Dec 12, 6:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -315,11 +315,11 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 12, 1:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 86¢"
+   "when": "Dec 12, 3:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Army −5.5 — NO",
+   "detail": "Navy @ Army · at 74¢"
   }
  ]
 }
