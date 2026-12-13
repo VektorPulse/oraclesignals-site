@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 8:30 PM ET",
+ "updated": "Dec 12, 10:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1143,
+   "won": 1144,
    "lost": 149
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 353,
+   "won": 355,
    "lost": 131,
    "push": 0
   },
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 488,
-   "lost": 187,
+   "won": 491,
+   "lost": 189,
    "push": 0
   },
   {
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 12, 10:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
   {
    "when": "Dec 12, 8:30 PM ET",
    "emoji": "🐕",
@@ -104,6 +112,30 @@
    "result": "won"
   },
   {
+   "when": "Dec 12, 6:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Charlotte @ New England · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 6:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Charlotte @ New England · at 66¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 6:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 159.5 points — NO",
+   "detail": "DePaul @ Saint Louis · at 77¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 12, 6:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -112,35 +144,19 @@
    "result": "won"
   },
   {
-   "when": "Dec 12, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 5:30 PM ET",
+   "when": "Dec 12, 6:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Montana −2.5 — NO",
-   "detail": "Montana @ Cal Poly · at 73¢",
-   "result": "won"
+   "title": "Richmond −14.5 — NO",
+   "detail": "Elon @ Richmond · at 75¢",
+   "result": "lost"
   },
   {
-   "when": "Dec 12, 5:30 PM ET",
+   "when": "Dec 12, 6:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Texas −7.5 — NO",
-   "detail": "Miami @ Texas · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 5:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 143.5 points — YES",
-   "detail": "Miami @ Texas · at 73¢",
+   "title": "Over 136.5 points — YES",
+   "detail": "Elon @ Richmond · at 75¢",
    "result": "won"
   },
   {
@@ -158,22 +174,6 @@
    "title": "Over 235.5 points — NO",
    "detail": "Milwaukee @ Memphis · at 71¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 12, 3:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Pittsburgh @ Tampa Bay · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 3:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Minnesota −2.5 — NO",
-   "detail": "Winnipeg @ Minnesota · at 72¢",
-   "result": "won"
   },
   {
    "when": "Dec 12, 1:30 PM ET",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 12, 10:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
    "when": "Dec 12, 8:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -231,6 +238,20 @@
    "detail": "called at 94¢"
   },
   {
+   "when": "Dec 12, 6:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "Charlotte @ New England · at 75¢"
+  },
+  {
+   "when": "Dec 12, 6:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 3.5 goals — NO",
+   "detail": "Charlotte @ New England · at 66¢"
+  },
+  {
    "when": "Dec 12, 6:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -238,32 +259,11 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 12, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 12, 5:30 PM ET",
+   "when": "Dec 12, 6:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Montana −2.5 — NO",
-   "detail": "Montana @ Cal Poly · at 73¢"
-  },
-  {
-   "when": "Dec 12, 5:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Texas −7.5 — NO",
-   "detail": "Miami @ Texas · at 74¢"
-  },
-  {
-   "when": "Dec 12, 5:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 143.5 points — YES",
-   "detail": "Miami @ Texas · at 73¢"
+   "title": "Over 136.5 points — YES",
+   "detail": "Elon @ Richmond · at 75¢"
   },
   {
    "when": "Dec 12, 5:00 PM ET",
