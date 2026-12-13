@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 8:45 AM ET",
+ "updated": "Dec 13, 10:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1156,
+   "won": 1157,
    "lost": 152
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 357,
+   "won": 359,
    "lost": 131,
    "push": 0
   },
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Dec 13, 10:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 13, 8:45 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -104,19 +112,27 @@
    "result": "won"
   },
   {
-   "when": "Dec 13, 7:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 13, 6:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "AS Roma @ Lazio · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "AS Roma −1.5 — NO",
+   "detail": "AS Roma @ Lazio · at 76¢",
    "result": "won"
   },
   {
@@ -190,25 +206,16 @@
    "title": "Atlanta −6.5 — NO",
    "detail": "Atlanta @ Portland · at 70¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 12, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 5.5 goals — YES",
-   "detail": "Vancouver @ Los Angeles · at 59¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 12, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 5.5 goals — YES",
-   "detail": "Nashville @ Seattle · at 62¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 13, 10:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 13, 8:45 AM ET",
    "emoji": "🐕",
@@ -231,18 +238,25 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 13, 7:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
    "when": "Dec 13, 6:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 13, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Draw — NO",
+   "detail": "AS Roma @ Lazio · at 74¢"
+  },
+  {
+   "when": "Dec 13, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "AS Roma −1.5 — NO",
+   "detail": "AS Roma @ Lazio · at 76¢"
   },
   {
    "when": "Dec 13, 3:30 AM ET",
@@ -297,13 +311,6 @@
    "when": "Dec 12, 9:00 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Vancouver −2.5 — NO",
-   "detail": "St. Louis @ Vancouver · at 82¢"
-  },
-  {
-   "when": "Dec 12, 9:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
    "title": "Over 3.5 goals — NO",
    "detail": "St. Louis @ Vancouver · at 65¢"
   },
@@ -313,13 +320,6 @@
    "kind": "NHL",
    "title": "Colorado −1.5 — NO",
    "detail": "Washington @ Colorado · at 66¢"
-  },
-  {
-   "when": "Dec 12, 6:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "Charlotte @ New England · at 66¢"
   }
  ]
 }
