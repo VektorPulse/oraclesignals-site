@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 7:30 PM ET",
+ "updated": "Dec 12, 8:30 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1142,
+   "won": 1143,
    "lost": 149
   },
   {
@@ -59,14 +59,14 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 319,
-   "lost": 135,
+   "won": 320,
+   "lost": 136,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 481,
+   "won": 488,
    "lost": 187,
    "push": 0
   },
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 12, 8:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
   {
    "when": "Dec 12, 7:30 PM ET",
    "emoji": "₿",
@@ -112,36 +120,44 @@
    "result": "won"
   },
   {
+   "when": "Dec 12, 5:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Montana −2.5 — NO",
+   "detail": "Montana @ Cal Poly · at 73¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 5:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Texas −7.5 — NO",
+   "detail": "Miami @ Texas · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 5:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 143.5 points — YES",
+   "detail": "Miami @ Texas · at 73¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 12, 5:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 91¢",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Nate Ament 2+ assists — NO",
+   "detail": "Milwaukee @ Memphis · at 78¢",
    "result": "won"
   },
   {
-   "when": "Dec 12, 4:00 PM ET",
+   "when": "Dec 12, 5:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 151.5 points — NO",
-   "detail": "Youngstown State @ South Carolina · at 71¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 4:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Oregon −11.5 — YES",
-   "detail": "Indiana State @ Oregon · at 79¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 4:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 137.5 points — YES",
-   "detail": "Indiana State @ Oregon · at 73¢",
-   "result": "won"
+   "kind": "NBA",
+   "title": "Over 235.5 points — NO",
+   "detail": "Milwaukee @ Memphis · at 71¢",
+   "result": "lost"
   },
   {
    "when": "Dec 12, 3:30 PM ET",
@@ -157,22 +173,6 @@
    "kind": "NHL",
    "title": "Minnesota −2.5 — NO",
    "detail": "Winnipeg @ Minnesota · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 3:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Winnipeg @ Minnesota · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 3:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Army −5.5 — NO",
-   "detail": "Navy @ Army · at 74¢",
    "result": "won"
   },
   {
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 12, 8:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
    "when": "Dec 12, 7:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -238,32 +245,32 @@
    "detail": "called at 84¢"
   },
   {
+   "when": "Dec 12, 5:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Montana −2.5 — NO",
+   "detail": "Montana @ Cal Poly · at 73¢"
+  },
+  {
+   "when": "Dec 12, 5:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Texas −7.5 — NO",
+   "detail": "Miami @ Texas · at 74¢"
+  },
+  {
+   "when": "Dec 12, 5:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 143.5 points — YES",
+   "detail": "Miami @ Texas · at 73¢"
+  },
+  {
    "when": "Dec 12, 5:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 12, 4:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 151.5 points — NO",
-   "detail": "Youngstown State @ South Carolina · at 71¢"
-  },
-  {
-   "when": "Dec 12, 4:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Oregon −11.5 — YES",
-   "detail": "Indiana State @ Oregon · at 79¢"
-  },
-  {
-   "when": "Dec 12, 4:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 137.5 points — YES",
-   "detail": "Indiana State @ Oregon · at 73¢"
+   "kind": "NBA",
+   "title": "Nate Ament 2+ assists — NO",
+   "detail": "Milwaukee @ Memphis · at 78¢"
   },
   {
    "when": "Dec 12, 3:30 PM ET",
@@ -285,13 +292,6 @@
    "kind": "NHL",
    "title": "Over 7.5 goals — NO",
    "detail": "Winnipeg @ Minnesota · at 73¢"
-  },
-  {
-   "when": "Dec 12, 3:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Army −5.5 — NO",
-   "detail": "Navy @ Army · at 74¢"
   },
   {
    "when": "Dec 12, 1:30 PM ET",
