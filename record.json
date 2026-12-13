@@ -1,9 +1,9 @@
 {
- "updated": "Dec 12, 7:00 PM ET",
+ "updated": "Dec 12, 7:30 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 784,
+  "won": 785,
   "lost": 85,
   "since": "Oct 8, 2026"
  },
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 470,
-   "lost": 184,
+   "won": 481,
+   "lost": 187,
    "push": 0
   },
   {
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 12, 7:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
   {
    "when": "Dec 12, 7:00 PM ET",
    "emoji": "🐕",
@@ -112,27 +120,27 @@
    "result": "won"
   },
   {
-   "when": "Dec 12, 3:45 PM ET",
+   "when": "Dec 12, 4:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Over 144.5 points — YES",
-   "detail": "Washington State @ UNLV · at 76¢",
-   "result": "lost"
+   "title": "Over 151.5 points — NO",
+   "detail": "Youngstown State @ South Carolina · at 71¢",
+   "result": "won"
   },
   {
-   "when": "Dec 12, 3:45 PM ET",
+   "when": "Dec 12, 4:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Washington State −1.5 — NO",
-   "detail": "Washington State @ UNLV · at 68¢",
-   "result": "lost"
+   "title": "Oregon −11.5 — YES",
+   "detail": "Indiana State @ Oregon · at 79¢",
+   "result": "won"
   },
   {
-   "when": "Dec 12, 3:30 PM ET",
+   "when": "Dec 12, 4:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Over 189.5 points — NO",
-   "detail": "St. John's @ Alabama · at 81¢",
+   "title": "Over 137.5 points — YES",
+   "detail": "Indiana State @ Oregon · at 73¢",
    "result": "won"
   },
   {
@@ -198,17 +206,16 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 11, 4:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 12, 7:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 12, 7:00 PM ET",
    "emoji": "🐕",
@@ -238,11 +245,25 @@
    "detail": "called at 91¢"
   },
   {
-   "when": "Dec 12, 3:30 PM ET",
+   "when": "Dec 12, 4:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Over 189.5 points — NO",
-   "detail": "St. John's @ Alabama · at 81¢"
+   "title": "Over 151.5 points — NO",
+   "detail": "Youngstown State @ South Carolina · at 71¢"
+  },
+  {
+   "when": "Dec 12, 4:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Oregon −11.5 — YES",
+   "detail": "Indiana State @ Oregon · at 79¢"
+  },
+  {
+   "when": "Dec 12, 4:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 137.5 points — YES",
+   "detail": "Indiana State @ Oregon · at 73¢"
   },
   {
    "when": "Dec 12, 3:30 PM ET",
@@ -273,20 +294,6 @@
    "detail": "Navy @ Army · at 74¢"
   },
   {
-   "when": "Dec 12, 3:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 33.5 points — YES",
-   "detail": "Navy @ Army · at 61¢"
-  },
-  {
-   "when": "Dec 12, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 5.5 goals — NO",
-   "detail": "Racing @ Betis · at 81¢"
-  },
-  {
    "when": "Dec 12, 1:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 11, 9:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢"
   }
  ]
 }
