@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 12:15 AM ET",
+ "updated": "Dec 13, 1:45 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1146,
+   "won": 1148,
    "lost": 150
   },
   {
@@ -59,26 +59,42 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 327,
-   "lost": 139,
+   "won": 328,
+   "lost": 140,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 498,
-   "lost": 192,
+   "won": 505,
+   "lost": 193,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
    "won": 125,
-   "lost": 61,
+   "lost": 63,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 13, 1:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 1:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
   {
    "when": "Dec 13, 12:15 AM ET",
    "emoji": "₿",
@@ -104,14 +120,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 12, 11:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 95¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 12, 10:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -120,68 +128,60 @@
    "result": "won"
   },
   {
-   "when": "Dec 12, 10:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
+   "when": "Dec 12, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Deni Avdija 6+ rebounds — YES",
+   "detail": "Atlanta @ Portland · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Atlanta −6.5 — NO",
+   "detail": "Atlanta @ Portland · at 70¢",
    "result": "lost"
   },
   {
-   "when": "Dec 12, 9:30 PM ET",
+   "when": "Dec 12, 10:00 PM ET",
    "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Utah −3.5 — NO",
-   "detail": "Denver @ Utah · at 74¢",
+   "kind": "College basketball",
+   "title": "Creighton −7.5 — NO",
+   "detail": "Gonzaga @ Creighton · at 73¢",
    "result": "won"
   },
   {
-   "when": "Dec 12, 9:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Vancouver −2.5 — NO",
-   "detail": "St. Louis @ Vancouver · at 82¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 9:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 3.5 goals — NO",
-   "detail": "St. Louis @ Vancouver · at 65¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 9:00 PM ET",
+   "when": "Dec 12, 10:00 PM ET",
    "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Rudy Gobert 14+ rebounds — NO",
-   "detail": "Minnesota @ Phoenix · at 73¢",
+   "kind": "College basketball",
+   "title": "Over 161.5 points — YES",
+   "detail": "Winthrop @ Utah State · at 74¢",
    "result": "won"
   },
   {
-   "when": "Dec 12, 9:00 PM ET",
+   "when": "Dec 12, 10:00 PM ET",
    "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 224.5 points — NO",
-   "detail": "Minnesota @ Phoenix · at 69¢",
+   "kind": "College basketball",
+   "title": "Utah State −40.5 — NO",
+   "detail": "Winthrop @ Utah State · at 74¢",
    "result": "lost"
   },
   {
-   "when": "Dec 12, 9:00 PM ET",
+   "when": "Dec 12, 10:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
-   "title": "Over 8.5 goals — NO",
-   "detail": "Washington @ Colorado · at 77¢",
-   "result": "won"
+   "title": "Over 5.5 goals — YES",
+   "detail": "Vancouver @ Los Angeles · at 59¢",
+   "result": "lost"
   },
   {
-   "when": "Dec 12, 9:00 PM ET",
+   "when": "Dec 12, 10:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
-   "title": "Colorado −1.5 — NO",
-   "detail": "Washington @ Colorado · at 66¢",
-   "result": "won"
+   "title": "Over 5.5 goals — YES",
+   "detail": "Nashville @ Seattle · at 62¢",
+   "result": "lost"
   },
   {
    "when": "Dec 12, 7:30 PM ET",
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Dec 13, 1:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 95¢"
+  },
+  {
+   "when": "Dec 13, 1:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
    "when": "Dec 13, 12:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -231,18 +245,32 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 12, 11:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 95¢"
-  },
-  {
    "when": "Dec 12, 10:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 12, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Deni Avdija 6+ rebounds — YES",
+   "detail": "Atlanta @ Portland · at 74¢"
+  },
+  {
+   "when": "Dec 12, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Creighton −7.5 — NO",
+   "detail": "Gonzaga @ Creighton · at 73¢"
+  },
+  {
+   "when": "Dec 12, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 161.5 points — YES",
+   "detail": "Winthrop @ Utah State · at 74¢"
   },
   {
    "when": "Dec 12, 9:30 PM ET",
@@ -267,38 +295,10 @@
   },
   {
    "when": "Dec 12, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Rudy Gobert 14+ rebounds — NO",
-   "detail": "Minnesota @ Phoenix · at 73¢"
-  },
-  {
-   "when": "Dec 12, 9:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 8.5 goals — NO",
-   "detail": "Washington @ Colorado · at 77¢"
-  },
-  {
-   "when": "Dec 12, 9:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
    "title": "Colorado −1.5 — NO",
    "detail": "Washington @ Colorado · at 66¢"
-  },
-  {
-   "when": "Dec 12, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Yale to win — NO",
-   "detail": "UC Santa Barbara @ Yale · at 76¢"
-  },
-  {
-   "when": "Dec 12, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Southern Illinois −10.5 — NO",
-   "detail": "Southern Illinois @ Little Rock · at 75¢"
   },
   {
    "when": "Dec 12, 7:30 PM ET",
