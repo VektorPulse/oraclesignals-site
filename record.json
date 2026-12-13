@@ -1,5 +1,5 @@
 {
- "updated": "Dec 12, 6:15 PM ET",
+ "updated": "Dec 12, 7:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1141,
+   "won": 1142,
    "lost": 149
   },
   {
@@ -38,14 +38,14 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 180,
+   "won": 182,
    "lost": 57,
    "push": 0
   },
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 351,
+   "won": 353,
    "lost": 131,
    "push": 0
   },
@@ -66,19 +66,27 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 454,
-   "lost": 177,
+   "won": 470,
+   "lost": 184,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 112,
+   "won": 117,
    "lost": 53,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 12, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
   {
    "when": "Dec 12, 6:15 PM ET",
    "emoji": "₿",
@@ -104,60 +112,60 @@
    "result": "won"
   },
   {
-   "when": "Dec 12, 4:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Le Mans @ Le Havre AC · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Lens −1.5 — NO",
-   "detail": "Lens @ Nice · at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Lens @ Nice · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 2:30 PM ET",
+   "when": "Dec 12, 3:45 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Arizona −16.5 — YES",
-   "detail": "Tennessee Tech @ Arizona · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 2:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Notre Dame −7.5 — NO",
-   "detail": "Ohio State @ Notre Dame · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 2:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 159.5 points — NO",
-   "detail": "Ohio State @ Notre Dame · at 74¢",
+   "title": "Over 144.5 points — YES",
+   "detail": "Washington State @ UNLV · at 76¢",
    "result": "lost"
+  },
+  {
+   "when": "Dec 12, 3:45 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Washington State −1.5 — NO",
+   "detail": "Washington State @ UNLV · at 68¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 12, 3:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 189.5 points — NO",
+   "detail": "St. John's @ Alabama · at 81¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 3:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Pittsburgh @ Tampa Bay · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 3:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Minnesota −2.5 — NO",
+   "detail": "Winnipeg @ Minnesota · at 72¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 3:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Winnipeg @ Minnesota · at 73¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 12, 3:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Army −5.5 — NO",
+   "detail": "Navy @ Army · at 74¢",
+   "result": "won"
   },
   {
    "when": "Dec 12, 1:30 PM ET",
@@ -166,14 +174,6 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 12, 1:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "New Jersey @ Boston · at 72¢",
-   "result": "lost"
   },
   {
    "when": "Dec 12, 12:00 PM ET",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 12, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
    "when": "Dec 12, 6:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -231,46 +238,53 @@
    "detail": "called at 91¢"
   },
   {
-   "when": "Dec 12, 4:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 12, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Le Mans @ Le Havre AC · at 72¢"
-  },
-  {
-   "when": "Dec 12, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Lens −1.5 — NO",
-   "detail": "Lens @ Nice · at 86¢"
-  },
-  {
-   "when": "Dec 12, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Draw — NO",
-   "detail": "Lens @ Nice · at 74¢"
-  },
-  {
-   "when": "Dec 12, 2:30 PM ET",
+   "when": "Dec 12, 3:30 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Arizona −16.5 — YES",
-   "detail": "Tennessee Tech @ Arizona · at 74¢"
+   "title": "Over 189.5 points — NO",
+   "detail": "St. John's @ Alabama · at 81¢"
   },
   {
-   "when": "Dec 12, 2:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Notre Dame −7.5 — NO",
-   "detail": "Ohio State @ Notre Dame · at 75¢"
+   "when": "Dec 12, 3:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Pittsburgh @ Tampa Bay · at 74¢"
+  },
+  {
+   "when": "Dec 12, 3:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Minnesota −2.5 — NO",
+   "detail": "Winnipeg @ Minnesota · at 72¢"
+  },
+  {
+   "when": "Dec 12, 3:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Winnipeg @ Minnesota · at 73¢"
+  },
+  {
+   "when": "Dec 12, 3:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Army −5.5 — NO",
+   "detail": "Navy @ Army · at 74¢"
+  },
+  {
+   "when": "Dec 12, 3:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 33.5 points — YES",
+   "detail": "Navy @ Army · at 61¢"
+  },
+  {
+   "when": "Dec 12, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 5.5 goals — NO",
+   "detail": "Racing @ Betis · at 81¢"
   },
   {
    "when": "Dec 12, 1:30 PM ET",
@@ -278,13 +292,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 12, 1:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Montreal @ Columbus · at 76¢"
   },
   {
    "when": "Dec 12, 12:00 PM ET",
@@ -299,13 +306,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 11, 9:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢"
   },
   {
    "when": "Dec 11, 10:45 AM ET",
