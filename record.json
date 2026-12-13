@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 5:15 PM ET",
+ "updated": "Dec 13, 6:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1165,
+   "won": 1167,
    "lost": 153
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 381,
+   "won": 383,
    "lost": 140,
    "push": 0
   },
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 510,
-   "lost": 205,
+   "won": 514,
+   "lost": 209,
    "push": 0
   },
   {
@@ -80,19 +80,27 @@
  ],
  "calls": [
   {
+   "when": "Dec 13, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 5:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 13, 5:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 5:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
    "result": "won"
   },
   {
@@ -104,19 +112,43 @@
    "result": "won"
   },
   {
-   "when": "Dec 13, 3:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 13, 1:30 PM ET",
+   "when": "Dec 13, 2:00 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Draw — NO",
-   "detail": "Leverkusen @ Bremen · at 77¢",
+   "detail": "Man Utd @ C Palace · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 2:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 2.5 goals — YES",
+   "detail": "Man Utd @ C Palace · at 65¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 128.5 points — YES",
+   "detail": "Monmouth @ Robert Morris · at 70¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 141.5 points — YES",
+   "detail": "Alabama A&M @ Georgia · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Georgia −20.5 — YES",
+   "detail": "Alabama A&M @ Georgia · at 75¢",
    "result": "won"
   },
   {
@@ -133,38 +165,6 @@
    "kind": "NFL",
    "title": "Commanders −3.5 — NO",
    "detail": "Texans @ Commanders · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Joe Burrow 43+ pass attempts — NO",
-   "detail": "Chiefs @ Bengals · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Bengals −3.5 — NO",
-   "detail": "Chiefs @ Bengals · at 71¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 13, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Navy −1.5 — NO",
-   "detail": "Navy @ West Florida · at 72¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 13, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Virginia Tech −11.5 — YES",
-   "detail": "Radford @ Virginia Tech · at 79¢",
    "result": "won"
   },
   {
@@ -210,18 +210,25 @@
  ],
  "wins": [
   {
+   "when": "Dec 13, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 13, 5:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
    "when": "Dec 13, 5:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 13, 5:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
   },
   {
    "when": "Dec 13, 3:30 PM ET",
@@ -231,11 +238,39 @@
    "detail": "called at 91¢"
   },
   {
-   "when": "Dec 13, 1:30 PM ET",
+   "when": "Dec 13, 2:00 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Draw — NO",
-   "detail": "Leverkusen @ Bremen · at 77¢"
+   "detail": "Man Utd @ C Palace · at 75¢"
+  },
+  {
+   "when": "Dec 13, 2:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Over 2.5 goals — YES",
+   "detail": "Man Utd @ C Palace · at 65¢"
+  },
+  {
+   "when": "Dec 13, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 128.5 points — YES",
+   "detail": "Monmouth @ Robert Morris · at 70¢"
+  },
+  {
+   "when": "Dec 13, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 141.5 points — YES",
+   "detail": "Alabama A&M @ Georgia · at 75¢"
+  },
+  {
+   "when": "Dec 13, 2:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Georgia −20.5 — YES",
+   "detail": "Alabama A&M @ Georgia · at 75¢"
   },
   {
    "when": "Dec 13, 1:30 PM ET",
@@ -250,41 +285,6 @@
    "kind": "NFL",
    "title": "Commanders −3.5 — NO",
    "detail": "Texans @ Commanders · at 73¢"
-  },
-  {
-   "when": "Dec 13, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Joe Burrow 43+ pass attempts — NO",
-   "detail": "Chiefs @ Bengals · at 74¢"
-  },
-  {
-   "when": "Dec 13, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Virginia Tech −11.5 — YES",
-   "detail": "Radford @ Virginia Tech · at 79¢"
-  },
-  {
-   "when": "Dec 13, 1:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 154.5 points — NO",
-   "detail": "Radford @ Virginia Tech · at 76¢"
-  },
-  {
-   "when": "Dec 13, 1:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Boston to win — NO",
-   "detail": "Boston @ Carolina · at 78¢"
-  },
-  {
-   "when": "Dec 13, 1:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 7.5 goals — NO",
-   "detail": "Boston @ Carolina · at 72¢"
   },
   {
    "when": "Dec 13, 12:30 PM ET",
