@@ -1,9 +1,9 @@
 {
- "updated": "Dec 13, 5:15 AM ET",
+ "updated": "Dec 13, 7:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 789,
+  "won": 791,
   "lost": 85,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1151,
+   "won": 1154,
    "lost": 152
   },
   {
@@ -80,7 +80,23 @@
  ],
  "calls": [
   {
-   "when": "Dec 13, 5:15 AM ET",
+   "when": "Dec 13, 7:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 7:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 6:45 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
@@ -88,20 +104,20 @@
    "result": "won"
   },
   {
-   "when": "Dec 13, 5:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢",
+   "when": "Dec 13, 6:30 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 85¢",
    "result": "won"
   },
   {
-   "when": "Dec 13, 4:30 AM ET",
+   "when": "Dec 13, 6:30 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "lost"
+   "detail": "called at 88¢",
+   "result": "won"
   },
   {
    "when": "Dec 13, 3:30 AM ET",
@@ -190,38 +206,43 @@
    "title": "Over 5.5 goals — YES",
    "detail": "Nashville @ Seattle · at 62¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 12, 7:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 12, 6:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
   }
  ],
  "wins": [
   {
-   "when": "Dec 13, 5:15 AM ET",
+   "when": "Dec 13, 7:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 13, 7:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 13, 6:45 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 13, 5:00 AM ET",
+   "when": "Dec 13, 6:30 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 13, 6:30 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢"
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 88¢"
   },
   {
    "when": "Dec 13, 3:30 AM ET",
@@ -294,32 +315,11 @@
    "detail": "Washington @ Colorado · at 66¢"
   },
   {
-   "when": "Dec 12, 7:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Dec 12, 6:30 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "Over 3.5 goals — NO",
    "detail": "Charlotte @ New England · at 66¢"
-  },
-  {
-   "when": "Dec 12, 6:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 12, 3:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Army −5.5 — NO",
-   "detail": "Navy @ Army · at 74¢"
   }
  ]
 }
