@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 11:15 PM ET",
+ "updated": "Dec 13, 11:30 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -12,7 +12,7 @@
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
    "won": 725,
-   "lost": 100
+   "lost": 101
   },
   {
    "label": "DOGE 15-minute calls",
@@ -31,7 +31,7 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 175,
+   "won": 177,
    "lost": 71,
    "push": 0
   },
@@ -66,7 +66,7 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 539,
+   "won": 541,
    "lost": 220,
    "push": 0
   },
@@ -74,11 +74,19 @@
    "label": "NHL",
    "emoji": "🏒",
    "won": 131,
-   "lost": 63,
+   "lost": 65,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 13, 11:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 13, 11:15 PM ET",
    "emoji": "🪙",
@@ -117,14 +125,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 10:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢",
    "result": "won"
   },
   {
@@ -192,19 +192,19 @@
    "result": "won"
   },
   {
+   "when": "Dec 13, 8:20 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Bills −7.5 — NO",
+   "detail": "Bills @ Packers · at 72¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 13, 7:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Keaton Wagler 2+ rebounds — YES",
-   "detail": "LA @ San Antonio · at 75¢",
    "result": "won"
   }
  ],
@@ -243,13 +243,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 13, 10:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢"
   },
   {
    "when": "Dec 13, 9:45 PM ET",
@@ -301,25 +294,32 @@
    "detail": "called at 90¢"
   },
   {
+   "when": "Dec 13, 8:20 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Bills −7.5 — NO",
+   "detail": "Bills @ Packers · at 72¢"
+  },
+  {
+   "when": "Dec 13, 8:20 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Josh Allen 25+ pass attempts — YES",
+   "detail": "Bills @ Packers · at 76¢"
+  },
+  {
+   "when": "Dec 13, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 135.5 points — YES",
+   "detail": "UCLA @ Washington · at 74¢"
+  },
+  {
    "when": "Dec 13, 7:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 13, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Keaton Wagler 2+ rebounds — YES",
-   "detail": "LA @ San Antonio · at 75¢"
-  },
-  {
-   "when": "Dec 13, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 205.5 points — YES",
-   "detail": "LA @ San Antonio · at 81¢"
   }
  ]
 }
