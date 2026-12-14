@@ -1,5 +1,5 @@
 {
- "updated": "Dec 13, 11:30 PM ET",
+ "updated": "Dec 14, 1:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1174,
+   "won": 1177,
    "lost": 153
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 339,
+   "won": 341,
    "lost": 141,
    "push": 0
   },
@@ -79,6 +79,30 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 14, 1:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 14, 12:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 14, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
   {
    "when": "Dec 13, 11:30 PM ET",
    "emoji": "🪙",
@@ -112,14 +136,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 13, 10:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 13, 10:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -144,14 +160,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 13, 9:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 13, 9:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -169,10 +177,18 @@
   },
   {
    "when": "Dec 13, 9:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Darius Acuff Jr. 10+ assists — NO",
+   "detail": "New Orleans @ Sacramento · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 241.5 points — NO",
+   "detail": "New Orleans @ Sacramento · at 75¢",
    "result": "won"
   },
   {
@@ -181,22 +197,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 8:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 8:20 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Bills −7.5 — NO",
-   "detail": "Bills @ Packers · at 72¢",
    "result": "won"
   },
   {
@@ -209,6 +209,27 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 14, 1:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 14, 12:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 14, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 13, 11:15 PM ET",
    "emoji": "🪙",
@@ -231,13 +252,6 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Dec 13, 10:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢"
-  },
-  {
    "when": "Dec 13, 10:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -250,13 +264,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 13, 9:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢"
   },
   {
    "when": "Dec 13, 9:30 PM ET",
@@ -274,10 +281,17 @@
   },
   {
    "when": "Dec 13, 9:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢"
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Darius Acuff Jr. 10+ assists — NO",
+   "detail": "New Orleans @ Sacramento · at 75¢"
+  },
+  {
+   "when": "Dec 13, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 241.5 points — NO",
+   "detail": "New Orleans @ Sacramento · at 75¢"
   },
   {
    "when": "Dec 13, 8:45 PM ET",
@@ -299,20 +313,6 @@
    "kind": "NFL",
    "title": "Bills −7.5 — NO",
    "detail": "Bills @ Packers · at 72¢"
-  },
-  {
-   "when": "Dec 13, 8:20 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Josh Allen 25+ pass attempts — YES",
-   "detail": "Bills @ Packers · at 76¢"
-  },
-  {
-   "when": "Dec 13, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 135.5 points — YES",
-   "detail": "UCLA @ Washington · at 74¢"
   },
   {
    "when": "Dec 13, 7:45 PM ET",
