@@ -1,9 +1,9 @@
 {
- "updated": "Dec 13, 8:15 PM ET",
+ "updated": "Dec 13, 9:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 797,
+  "won": 799,
   "lost": 85,
   "since": "Oct 8, 2026"
  },
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 718,
+   "won": 719,
    "lost": 100
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1170,
+   "won": 1172,
    "lost": 153
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 285,
+   "won": 287,
    "lost": 34
   }
  ],
@@ -59,15 +59,15 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 333,
-   "lost": 140,
+   "won": 334,
+   "lost": 141,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 530,
-   "lost": 213,
+   "won": 535,
+   "lost": 218,
    "push": 0
   },
   {
@@ -79,6 +79,62 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 13, 9:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 9:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 9:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 8:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 8:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 8:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 13, 8:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
   {
    "when": "Dec 13, 8:15 PM ET",
    "emoji": "🪙",
@@ -128,52 +184,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 13, 7:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 6:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 4:30 PM ET",
+   "when": "Dec 13, 5:00 PM ET",
    "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 144.5 points — NO",
-   "detail": "North Texas @ Texas State · at 76¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 13, 4:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Texas State −9.5 — NO",
-   "detail": "North Texas @ Texas State · at 71¢",
-   "result": "lost"
+   "kind": "NBA",
+   "title": "Pascal Siakam 1+ threes — YES",
+   "detail": "Detroit @ Indiana · at 77¢",
+   "result": "won"
   },
   {
    "when": "Dec 13, 3:30 PM ET",
@@ -190,25 +206,58 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 13, 11:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 13, 10:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 13, 9:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 13, 9:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 13, 9:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 13, 8:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 13, 8:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 13, 8:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 13, 8:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 13, 7:45 PM ET",
    "emoji": "₿",
@@ -238,32 +287,18 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 13, 7:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 87¢"
+   "when": "Dec 13, 5:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Pascal Siakam 1+ threes — YES",
+   "detail": "Detroit @ Indiana · at 77¢"
   },
   {
-   "when": "Dec 13, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 13, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 13, 6:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 85¢"
+   "when": "Dec 13, 5:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Arkansas −30.5 — NO",
+   "detail": "UT Arlington @ Arkansas · at 71¢"
   },
   {
    "when": "Dec 13, 4:25 PM ET",
@@ -271,27 +306,6 @@
    "kind": "NFL",
    "title": "Over 31.5 points — YES",
    "detail": "Giants @ Seahawks · at 77¢"
-  },
-  {
-   "when": "Dec 13, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Kyren Williams 40+ rushing yds — NO",
-   "detail": "Rams @ 49ers · at 79¢"
-  },
-  {
-   "when": "Dec 13, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Over 38.5 points — YES",
-   "detail": "Rams @ 49ers · at 74¢"
-  },
-  {
-   "when": "Dec 13, 4:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 147.5 points — YES",
-   "detail": "Eastern Washington @ Portland · at 70¢"
   },
   {
    "when": "Dec 13, 3:30 PM ET",
@@ -306,20 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 13, 11:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 13, 10:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢"
   }
  ]
 }
