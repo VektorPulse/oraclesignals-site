@@ -1,9 +1,9 @@
 {
- "updated": "Dec 14, 5:00 PM ET",
+ "updated": "Dec 14, 6:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 814,
+  "won": 815,
   "lost": 86,
   "since": "Oct 8, 2026"
  },
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1193,
-   "lost": 156
+   "won": 1194,
+   "lost": 157
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 384,
-   "lost": 141,
+   "won": 385,
+   "lost": 142,
    "push": 0
   },
   {
@@ -73,12 +73,36 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 131,
+   "won": 133,
    "lost": 65,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 14, 6:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 14, 5:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 14, 5:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 14, 5:00 PM ET",
    "emoji": "₿",
@@ -120,14 +144,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 14, 4:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 14, 4:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -144,14 +160,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 14, 3:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 14, 3:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -160,19 +168,27 @@
    "result": "won"
   },
   {
+   "when": "Dec 14, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Juventus −2.5 — NO",
+   "detail": "Monza @ Juventus · at 76¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 14, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Juventus to win — YES",
+   "detail": "Monza @ Juventus · at 71¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 14, 2:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 14, 2:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 93¢",
    "result": "won"
   },
   {
@@ -184,31 +200,29 @@
    "result": "won"
   },
   {
-   "when": "Dec 14, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Genoa @ Atalanta · at 82¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 14, 12:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 89¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 14, 10:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 14, 6:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 14, 5:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 95¢"
+  },
   {
    "when": "Dec 14, 5:00 PM ET",
    "emoji": "₿",
@@ -245,13 +259,6 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 14, 4:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Dec 14, 4:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -266,18 +273,18 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 14, 3:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
    "when": "Dec 14, 3:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 14, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Juventus −2.5 — NO",
+   "detail": "Monza @ Juventus · at 76¢"
   },
   {
    "when": "Dec 14, 2:30 PM ET",
@@ -294,6 +301,13 @@
    "detail": "called at 93¢"
   },
   {
+   "when": "Dec 14, 2:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Buffalo −1.5 — NO",
+   "detail": "Buffalo @ Ottawa · at 81¢"
+  },
+  {
    "when": "Dec 14, 12:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -301,25 +315,11 @@
    "detail": "called at 91¢"
   },
   {
-   "when": "Dec 14, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Genoa @ Atalanta · at 82¢"
-  },
-  {
    "when": "Dec 14, 10:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 14, 10:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 90¢"
   }
  ]
 }
