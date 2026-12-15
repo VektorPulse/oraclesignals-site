@@ -1,9 +1,9 @@
 {
- "updated": "Dec 15, 1:15 AM ET",
+ "updated": "Dec 15, 2:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 816,
+  "won": 817,
   "lost": 87,
   "since": "Oct 8, 2026"
  },
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 762,
+   "won": 763,
    "lost": 107
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1202,
+   "won": 1204,
    "lost": 159
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 316,
+   "won": 318,
    "lost": 37
   }
  ],
@@ -59,26 +59,74 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 356,
-   "lost": 147,
+   "won": 357,
+   "lost": 148,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 553,
-   "lost": 220,
+   "won": 554,
+   "lost": 221,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 140,
+   "won": 142,
    "lost": 65,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 15, 2:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 2:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 2:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 1:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 1:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 1:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
   {
    "when": "Dec 15, 1:15 AM ET",
    "emoji": "🪙",
@@ -112,43 +160,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 15, 1:00 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 12:45 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 12:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 12:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 12:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
+   "when": "Dec 14, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Collin Sexton 10+ points — YES",
+   "detail": "New Orleans @ Los Angeles · at 75¢",
    "result": "lost"
   },
   {
@@ -158,14 +174,6 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 84¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 14, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Aaron Wiggins 6+ rebounds — NO",
-   "detail": "Atlanta @ Phoenix · at 74¢",
-   "result": "won"
   },
   {
    "when": "Dec 14, 8:15 PM ET",
@@ -198,17 +206,51 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 91¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 14, 2:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 15, 2:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 15, 2:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 15, 2:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 15, 1:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 15, 1:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 15, 1:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 15, 1:15 AM ET",
    "emoji": "🪙",
@@ -231,53 +273,18 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 15, 1:00 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 15, 12:45 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 15, 12:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 15, 12:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 14, 9:00 PM ET",
+   "when": "Dec 14, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Aaron Wiggins 6+ rebounds — NO",
-   "detail": "Atlanta @ Phoenix · at 74¢"
+   "title": "Los Angeles −14.5 — NO",
+   "detail": "New Orleans @ Los Angeles · at 73¢"
   },
   {
-   "when": "Dec 14, 9:00 PM ET",
+   "when": "Dec 14, 10:00 PM ET",
    "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 231.5 points — NO",
-   "detail": "Atlanta @ Phoenix · at 69¢"
-  },
-  {
-   "when": "Dec 14, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Minnesota −11.5 — NO",
-   "detail": "Minnesota @ Utah · at 72¢"
+   "kind": "College basketball",
+   "title": "Over 146.5 points — YES",
+   "detail": "Arizona State @ Oregon State · at 71¢"
   },
   {
    "when": "Dec 14, 8:15 PM ET",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 14, 12:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 91¢"
   }
  ]
 }
