@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 5:15 AM ET",
+ "updated": "Dec 15, 6:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -12,13 +12,13 @@
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
    "won": 768,
-   "lost": 108
+   "lost": 109
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1211,
-   "lost": 159
+   "won": 1213,
+   "lost": 160
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -80,6 +80,38 @@
  ],
  "calls": [
   {
+   "when": "Dec 15, 6:15 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 15, 6:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 6:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 15, 5:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 15, 5:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -113,34 +145,10 @@
   },
   {
    "when": "Dec 15, 4:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 4:30 AM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 4:15 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 4:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 91¢",
    "result": "won"
   },
   {
@@ -150,14 +158,6 @@
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 89¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 15, 3:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
   },
   {
    "when": "Dec 15, 3:30 AM ET",
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Dec 15, 6:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 15, 5:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
    "when": "Dec 15, 5:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -232,38 +246,10 @@
   },
   {
    "when": "Dec 15, 4:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 15, 4:30 AM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 15, 4:15 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 15, 4:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 15, 3:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢"
   },
   {
    "when": "Dec 15, 3:30 AM ET",
@@ -299,6 +285,20 @@
    "kind": "NHL",
    "title": "Over 5.5 goals — YES",
    "detail": "Vancouver @ San Jose · at 69¢"
+  },
+  {
+   "when": "Dec 14, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Minnesota −11.5 — NO",
+   "detail": "Minnesota @ Utah · at 72¢"
+  },
+  {
+   "when": "Dec 14, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 145.5 points — YES",
+   "detail": "Santa Clara @ McNeese · at 69¢"
   },
   {
    "when": "Dec 14, 8:15 PM ET",
