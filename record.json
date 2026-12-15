@@ -1,5 +1,5 @@
 {
- "updated": "Dec 14, 10:15 PM ET",
+ "updated": "Dec 14, 11:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 756,
+   "won": 757,
    "lost": 107
   },
   {
@@ -23,7 +23,7 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 311,
+   "won": 312,
    "lost": 36
   }
  ],
@@ -59,26 +59,42 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 341,
-   "lost": 141,
+   "won": 346,
+   "lost": 144,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 542,
+   "won": 547,
    "lost": 220,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 133,
+   "won": 138,
    "lost": 65,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 14, 11:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 14, 10:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
   {
    "when": "Dec 14, 10:15 PM ET",
    "emoji": "🐕",
@@ -121,14 +137,6 @@
   },
   {
    "when": "Dec 14, 9:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 14, 9:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
@@ -152,20 +160,20 @@
    "result": "won"
   },
   {
-   "when": "Dec 14, 8:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 14, 8:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢",
    "result": "won"
+  },
+  {
+   "when": "Dec 14, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Derrick White 8+ assists — NO",
+   "detail": "Washington @ Boston · at 75¢",
+   "result": "lost"
   },
   {
    "when": "Dec 14, 6:00 PM ET",
@@ -192,14 +200,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 14, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Spurs −1.5 — NO",
-   "detail": "Spurs @ Hull · at 73¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 14, 2:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -209,6 +209,20 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 14, 11:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 14, 10:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 14, 10:15 PM ET",
    "emoji": "🐕",
@@ -239,13 +253,6 @@
   },
   {
    "when": "Dec 14, 9:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 14, 9:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
@@ -259,18 +266,25 @@
    "detail": "called at 89¢"
   },
   {
-   "when": "Dec 14, 8:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
    "when": "Dec 14, 8:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 14, 7:30 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 163.5 points — NO",
+   "detail": "Charleston @ Belmont · at 75¢"
+  },
+  {
+   "when": "Dec 14, 7:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Edmonton −1.5 — NO",
+   "detail": "Edmonton @ Montreal · at 72¢"
   },
   {
    "when": "Dec 14, 6:00 PM ET",
@@ -292,20 +306,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 14, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Spurs −1.5 — NO",
-   "detail": "Spurs @ Hull · at 73¢"
-  },
-  {
-   "when": "Dec 14, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Celta Vigo @ Espanyol · at 71¢"
   },
   {
    "when": "Dec 14, 2:30 PM ET",
