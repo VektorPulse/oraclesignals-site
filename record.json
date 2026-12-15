@@ -1,9 +1,9 @@
 {
- "updated": "Dec 14, 7:15 PM ET",
+ "updated": "Dec 14, 8:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 815,
+  "won": 816,
   "lost": 86,
   "since": "Oct 8, 2026"
  },
@@ -17,13 +17,13 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1196,
+   "won": 1197,
    "lost": 157
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 307,
+   "won": 308,
    "lost": 36
   }
  ],
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Dec 14, 8:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 14, 7:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 14, 7:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 14, 7:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -109,14 +133,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 14, 5:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 95¢",
    "result": "won"
   },
   {
@@ -176,14 +192,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 14, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Celta Vigo @ Espanyol · at 71¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 14, 2:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -198,17 +206,30 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 91¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 14, 12:00 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 14, 8:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 14, 7:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 14, 7:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 14, 7:15 PM ET",
    "emoji": "🐕",
@@ -236,13 +257,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 14, 5:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 95¢"
   },
   {
    "when": "Dec 14, 5:00 PM ET",
@@ -294,13 +308,6 @@
    "detail": "Spurs @ Hull · at 73¢"
   },
   {
-   "when": "Dec 14, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals — YES",
-   "detail": "Celta Vigo @ Espanyol · at 71¢"
-  },
-  {
    "when": "Dec 14, 2:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -309,13 +316,6 @@
   },
   {
    "when": "Dec 14, 12:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 14, 10:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
