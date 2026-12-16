@@ -1,5 +1,5 @@
 {
- "updated": "Dec 16, 1:15 PM ET",
+ "updated": "Dec 16, 2:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,13 +17,13 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1251,
+   "won": 1253,
    "lost": 167
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 350,
+   "won": 351,
    "lost": 40
   }
  ],
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Dec 16, 2:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 16, 1:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 16, 1:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 16, 1:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -96,28 +120,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 16, 12:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 16, 12:30 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
    "title": "Gold DOWN in 15 minutes",
    "detail": "called at 84¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 16, 11:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "lost"
   },
   {
    "when": "Dec 16, 11:30 AM ET",
@@ -157,14 +165,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 16, 9:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 86¢",
    "result": "won"
   },
   {
@@ -210,6 +210,27 @@
  ],
  "wins": [
   {
+   "when": "Dec 16, 2:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 16, 1:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 16, 1:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
    "when": "Dec 16, 1:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -222,13 +243,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 16, 12:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 16, 12:30 PM ET",
@@ -273,13 +287,6 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 16, 9:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
    "when": "Dec 16, 6:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -312,13 +319,6 @@
    "emoji": "🏀",
    "kind": "NBA",
    "title": "Over 246.5 points — NO",
-   "detail": "Denver @ Portland · at 75¢"
-  },
-  {
-   "when": "Dec 15, 11:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jamal Murray 6+ rebounds — NO",
    "detail": "Denver @ Portland · at 75¢"
   }
  ]
