@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 9:15 PM ET",
+ "updated": "Dec 15, 9:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,13 +11,13 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 789,
+   "won": 790,
    "lost": 112
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1232,
+   "won": 1233,
    "lost": 165
   },
   {
@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 182,
+   "won": 184,
    "lost": 57,
    "push": 0
   },
@@ -67,7 +67,7 @@
    "label": "College basketball",
    "emoji": "🏀",
    "won": 555,
-   "lost": 222,
+   "lost": 223,
    "push": 0
   },
   {
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 15, 9:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 9:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
   {
    "when": "Dec 15, 9:15 PM ET",
    "emoji": "🐕",
@@ -128,14 +144,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 15, 8:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 15, 8:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -160,14 +168,6 @@
    "result": "lost"
   },
   {
-   "when": "Dec 15, 7:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 15, 7:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -184,11 +184,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 15, 5:00 PM ET",
+   "when": "Dec 15, 6:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
-   "title": "Over 158.5 points — YES",
-   "detail": "Siena @ Monmouth · at 74¢",
+   "title": "Over 151.5 points — NO",
+   "detail": "Stony Brook @ Ohio State · at 72¢",
    "result": "lost"
   },
   {
@@ -209,6 +209,20 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 15, 9:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 15, 9:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
   {
    "when": "Dec 15, 9:15 PM ET",
    "emoji": "🐕",
@@ -245,13 +259,6 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Dec 15, 8:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
    "when": "Dec 15, 8:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -266,13 +273,6 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 15, 7:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
    "when": "Dec 15, 7:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -285,6 +285,20 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 15, 5:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Tulsa −13.5 — NO",
+   "detail": "Kennesaw State @ Tulsa · at 74¢"
+  },
+  {
+   "when": "Dec 15, 5:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 45.5 points — YES",
+   "detail": "Kennesaw State @ Tulsa · at 69¢"
   },
   {
    "when": "Dec 15, 5:00 PM ET",
@@ -306,20 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 14, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Los Angeles −14.5 — NO",
-   "detail": "New Orleans @ Los Angeles · at 73¢"
-  },
-  {
-   "when": "Dec 14, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 146.5 points — YES",
-   "detail": "Arizona State @ Oregon State · at 71¢"
   }
  ]
 }
