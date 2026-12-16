@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 8:15 PM ET",
+ "updated": "Dec 15, 9:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 788,
-   "lost": 111
+   "won": 789,
+   "lost": 112
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1230,
+   "won": 1232,
    "lost": 165
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 334,
+   "won": 336,
    "lost": 40
   }
  ],
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 554,
-   "lost": 221,
+   "won": 555,
+   "lost": 222,
    "push": 0
   },
   {
@@ -79,6 +79,54 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 15, 9:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 9:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 8:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 15, 8:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 8:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 15, 8:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
   {
    "when": "Dec 15, 8:15 PM ET",
    "emoji": "🪙",
@@ -120,35 +168,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 15, 7:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 15, 7:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 6:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 6:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 92¢",
    "result": "won"
   },
   {
@@ -160,28 +184,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 15, 6:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 4:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 4:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
+   "when": "Dec 15, 5:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 158.5 points — YES",
+   "detail": "Siena @ Monmouth · at 74¢",
+   "result": "lost"
   },
   {
    "when": "Dec 15, 4:00 PM ET",
@@ -198,17 +206,44 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 89¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 14, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Collin Sexton 10+ points — YES",
-   "detail": "New Orleans @ Los Angeles · at 75¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 15, 9:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 15, 9:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 15, 8:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Dec 15, 8:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 15, 8:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
   {
    "when": "Dec 15, 8:15 PM ET",
    "emoji": "🪙",
@@ -238,32 +273,11 @@
    "detail": "called at 93¢"
   },
   {
-   "when": "Dec 15, 7:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 87¢"
-  },
-  {
    "when": "Dec 15, 7:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 15, 6:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 15, 6:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 92¢"
   },
   {
    "when": "Dec 15, 6:15 PM ET",
@@ -273,25 +287,11 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Dec 15, 6:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 15, 4:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 15, 4:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 92¢"
+   "when": "Dec 15, 5:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Over 162.5 points — NO",
+   "detail": "North Alabama @ Morehead State · at 79¢"
   },
   {
    "when": "Dec 15, 4:00 PM ET",
