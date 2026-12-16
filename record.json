@@ -1,5 +1,5 @@
 {
- "updated": "Dec 15, 11:45 PM ET",
+ "updated": "Dec 16, 1:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -23,7 +23,7 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 337,
+   "won": 339,
    "lost": 40
   }
  ],
@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 184,
+   "won": 186,
    "lost": 57,
    "push": 0
   },
@@ -66,19 +66,35 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 574,
-   "lost": 233,
+   "won": 581,
+   "lost": 234,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 151,
+   "won": 156,
    "lost": 72,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 16, 1:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 16, 1:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
   {
    "when": "Dec 15, 11:45 PM ET",
    "emoji": "🪙",
@@ -160,27 +176,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 15, 9:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 15, 8:45 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Over 141.5 points — YES",
-   "detail": "Sam Houston @ Omaha · at 70¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 15, 8:45 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Omaha to win — NO",
-   "detail": "Sam Houston @ Omaha · at 71¢",
+   "when": "Dec 15, 9:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Washington @ Dallas · at 74¢",
    "result": "won"
   },
   {
@@ -209,6 +209,20 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 16, 1:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 16, 1:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
   {
    "when": "Dec 15, 11:45 PM ET",
    "emoji": "🪙",
@@ -273,25 +287,18 @@
    "detail": "called at 93¢"
   },
   {
-   "when": "Dec 15, 9:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 87¢"
+   "when": "Dec 15, 9:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 7.5 goals — NO",
+   "detail": "Washington @ Dallas · at 74¢"
   },
   {
-   "when": "Dec 15, 8:45 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Omaha to win — NO",
-   "detail": "Sam Houston @ Omaha · at 71¢"
-  },
-  {
-   "when": "Dec 15, 8:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 87¢"
+   "when": "Dec 15, 9:30 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Dallas −1.5 — NO",
+   "detail": "Washington @ Dallas · at 69¢"
   },
   {
    "when": "Dec 15, 8:00 PM ET",
@@ -299,13 +306,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 15, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jarrett Allen 6+ rebounds — YES",
-   "detail": "San Antonio @ Cleveland · at 75¢"
   },
   {
    "when": "Dec 15, 7:45 PM ET",
