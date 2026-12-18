@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 4:15 PM ET",
+ "updated": "Dec 18, 5:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,13 +11,13 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 866,
+   "won": 867,
    "lost": 120
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1312,
+   "won": 1314,
    "lost": 175
   },
   {
@@ -73,12 +73,36 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 180,
-   "lost": 74,
+   "won": 181,
+   "lost": 75,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 18, 5:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 4:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
   {
    "when": "Dec 18, 4:15 PM ET",
    "emoji": "🐕",
@@ -105,14 +129,6 @@
   },
   {
    "when": "Dec 18, 2:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 2:45 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
@@ -128,22 +144,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 18, 2:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 1:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 18, 1:30 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -152,12 +152,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 18, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Lazio @ Frosinone · at 76¢",
-   "result": "won"
+   "when": "Dec 18, 1:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Ottawa to win",
+   "detail": "Chicago @ Ottawa · at 76¢",
+   "result": "lost"
   },
   {
    "when": "Dec 18, 11:45 AM ET",
@@ -210,6 +210,27 @@
  ],
  "wins": [
   {
+   "when": "Dec 18, 5:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 18, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 18, 4:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
    "when": "Dec 18, 4:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -232,13 +253,6 @@
   },
   {
    "when": "Dec 18, 2:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 18, 2:45 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
@@ -252,20 +266,6 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Dec 18, 2:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 18, 1:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
    "when": "Dec 18, 1:30 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -273,11 +273,11 @@
    "detail": "called at 93¢"
   },
   {
-   "when": "Dec 18, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Lazio @ Frosinone · at 76¢"
+   "when": "Dec 18, 1:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 4.5 goals",
+   "detail": "Chicago @ Ottawa · at 75¢"
   },
   {
    "when": "Dec 18, 11:30 AM ET",
