@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 5:00 PM ET",
+ "updated": "Dec 18, 5:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -18,7 +18,7 @@
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
    "won": 1314,
-   "lost": 175
+   "lost": 176
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 391,
-   "lost": 144,
+   "won": 392,
+   "lost": 147,
    "push": 0
   },
   {
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Dec 18, 5:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 18, 5:00 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -104,14 +112,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 18, 4:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 18, 4:00 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -129,6 +129,22 @@
   },
   {
    "when": "Dec 18, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 4.5 goals",
+   "detail": "Inter Milan @ Lecce · at 75¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 18, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Lecce +2.5",
+   "detail": "Inter Milan @ Lecce · at 68¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 18, 2:45 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
@@ -136,27 +152,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 18, 2:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 1:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 1:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Ottawa to win",
-   "detail": "Chicago @ Ottawa · at 76¢",
+   "when": "Dec 18, 2:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Both teams to score",
+   "detail": "Bremen @ Bayern · at 66¢",
    "result": "lost"
   },
   {
@@ -231,13 +231,6 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 18, 4:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
    "when": "Dec 18, 4:00 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -299,6 +292,13 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 18, 11:00 AM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Under 81.5 points",
+   "detail": "UConn @ Florida Atlantic · at 78¢"
   },
   {
    "when": "Dec 18, 9:30 AM ET",
