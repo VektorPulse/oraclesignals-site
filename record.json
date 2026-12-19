@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 396,
-   "lost": 149,
+   "won": 408,
+   "lost": 152,
    "push": 0
   },
   {
@@ -120,6 +120,30 @@
    "result": "won"
   },
   {
+   "when": "Dec 19, 7:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 3.5 goals",
+   "detail": "Preston @ Swansea · at 64¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 7:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 3.5 goals",
+   "detail": "Bolton @ Watford · at 70¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 19, 7:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Bolton @ Watford · at 73¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 19, 7:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -141,22 +165,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 9:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Under 3.5 goals",
-   "detail": "New England @ Vancouver · at 67¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 9:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Vancouver to win",
-   "detail": "New England @ Vancouver · at 65¢",
    "result": "won"
   },
   {
@@ -189,14 +197,6 @@
    "kind": "College football",
    "title": "Under 53.5 points",
    "detail": "Indiana @ BYU · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Sacramento +14.5",
-   "detail": "Sacramento @ New Orleans · at 70¢",
    "result": "won"
   },
   {
@@ -245,6 +245,20 @@
    "detail": "called at 87¢"
   },
   {
+   "when": "Dec 19, 7:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 3.5 goals",
+   "detail": "Preston @ Swansea · at 64¢"
+  },
+  {
+   "when": "Dec 19, 7:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Bolton @ Watford · at 73¢"
+  },
+  {
    "when": "Dec 19, 7:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -264,20 +278,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 18, 9:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Under 3.5 goals",
-   "detail": "New England @ Vancouver · at 67¢"
-  },
-  {
-   "when": "Dec 18, 9:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Vancouver to win",
-   "detail": "New England @ Vancouver · at 65¢"
   },
   {
    "when": "Dec 18, 9:00 PM ET",
