@@ -1,10 +1,10 @@
 {
- "updated": "Dec 19, 12:15 PM ET",
+ "updated": "Dec 19, 1:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
   "won": 869,
-  "lost": 93,
+  "lost": 94,
   "since": "Oct 8, 2026"
  },
  "coins": [
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1334,
+   "won": 1335,
    "lost": 181
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 409,
-   "lost": 153,
+   "won": 416,
+   "lost": 154,
    "push": 0
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 19, 1:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 12:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 19, 12:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -96,12 +112,28 @@
    "result": "won"
   },
   {
-   "when": "Dec 19, 9:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 91¢",
+   "when": "Dec 19, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 4.5 goals",
+   "detail": "Hamburg @ Elversberg · at 78¢",
    "result": "won"
+  },
+  {
+   "when": "Dec 19, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 4.5 goals",
+   "detail": "Cologne @ Mainz · at 78¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Cologne @ Mainz · at 75¢",
+   "result": "lost"
   },
   {
    "when": "Dec 19, 8:45 AM ET",
@@ -117,30 +149,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 8:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 2.5 goals",
-   "detail": "Racing @ Sevilla · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 8:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Both teams to score",
-   "detail": "Racing @ Sevilla · at 63¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 19, 7:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Bolton @ Watford · at 73¢",
    "result": "won"
   },
   {
@@ -198,17 +206,16 @@
    "title": "Under 53.5 points",
    "detail": "Indiana @ BYU · at 73¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 18, 11:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 19, 1:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 19, 12:15 PM ET",
    "emoji": "🐕",
@@ -224,11 +231,18 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 19, 9:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 91¢"
+   "when": "Dec 19, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 4.5 goals",
+   "detail": "Hamburg @ Elversberg · at 78¢"
+  },
+  {
+   "when": "Dec 19, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 4.5 goals",
+   "detail": "Cologne @ Mainz · at 78¢"
   },
   {
    "when": "Dec 19, 8:45 AM ET",
@@ -243,20 +257,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 19, 8:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 2.5 goals",
-   "detail": "Racing @ Sevilla · at 70¢"
-  },
-  {
-   "when": "Dec 19, 7:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Bolton @ Watford · at 73¢"
   },
   {
    "when": "Dec 19, 7:15 AM ET",
