@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 438,
+   "won": 440,
    "lost": 162,
    "push": 0
   },
@@ -112,6 +112,22 @@
    "result": "won"
   },
   {
+   "when": "Dec 19, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Juventus +1.5",
+   "detail": "Juventus @ AS Roma · at 77¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Juventus @ AS Roma · at 73¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 19, 2:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -142,22 +158,6 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 19, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Villarreal @ Osasuna · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Under 5.5 goals",
-   "detail": "Dortmund @ RB Leipzig · at 78¢",
-   "result": "won"
   },
   {
    "when": "Dec 19, 12:30 PM ET",
@@ -238,6 +238,20 @@
    "detail": "called at 88¢"
   },
   {
+   "when": "Dec 19, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Juventus +1.5",
+   "detail": "Juventus @ AS Roma · at 77¢"
+  },
+  {
+   "when": "Dec 19, 2:45 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Juventus @ AS Roma · at 73¢"
+  },
+  {
    "when": "Dec 19, 2:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -257,20 +271,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 19, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Villarreal @ Osasuna · at 74¢"
-  },
-  {
-   "when": "Dec 19, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Under 5.5 goals",
-   "detail": "Dortmund @ RB Leipzig · at 78¢"
   },
   {
    "when": "Dec 19, 12:30 PM ET",
