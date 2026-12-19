@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 191,
+   "won": 193,
    "lost": 58,
    "push": 0
   },
@@ -59,8 +59,8 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 389,
-   "lost": 158,
+   "won": 401,
+   "lost": 160,
    "push": 0
   },
   {
@@ -74,7 +74,7 @@
    "label": "NHL",
    "emoji": "🏒",
    "won": 191,
-   "lost": 76,
+   "lost": 77,
    "push": 0
   }
  ],
@@ -104,28 +104,52 @@
    "result": "won"
   },
   {
-   "when": "Dec 18, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Danny Wolf 4+ rebounds",
-   "detail": "Orlando @ Brooklyn · at 75¢",
+   "when": "Dec 18, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "BYU +9.5",
+   "detail": "Indiana @ BYU · at 75¢",
    "result": "won"
   },
   {
-   "when": "Dec 18, 7:30 PM ET",
+   "when": "Dec 18, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Under 53.5 points",
+   "detail": "Indiana @ BYU · at 73¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Ausar Thompson under 10 rebounds",
-   "detail": "Cleveland @ Detroit · at 74¢",
+   "title": "Sacramento +14.5",
+   "detail": "Sacramento @ New Orleans · at 70¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Norman Powell 15+ points",
+   "detail": "Chicago @ San Antonio · at 76¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 210.5 points",
+   "detail": "Chicago @ San Antonio · at 78¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 8:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 5.5 goals",
+   "detail": "Anaheim @ Minnesota · at 64¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 18, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Detroit +6.5",
-   "detail": "Cleveland @ Detroit · at 68¢",
-   "result": "won"
   },
   {
    "when": "Dec 18, 7:30 PM ET",
@@ -133,30 +157,6 @@
    "kind": "NHL",
    "title": "Under 7.5 goals",
    "detail": "Montreal @ Buffalo · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 7:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Buffalo +1.5",
-   "detail": "Montreal @ Buffalo · at 69¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Seattle @ Pittsburgh · at 69¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 18, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 90¢",
    "result": "won"
   },
   {
@@ -231,18 +231,39 @@
    "detail": "called at 89¢"
   },
   {
-   "when": "Dec 18, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Danny Wolf 4+ rebounds",
-   "detail": "Orlando @ Brooklyn · at 75¢"
+   "when": "Dec 18, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "BYU +9.5",
+   "detail": "Indiana @ BYU · at 75¢"
   },
   {
-   "when": "Dec 18, 7:30 PM ET",
+   "when": "Dec 18, 8:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Under 53.5 points",
+   "detail": "Indiana @ BYU · at 73¢"
+  },
+  {
+   "when": "Dec 18, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Detroit +6.5",
-   "detail": "Cleveland @ Detroit · at 68¢"
+   "title": "Sacramento +14.5",
+   "detail": "Sacramento @ New Orleans · at 70¢"
+  },
+  {
+   "when": "Dec 18, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Norman Powell 15+ points",
+   "detail": "Chicago @ San Antonio · at 76¢"
+  },
+  {
+   "when": "Dec 18, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 210.5 points",
+   "detail": "Chicago @ San Antonio · at 78¢"
   },
   {
    "when": "Dec 18, 7:30 PM ET",
@@ -257,27 +278,6 @@
    "kind": "NHL",
    "title": "Buffalo +1.5",
    "detail": "Montreal @ Buffalo · at 69¢"
-  },
-  {
-   "when": "Dec 18, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 18, 4:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 18, 3:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 89¢"
   },
   {
    "when": "Dec 18, 11:30 AM ET",
