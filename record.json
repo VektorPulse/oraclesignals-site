@@ -1,9 +1,9 @@
 {
- "updated": "Dec 19, 7:15 AM ET",
+ "updated": "Dec 19, 8:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 867,
+  "won": 868,
   "lost": 93,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1327,
+   "won": 1329,
    "lost": 181
   },
   {
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Dec 19, 8:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 8:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 7:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 19, 7:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -94,22 +118,6 @@
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 92¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 19, 6:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 6:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "lost"
   },
   {
    "when": "Dec 19, 5:45 AM ET",
@@ -198,17 +206,30 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 18, 11:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 19, 8:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 19, 8:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 19, 7:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 19, 7:15 AM ET",
    "emoji": "₿",
@@ -222,13 +243,6 @@
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 92¢"
-  },
-  {
-   "when": "Dec 19, 6:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢"
   },
   {
    "when": "Dec 19, 5:45 AM ET",
@@ -294,13 +308,6 @@
    "detail": "Sacramento @ New Orleans · at 70¢"
   },
   {
-   "when": "Dec 18, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Norman Powell 15+ points",
-   "detail": "Chicago @ San Antonio · at 76¢"
-  },
-  {
    "when": "Dec 18, 11:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 18, 11:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 91¢"
   }
  ]
 }
