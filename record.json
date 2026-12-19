@@ -1,9 +1,9 @@
 {
- "updated": "Dec 18, 10:30 PM ET",
+ "updated": "Dec 19, 1:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 864,
+  "won": 865,
   "lost": 93,
   "since": "Oct 8, 2026"
  },
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1320,
-   "lost": 177
+   "won": 1321,
+   "lost": 178
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 394,
+   "won": 396,
    "lost": 149,
    "push": 0
   },
@@ -73,12 +73,36 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 191,
+   "won": 193,
    "lost": 77,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 19, 1:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 19, 1:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
   {
    "when": "Dec 18, 10:30 PM ET",
    "emoji": "🐕",
@@ -88,19 +112,35 @@
    "result": "won"
   },
   {
-   "when": "Dec 18, 10:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
+   "when": "Dec 18, 9:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 3.5 goals",
+   "detail": "New England @ Vancouver · at 67¢",
    "result": "won"
   },
   {
-   "when": "Dec 18, 9:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢",
+   "when": "Dec 18, 9:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Vancouver to win",
+   "detail": "New England @ Vancouver · at 65¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 9:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Colorado +1.5",
+   "detail": "Carolina @ Colorado · at 69¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 9:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Carolina @ Colorado · at 71¢",
    "result": "won"
   },
   {
@@ -125,38 +165,6 @@
    "kind": "NBA",
    "title": "Sacramento +14.5",
    "detail": "Sacramento @ New Orleans · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Norman Powell 15+ points",
-   "detail": "Chicago @ San Antonio · at 76¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 210.5 points",
-   "detail": "Chicago @ San Antonio · at 78¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 8:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 5.5 goals",
-   "detail": "Anaheim @ Minnesota · at 64¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 18, 7:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Montreal @ Buffalo · at 72¢",
    "result": "won"
   },
   {
@@ -198,17 +206,23 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 93¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 18, 9:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 19, 1:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 19, 12:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 95¢"
+  },
   {
    "when": "Dec 18, 10:30 PM ET",
    "emoji": "🐕",
@@ -217,18 +231,32 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 18, 10:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
+   "when": "Dec 18, 9:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 3.5 goals",
+   "detail": "New England @ Vancouver · at 67¢"
   },
   {
-   "when": "Dec 18, 9:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢"
+   "when": "Dec 18, 9:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Vancouver to win",
+   "detail": "New England @ Vancouver · at 65¢"
+  },
+  {
+   "when": "Dec 18, 9:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Colorado +1.5",
+   "detail": "Carolina @ Colorado · at 69¢"
+  },
+  {
+   "when": "Dec 18, 9:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Carolina @ Colorado · at 71¢"
   },
   {
    "when": "Dec 18, 8:00 PM ET",
@@ -257,27 +285,6 @@
    "kind": "NBA",
    "title": "Norman Powell 15+ points",
    "detail": "Chicago @ San Antonio · at 76¢"
-  },
-  {
-   "when": "Dec 18, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 210.5 points",
-   "detail": "Chicago @ San Antonio · at 78¢"
-  },
-  {
-   "when": "Dec 18, 7:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Montreal @ Buffalo · at 72¢"
-  },
-  {
-   "when": "Dec 18, 7:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Buffalo +1.5",
-   "detail": "Montreal @ Buffalo · at 69¢"
   },
   {
    "when": "Dec 18, 11:30 AM ET",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢"
-  },
-  {
-   "when": "Dec 18, 5:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 84¢"
   }
  ]
 }
