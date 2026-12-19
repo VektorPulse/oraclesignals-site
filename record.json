@@ -1,9 +1,9 @@
 {
- "updated": "Dec 19, 4:15 PM ET",
+ "updated": "Dec 19, 5:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 872,
+  "won": 873,
   "lost": 94,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1339,
+   "won": 1340,
    "lost": 181
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 19, 5:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 19, 4:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -93,14 +109,6 @@
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 3:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢",
    "result": "won"
   },
   {
@@ -198,17 +206,23 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 93¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 19, 8:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 19, 5:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 95¢"
+  },
+  {
+   "when": "Dec 19, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
   {
    "when": "Dec 19, 4:15 PM ET",
    "emoji": "🐕",
@@ -222,13 +236,6 @@
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 19, 3:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢"
   },
   {
    "when": "Dec 19, 2:15 PM ET",
@@ -298,13 +305,6 @@
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 19, 7:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢"
   },
   {
