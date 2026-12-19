@@ -1,5 +1,5 @@
 {
- "updated": "Dec 18, 8:45 PM ET",
+ "updated": "Dec 18, 10:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1316,
+   "won": 1319,
    "lost": 177
   },
   {
@@ -80,28 +80,28 @@
  ],
  "calls": [
   {
-   "when": "Dec 18, 8:45 PM ET",
+   "when": "Dec 18, 10:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 18, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
+   "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 90¢",
-   "result": "lost"
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 9:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 18, 9:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
   },
   {
    "when": "Dec 18, 5:00 PM ET",
@@ -210,18 +210,25 @@
  ],
  "wins": [
   {
-   "when": "Dec 18, 8:45 PM ET",
+   "when": "Dec 18, 10:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢"
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢"
   },
   {
-   "when": "Dec 18, 7:15 PM ET",
+   "when": "Dec 18, 9:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢"
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 18, 9:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢"
   },
   {
    "when": "Dec 18, 5:00 PM ET",
@@ -271,13 +278,6 @@
    "kind": "College football",
    "title": "Over 46.5 points",
    "detail": "Cincinnati @ Alabama · at 72¢"
-  },
-  {
-   "when": "Dec 18, 2:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Alabama −7.5",
-   "detail": "Cincinnati @ Alabama · at 70¢"
   },
   {
    "when": "Dec 18, 11:30 AM ET",
