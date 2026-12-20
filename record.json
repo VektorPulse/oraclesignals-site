@@ -1,9 +1,9 @@
 {
- "updated": "Dec 19, 7:15 PM ET",
+ "updated": "Dec 19, 7:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 874,
+  "won": 875,
   "lost": 94,
   "since": "Oct 8, 2026"
  },
@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 194,
+   "won": 196,
    "lost": 59,
    "push": 0
   },
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 19, 7:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
   {
    "when": "Dec 19, 7:15 PM ET",
    "emoji": "₿",
@@ -129,6 +137,22 @@
   },
   {
    "when": "Dec 19, 3:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 43.5 points",
+   "detail": "Boise State @ Texas · at 72¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 3:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Texas −9.5",
+   "detail": "Boise State @ Texas · at 71¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 3:30 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
    "title": "Under 7.5 goals",
@@ -160,14 +184,6 @@
    "result": "lost"
   },
   {
-   "when": "Dec 19, 2:45 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Juventus @ AS Roma · at 73¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 19, 2:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -190,25 +206,16 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 19, 12:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 19, 12:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Under 46.5 points",
-   "detail": "Iowa @ Tennessee · at 78¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 19, 7:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 88¢"
+  },
   {
    "when": "Dec 19, 7:15 PM ET",
    "emoji": "₿",
@@ -250,6 +257,20 @@
    "kind": "College basketball",
    "title": "West Virginia to win",
    "detail": "West Virginia @ Wake Forest · at 74¢"
+  },
+  {
+   "when": "Dec 19, 3:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 43.5 points",
+   "detail": "Boise State @ Texas · at 72¢"
+  },
+  {
+   "when": "Dec 19, 3:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Texas −9.5",
+   "detail": "Boise State @ Texas · at 71¢"
   },
   {
    "when": "Dec 19, 3:30 PM ET",
@@ -299,27 +320,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 19, 12:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Tennessee +3.5",
-   "detail": "Iowa @ Tennessee · at 74¢"
-  },
-  {
-   "when": "Dec 19, 8:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 18, 8:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Under 53.5 points",
-   "detail": "Indiana @ BYU · at 73¢"
   }
  ]
 }
