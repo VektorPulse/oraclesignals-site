@@ -1,9 +1,9 @@
 {
- "updated": "Dec 20, 2:15 AM ET",
+ "updated": "Dec 20, 3:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 881,
+  "won": 882,
   "lost": 95,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1354,
+   "won": 1355,
    "lost": 181
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 20, 3:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 2:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 20, 2:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -108,14 +124,6 @@
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 1:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
   },
@@ -168,14 +176,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 19, 9:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 19, 9:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Dec 20, 3:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 20, 2:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
    "when": "Dec 20, 2:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -235,13 +249,6 @@
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 20, 1:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
    "detail": "called at 86¢"
   },
   {
@@ -292,13 +299,6 @@
    "kind": "NBA",
    "title": "Jake LaRavia 5+ points",
    "detail": "Los Angeles @ Denver · at 75¢"
-  },
-  {
-   "when": "Dec 19, 8:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢"
   },
   {
    "when": "Dec 19, 8:20 PM ET",
