@@ -1,9 +1,9 @@
 {
- "updated": "Dec 20, 4:45 AM ET",
+ "updated": "Dec 20, 5:30 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 883,
+  "won": 884,
   "lost": 95,
   "since": "Oct 8, 2026"
  },
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Dec 20, 5:30 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 20, 4:45 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -144,14 +152,6 @@
    "result": "lost"
   },
   {
-   "when": "Dec 19, 10:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 19, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
@@ -209,6 +209,13 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 20, 5:30 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
   {
    "when": "Dec 20, 4:45 AM ET",
    "emoji": "🐕",
@@ -285,13 +292,6 @@
    "kind": "NHL",
    "title": "Under 8.5 goals",
    "detail": "San Jose @ Vancouver · at 75¢"
-  },
-  {
-   "when": "Dec 19, 9:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 19, 9:00 PM ET",
