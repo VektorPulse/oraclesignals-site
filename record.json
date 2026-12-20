@@ -31,8 +31,8 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 183,
-   "lost": 73,
+   "won": 194,
+   "lost": 81,
    "push": 0
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 458,
+   "won": 460,
    "lost": 175,
    "push": 0
   },
@@ -73,8 +73,8 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 208,
-   "lost": 83,
+   "won": 209,
+   "lost": 84,
    "push": 0
   }
  ],
@@ -104,6 +104,22 @@
    "result": "won"
   },
   {
+   "when": "Dec 20, 1:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Gladbach +1.5",
+   "detail": "Gladbach @ Schalke · at 80¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 1:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Gladbach @ Schalke · at 74¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 20, 1:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -120,19 +136,43 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Elche +1.5",
-   "detail": "Elche @ Alavés · at 72¢",
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Laquon Treadwell 15+ receiving yards",
+   "detail": "Colts @ Titans · at 73¢",
    "result": "lost"
   },
   {
-   "when": "Dec 20, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Over 1.5 goals",
-   "detail": "Levante @ Getafe · at 72¢",
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Chig Okonkwo not to score a touchdown",
+   "detail": "Falcons @ Commanders · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Commanders +1.5",
+   "detail": "Falcons @ Commanders · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Philadelphia @ Boston · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Boston +1.5",
+   "detail": "Philadelphia @ Boston · at 72¢",
    "result": "lost"
   },
   {
@@ -141,14 +181,6 @@
    "kind": "Soccer",
    "title": "Getafe or draw",
    "detail": "Levante @ Getafe · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 11:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢",
    "result": "won"
   },
   {
@@ -168,43 +200,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 8:00 AM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Ottawa to win",
-   "detail": "Ottawa @ Chicago · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 8:00 AM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Chicago +2.5",
-   "detail": "Ottawa @ Chicago · at 66¢",
-   "result": "lost"
-  },
-  {
    "when": "Dec 20, 5:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Baylor to win",
-   "detail": "Baylor @ Washington · at 76¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 8.5 goals",
-   "detail": "San Jose @ Vancouver · at 75¢",
    "result": "won"
   }
  ],
@@ -231,6 +231,20 @@
    "detail": "called at 90¢"
   },
   {
+   "when": "Dec 20, 1:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Gladbach +1.5",
+   "detail": "Gladbach @ Schalke · at 80¢"
+  },
+  {
+   "when": "Dec 20, 1:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Gladbach @ Schalke · at 74¢"
+  },
+  {
    "when": "Dec 20, 1:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -243,6 +257,27 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Chig Okonkwo not to score a touchdown",
+   "detail": "Falcons @ Commanders · at 75¢"
+  },
+  {
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Commanders +1.5",
+   "detail": "Falcons @ Commanders · at 74¢"
+  },
+  {
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Philadelphia @ Boston · at 75¢"
   },
   {
    "when": "Dec 20, 12:30 PM ET",
@@ -273,13 +308,6 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 20, 8:00 AM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Ottawa to win",
-   "detail": "Ottawa @ Chicago · at 72¢"
-  },
-  {
    "when": "Dec 20, 5:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -292,34 +320,6 @@
    "kind": "College basketball",
    "title": "Baylor to win",
    "detail": "Baylor @ Washington · at 76¢"
-  },
-  {
-   "when": "Dec 19, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 8.5 goals",
-   "detail": "San Jose @ Vancouver · at 75¢"
-  },
-  {
-   "when": "Dec 19, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jake LaRavia 5+ points",
-   "detail": "Los Angeles @ Denver · at 75¢"
-  },
-  {
-   "when": "Dec 19, 8:20 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Over 49.5 points",
-   "detail": "Bears @ Bills · at 68¢"
-  },
-  {
-   "when": "Dec 19, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Dallas +3.5",
-   "detail": "Chicago @ Dallas · at 76¢"
   }
  ]
 }
