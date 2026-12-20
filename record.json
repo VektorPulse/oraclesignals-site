@@ -1,10 +1,10 @@
 {
- "updated": "Dec 19, 11:15 PM ET",
+ "updated": "Dec 20, 12:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
   "won": 879,
-  "lost": 94,
+  "lost": 95,
   "since": "Oct 8, 2026"
  },
  "coins": [
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1348,
+   "won": 1350,
    "lost": 181
   },
   {
@@ -31,8 +31,8 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 182,
-   "lost": 72,
+   "won": 183,
+   "lost": 73,
    "push": 0
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 406,
+   "won": 407,
    "lost": 160,
    "push": 0
   },
@@ -73,12 +73,36 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 204,
+   "won": 205,
    "lost": 82,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 20, 12:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 20, 12:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 11:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
   {
    "when": "Dec 19, 11:15 PM ET",
    "emoji": "🐕",
@@ -88,27 +112,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 19, 11:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 19, 10:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 10:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
    "result": "won"
   },
   {
@@ -136,19 +144,35 @@
    "result": "won"
   },
   {
+   "when": "Dec 19, 8:20 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Over 49.5 points",
+   "detail": "Bears @ Bills · at 68¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 8:20 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Luther Burden III under 90 receiving yards",
+   "detail": "Bears @ Bills · at 77¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 19, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Dallas +3.5",
+   "detail": "Chicago @ Dallas · at 76¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 19, 7:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 7:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 93¢",
    "result": "won"
   },
   {
@@ -171,14 +195,6 @@
    "when": "Dec 19, 7:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
-   "title": "Over 3.5 goals",
-   "detail": "Montreal @ Minnesota · at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
    "title": "Montreal +1.5",
    "detail": "Montreal @ Minnesota · at 65¢",
    "result": "won"
@@ -190,25 +206,23 @@
    "title": "Under 8.5 goals",
    "detail": "Dallas @ Winnipeg · at 86¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 19, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 199.5 points",
-   "detail": "Portland @ Charlotte · at 78¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "George Washington to win",
-   "detail": "San Francisco @ George Washington · at 72¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 20, 12:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 19, 11:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 19, 11:15 PM ET",
    "emoji": "🐕",
@@ -217,25 +231,11 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Dec 19, 11:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
    "when": "Dec 19, 10:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 19, 10:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢"
   },
   {
    "when": "Dec 19, 9:30 PM ET",
@@ -257,6 +257,20 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 19, 8:20 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Over 49.5 points",
+   "detail": "Bears @ Bills · at 68¢"
+  },
+  {
+   "when": "Dec 19, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Dallas +3.5",
+   "detail": "Chicago @ Dallas · at 76¢"
   },
   {
    "when": "Dec 19, 7:45 PM ET",
@@ -290,13 +304,6 @@
    "when": "Dec 19, 7:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
-   "title": "Over 3.5 goals",
-   "detail": "Montreal @ Minnesota · at 86¢"
-  },
-  {
-   "when": "Dec 19, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
    "title": "Montreal +1.5",
    "detail": "Montreal @ Minnesota · at 65¢"
   },
@@ -308,18 +315,11 @@
    "detail": "Dallas @ Winnipeg · at 86¢"
   },
   {
-   "when": "Dec 19, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 199.5 points",
-   "detail": "Portland @ Charlotte · at 78¢"
-  },
-  {
-   "when": "Dec 19, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "George Washington to win",
-   "detail": "San Francisco @ George Washington · at 72¢"
+   "when": "Dec 19, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Winnipeg +1.5",
+   "detail": "Dallas @ Winnipeg · at 70¢"
   }
  ]
 }
