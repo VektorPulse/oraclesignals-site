@@ -1,9 +1,9 @@
 {
- "updated": "Dec 20, 2:00 PM ET",
+ "updated": "Dec 20, 4:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 888,
+  "won": 889,
   "lost": 95,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1362,
+   "won": 1363,
    "lost": 181
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 455,
-   "lost": 170,
+   "won": 458,
+   "lost": 175,
    "push": 0
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 20, 4:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 3:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 20, 2:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -104,27 +120,27 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 11:30 AM ET",
+   "when": "Dec 20, 12:30 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Over 2.5 goals",
-   "detail": "Man Utd @ Arsenal · at 66¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 11:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Under 4.5 goals",
-   "detail": "Hoffenheim @ Union Berlin · at 73¢",
+   "title": "Elche +1.5",
+   "detail": "Elche @ Alavés · at 72¢",
    "result": "lost"
   },
   {
-   "when": "Dec 20, 11:30 AM ET",
+   "when": "Dec 20, 12:30 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Both teams to score",
-   "detail": "Hoffenheim @ Union Berlin · at 67¢",
+   "title": "Over 1.5 goals",
+   "detail": "Levante @ Getafe · at 72¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 20, 12:30 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Getafe or draw",
+   "detail": "Levante @ Getafe · at 70¢",
    "result": "won"
   },
   {
@@ -141,14 +157,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 10:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢",
    "result": "won"
   },
   {
@@ -184,14 +192,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 3:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 19, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
@@ -209,6 +209,20 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 20, 4:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 20, 3:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
   {
    "when": "Dec 20, 2:00 PM ET",
    "emoji": "₿",
@@ -231,18 +245,11 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 20, 11:30 AM ET",
+   "when": "Dec 20, 12:30 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Over 2.5 goals",
-   "detail": "Man Utd @ Arsenal · at 66¢"
-  },
-  {
-   "when": "Dec 20, 11:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Both teams to score",
-   "detail": "Hoffenheim @ Union Berlin · at 67¢"
+   "title": "Getafe or draw",
+   "detail": "Levante @ Getafe · at 70¢"
   },
   {
    "when": "Dec 20, 11:00 AM ET",
@@ -257,13 +264,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 20, 10:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢"
   },
   {
    "when": "Dec 20, 9:45 AM ET",
@@ -285,13 +285,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 20, 3:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢"
   },
   {
    "when": "Dec 19, 10:00 PM ET",
@@ -320,6 +313,13 @@
    "kind": "NFL",
    "title": "Over 49.5 points",
    "detail": "Bears @ Bills · at 68¢"
+  },
+  {
+   "when": "Dec 19, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Dallas +3.5",
+   "detail": "Chicago @ Dallas · at 76¢"
   }
  ]
 }
