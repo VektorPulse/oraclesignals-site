@@ -1,9 +1,9 @@
 {
- "updated": "Dec 19, 10:15 PM ET",
+ "updated": "Dec 19, 11:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 878,
+  "won": 879,
   "lost": 94,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1345,
+   "won": 1348,
    "lost": 181
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 403,
+   "won": 406,
    "lost": 160,
    "push": 0
   },
@@ -73,18 +73,42 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 196,
-   "lost": 78,
+   "won": 204,
+   "lost": 82,
    "push": 0
   }
  ],
  "calls": [
   {
-   "when": "Dec 19, 10:15 PM ET",
+   "when": "Dec 19, 11:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 11:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 10:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 10:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
    "result": "won"
   },
   {
@@ -96,27 +120,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 19, 9:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 19, 9:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 9:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
    "result": "won"
   },
   {
@@ -144,11 +152,43 @@
    "result": "won"
   },
   {
-   "when": "Dec 19, 6:00 PM ET",
+   "when": "Dec 19, 7:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Scoot Henderson under 4 assists",
-   "detail": "Portland @ Charlotte · at 77¢",
+   "title": "Desmond Bane under 25 points",
+   "detail": "Orlando @ Atlanta · at 77¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 224.5 points",
+   "detail": "Orlando @ Atlanta · at 70¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 3.5 goals",
+   "detail": "Montreal @ Minnesota · at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Montreal +1.5",
+   "detail": "Montreal @ Minnesota · at 65¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 19, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 8.5 goals",
+   "detail": "Dallas @ Winnipeg · at 86¢",
    "result": "won"
   },
   {
@@ -166,55 +206,36 @@
    "title": "George Washington to win",
    "detail": "San Francisco @ George Washington · at 72¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 19, 5:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Purdue to win",
-   "detail": "Colorado @ Purdue · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 5:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 95¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 5:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Emanuel Wilson under 2 catches",
-   "detail": "Seahawks @ Eagles · at 75¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 19, 5:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Seahawks −4.5",
-   "detail": "Seahawks @ Eagles · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 19, 3:45 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "West Virginia to win",
-   "detail": "West Virginia @ Wake Forest · at 74¢",
-   "result": "won"
   }
  ],
  "wins": [
   {
-   "when": "Dec 19, 10:15 PM ET",
+   "when": "Dec 19, 11:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 19, 11:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 19, 10:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 19, 10:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
   },
   {
    "when": "Dec 19, 9:30 PM ET",
@@ -224,25 +245,11 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 19, 9:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
    "when": "Dec 19, 9:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 19, 9:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢"
   },
   {
    "when": "Dec 19, 8:45 PM ET",
@@ -266,11 +273,39 @@
    "detail": "called at 93¢"
   },
   {
-   "when": "Dec 19, 6:00 PM ET",
+   "when": "Dec 19, 7:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Scoot Henderson under 4 assists",
-   "detail": "Portland @ Charlotte · at 77¢"
+   "title": "Desmond Bane under 25 points",
+   "detail": "Orlando @ Atlanta · at 77¢"
+  },
+  {
+   "when": "Dec 19, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 224.5 points",
+   "detail": "Orlando @ Atlanta · at 70¢"
+  },
+  {
+   "when": "Dec 19, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 3.5 goals",
+   "detail": "Montreal @ Minnesota · at 86¢"
+  },
+  {
+   "when": "Dec 19, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Montreal +1.5",
+   "detail": "Montreal @ Minnesota · at 65¢"
+  },
+  {
+   "when": "Dec 19, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 8.5 goals",
+   "detail": "Dallas @ Winnipeg · at 86¢"
   },
   {
    "when": "Dec 19, 6:00 PM ET",
@@ -285,41 +320,6 @@
    "kind": "College basketball",
    "title": "George Washington to win",
    "detail": "San Francisco @ George Washington · at 72¢"
-  },
-  {
-   "when": "Dec 19, 5:30 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Purdue to win",
-   "detail": "Colorado @ Purdue · at 74¢"
-  },
-  {
-   "when": "Dec 19, 5:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 95¢"
-  },
-  {
-   "when": "Dec 19, 5:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Seahawks −4.5",
-   "detail": "Seahawks @ Eagles · at 73¢"
-  },
-  {
-   "when": "Dec 19, 3:45 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "West Virginia to win",
-   "detail": "West Virginia @ Wake Forest · at 74¢"
-  },
-  {
-   "when": "Dec 19, 3:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 43.5 points",
-   "detail": "Boise State @ Texas · at 72¢"
   }
  ]
 }
