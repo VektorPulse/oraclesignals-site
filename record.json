@@ -1,9 +1,9 @@
 {
- "updated": "Dec 20, 11:00 AM ET",
+ "updated": "Dec 20, 1:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 886,
+  "won": 887,
   "lost": 95,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1361,
+   "won": 1362,
    "lost": 181
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 442,
-   "lost": 164,
+   "won": 452,
+   "lost": 169,
    "push": 0
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 20, 1:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 20, 11:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -112,11 +128,27 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 9:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
+   "when": "Dec 20, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Stuttgart @ Freiburg · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Stuttgart +1.5",
+   "detail": "Stuttgart @ Freiburg · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 9:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Monza @ Venezia · at 72¢",
    "result": "won"
   },
   {
@@ -133,22 +165,6 @@
    "kind": "NHL",
    "title": "Chicago +2.5",
    "detail": "Ottawa @ Chicago · at 66¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 20, 6:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Bologna +1.5",
-   "detail": "Bologna @ Fiorentina · at 79¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 6:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Fiorentina or draw",
-   "detail": "Bologna @ Fiorentina · at 73¢",
    "result": "lost"
   },
   {
@@ -176,14 +192,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 2:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 19, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
@@ -198,17 +206,23 @@
    "title": "Under 8.5 goals",
    "detail": "San Jose @ Vancouver · at 75¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 19, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jake LaRavia 5+ points",
-   "detail": "Los Angeles @ Denver · at 75¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 20, 1:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 20, 1:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 20, 11:00 AM ET",
    "emoji": "🐕",
@@ -238,11 +252,25 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 20, 9:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢"
+   "when": "Dec 20, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Stuttgart @ Freiburg · at 75¢"
+  },
+  {
+   "when": "Dec 20, 9:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Stuttgart +1.5",
+   "detail": "Stuttgart @ Freiburg · at 75¢"
+  },
+  {
+   "when": "Dec 20, 9:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Monza @ Venezia · at 72¢"
   },
   {
    "when": "Dec 20, 8:00 AM ET",
@@ -250,13 +278,6 @@
    "kind": "NHL",
    "title": "Ottawa to win",
    "detail": "Ottawa @ Chicago · at 72¢"
-  },
-  {
-   "when": "Dec 20, 6:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Bologna +1.5",
-   "detail": "Bologna @ Fiorentina · at 79¢"
   },
   {
    "when": "Dec 20, 5:30 AM ET",
@@ -280,13 +301,6 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 20, 2:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Dec 19, 10:00 PM ET",
    "emoji": "🏀",
    "kind": "College basketball",
@@ -306,20 +320,6 @@
    "kind": "NBA",
    "title": "Jake LaRavia 5+ points",
    "detail": "Los Angeles @ Denver · at 75¢"
-  },
-  {
-   "when": "Dec 19, 8:20 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Over 49.5 points",
-   "detail": "Bears @ Bills · at 68¢"
-  },
-  {
-   "when": "Dec 19, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Dallas +3.5",
-   "detail": "Chicago @ Dallas · at 76¢"
   }
  ]
 }
