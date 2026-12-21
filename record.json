@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 12:15 PM ET",
+ "updated": "Dec 21, 1:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1383,
+   "won": 1384,
    "lost": 183
   },
   {
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 21, 1:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
   {
    "when": "Dec 21, 12:15 PM ET",
    "emoji": "🪙",
@@ -144,14 +152,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 21, 10:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 21, 9:15 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 21, 1:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
    "when": "Dec 21, 12:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -243,13 +250,6 @@
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 21, 10:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢"
   },
   {
    "when": "Dec 21, 8:15 AM ET",
