@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 8:15 PM ET",
+ "updated": "Dec 20, 9:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 868,
-   "lost": 120
+   "won": 869,
+   "lost": 121
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1368,
+   "won": 1369,
    "lost": 181
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 405,
+   "won": 408,
    "lost": 44
   }
  ],
@@ -73,26 +73,66 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 209,
+   "won": 211,
    "lost": 84,
    "push": 0
   }
  ],
  "calls": [
   {
+   "when": "Dec 20, 9:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 9:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 9:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 8:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 20, 8:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 8:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 20, 8:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 8:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 94¢",
    "result": "won"
   },
   {
@@ -109,30 +149,6 @@
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 7:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 7:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢",
    "result": "won"
   },
   {
@@ -168,27 +184,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Over 45.5 points",
-   "detail": "Cowboys @ Rams · at 69¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Jonah Coleman under 20 receiving yards",
-   "detail": "Broncos @ Raiders · at 77¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 20, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Broncos to win",
-   "detail": "Broncos @ Raiders · at 74¢",
+   "when": "Dec 20, 5:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Tampa Bay @ Detroit · at 76¢",
    "result": "won"
   },
   {
@@ -210,18 +210,46 @@
  ],
  "wins": [
   {
+   "when": "Dec 20, 9:00 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 20, 9:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 20, 9:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 20, 8:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 20, 8:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
    "when": "Dec 20, 8:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 20, 8:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 94¢"
   },
   {
    "when": "Dec 20, 8:00 PM ET",
@@ -236,27 +264,6 @@
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 20, 7:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 20, 7:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 20, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 88¢"
   },
   {
    "when": "Dec 20, 6:30 PM ET",
@@ -287,25 +294,18 @@
    "detail": "called at 91¢"
   },
   {
-   "when": "Dec 20, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Over 45.5 points",
-   "detail": "Cowboys @ Rams · at 69¢"
+   "when": "Dec 20, 5:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Tampa Bay @ Detroit · at 76¢"
   },
   {
-   "when": "Dec 20, 4:25 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Broncos to win",
-   "detail": "Broncos @ Raiders · at 74¢"
-  },
-  {
-   "when": "Dec 20, 4:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Cam Spencer 6+ assists",
-   "detail": "Phoenix @ Memphis · at 73¢"
+   "when": "Dec 20, 5:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Detroit +1.5",
+   "detail": "Tampa Bay @ Detroit · at 70¢"
   },
   {
    "when": "Dec 20, 3:45 PM ET",
