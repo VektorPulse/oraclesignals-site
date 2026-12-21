@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2:00 PM ET",
+ "updated": "Dec 21, 2:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,13 +17,13 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1386,
+   "won": 1387,
    "lost": 183
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 419,
+   "won": 420,
    "lost": 48
   }
  ],
@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 198,
+   "won": 200,
    "lost": 59,
    "push": 0
   },
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 21, 2:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 21, 2:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 21, 2:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -120,14 +136,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 21, 1:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 21, 12:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -144,12 +152,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 21, 12:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "lost"
+   "when": "Dec 21, 11:00 AM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "App State +1.5",
+   "detail": "App State @ Middle Tennessee · at 73¢",
+   "result": "won"
   },
   {
    "when": "Dec 21, 9:15 AM ET",
@@ -198,17 +206,23 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 84¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 20, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 234.5 points",
-   "detail": "Indiana @ LA · at 73¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 21, 2:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 21, 2:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 94¢"
+  },
   {
    "when": "Dec 21, 2:00 PM ET",
    "emoji": "🐕",
@@ -245,13 +259,6 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 21, 1:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
    "when": "Dec 21, 12:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -264,6 +271,13 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 21, 11:00 AM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "App State +1.5",
+   "detail": "App State @ Middle Tennessee · at 73¢"
   },
   {
    "when": "Dec 21, 8:15 AM ET",
@@ -306,20 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 20, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Indiana +3.5",
-   "detail": "Indiana @ LA · at 72¢"
-  },
-  {
-   "when": "Dec 20, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "UTEP to win",
-   "detail": "Howard @ UTEP · at 74¢"
   }
  ]
 }
