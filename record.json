@@ -1,5 +1,5 @@
 {
- "updated": "Dec 20, 6:15 PM ET",
+ "updated": "Dec 20, 7:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 867,
+   "won": 868,
    "lost": 120
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1365,
+   "won": 1366,
    "lost": 181
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 402,
+   "won": 403,
    "lost": 44
   }
  ],
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 408,
+   "won": 412,
    "lost": 161,
    "push": 0
   },
@@ -79,6 +79,30 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 20, 7:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 6:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
   {
    "when": "Dec 20, 6:15 PM ET",
    "emoji": "₿",
@@ -120,19 +144,35 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 4:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 20, 3:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 3:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Allen Graves 4+ rebounds",
+   "detail": "Houston @ Toronto · at 75¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 3:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 211.5 points",
+   "detail": "Houston @ Toronto · at 77¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 3:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Brooklyn +4.5",
+   "detail": "Washington @ Brooklyn · at 69¢",
    "result": "won"
   },
   {
@@ -160,55 +200,36 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 1:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Gladbach @ Schalke · at 74¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 20, 1:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 20, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Laquon Treadwell 15+ receiving yards",
-   "detail": "Colts @ Titans · at 73¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 20, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Chig Okonkwo not to score a touchdown",
-   "detail": "Falcons @ Commanders · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Commanders +1.5",
-   "detail": "Falcons @ Commanders · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 1:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Philadelphia @ Boston · at 75¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 20, 7:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 20, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 20, 6:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 86¢"
+  },
   {
    "when": "Dec 20, 6:15 PM ET",
    "emoji": "₿",
@@ -245,18 +266,32 @@
    "detail": "called at 91¢"
   },
   {
-   "when": "Dec 20, 4:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
    "when": "Dec 20, 3:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 20, 3:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Allen Graves 4+ rebounds",
+   "detail": "Houston @ Toronto · at 75¢"
+  },
+  {
+   "when": "Dec 20, 3:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 211.5 points",
+   "detail": "Houston @ Toronto · at 77¢"
+  },
+  {
+   "when": "Dec 20, 3:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Brooklyn +4.5",
+   "detail": "Washington @ Brooklyn · at 69¢"
   },
   {
    "when": "Dec 20, 2:00 PM ET",
@@ -280,46 +315,11 @@
    "detail": "Gladbach @ Schalke · at 80¢"
   },
   {
-   "when": "Dec 20, 1:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Gladbach @ Schalke · at 74¢"
-  },
-  {
    "when": "Dec 20, 1:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 20, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Chig Okonkwo not to score a touchdown",
-   "detail": "Falcons @ Commanders · at 75¢"
-  },
-  {
-   "when": "Dec 20, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Commanders +1.5",
-   "detail": "Falcons @ Commanders · at 74¢"
-  },
-  {
-   "when": "Dec 20, 1:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Philadelphia @ Boston · at 75¢"
-  },
-  {
-   "when": "Dec 20, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Getafe or draw",
-   "detail": "Levante @ Getafe · at 70¢"
   }
  ]
 }
