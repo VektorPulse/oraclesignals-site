@@ -1,9 +1,9 @@
 {
- "updated": "Dec 20, 10:15 PM ET",
+ "updated": "Dec 20, 11:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 894,
+  "won": 895,
   "lost": 95,
   "since": "Oct 8, 2026"
  },
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 871,
+   "won": 873,
    "lost": 121
   },
   {
@@ -59,8 +59,8 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 418,
-   "lost": 162,
+   "won": 420,
+   "lost": 163,
    "push": 0
   },
   {
@@ -73,12 +73,36 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 213,
+   "won": 220,
    "lost": 84,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 20, 11:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 10:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 20, 10:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
   {
    "when": "Dec 20, 10:15 PM ET",
    "emoji": "₿",
@@ -113,26 +137,10 @@
   },
   {
    "when": "Dec 20, 9:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 9:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 20, 9:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 91¢",
    "result": "won"
   },
   {
@@ -168,6 +176,14 @@
    "result": "won"
   },
   {
+   "when": "Dec 20, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Shai Gilgeous-Alexander under 6 rebounds",
+   "detail": "Oklahoma City @ Atlanta · at 75¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 20, 6:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -184,31 +200,36 @@
    "result": "won"
   },
   {
-   "when": "Dec 20, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Cleveland +1.5",
-   "detail": "Utah @ Cleveland · at 74¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 20, 5:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 91¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 20, 3:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 20, 11:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 20, 10:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 20, 10:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
   {
    "when": "Dec 20, 10:15 PM ET",
    "emoji": "₿",
@@ -239,24 +260,10 @@
   },
   {
    "when": "Dec 20, 9:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 20, 9:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
    "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 20, 9:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 91¢"
   },
   {
    "when": "Dec 20, 9:00 PM ET",
@@ -287,6 +294,13 @@
    "detail": "called at 87¢"
   },
   {
+   "when": "Dec 20, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 214.5 points",
+   "detail": "Oklahoma City @ Atlanta · at 77¢"
+  },
+  {
    "when": "Dec 20, 6:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -301,25 +315,11 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Dec 20, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Cleveland +1.5",
-   "detail": "Utah @ Cleveland · at 74¢"
-  },
-  {
    "when": "Dec 20, 5:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 20, 3:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 87¢"
   }
  ]
 }
