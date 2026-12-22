@@ -1,5 +1,5 @@
 {
- "updated": "Dec 22, 5:45 AM ET",
+ "updated": "Dec 22, 7:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 920,
+   "won": 922,
    "lost": 122
   },
   {
@@ -23,8 +23,8 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 434,
-   "lost": 50
+   "won": 435,
+   "lost": 51
   }
  ],
  "sports": [
@@ -80,6 +80,38 @@
  ],
  "calls": [
   {
+   "when": "Dec 22, 7:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 22, 7:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 22, 6:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 22, 6:45 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 22, 5:45 AM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -113,14 +145,6 @@
   },
   {
    "when": "Dec 22, 5:00 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 22, 5:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
@@ -140,30 +164,6 @@
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 22, 4:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 22, 4:30 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 22, 4:30 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢",
    "result": "won"
   },
@@ -210,6 +210,27 @@
  ],
  "wins": [
   {
+   "when": "Dec 22, 7:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 22, 6:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 22, 6:45 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
    "when": "Dec 22, 5:45 AM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -222,13 +243,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 22, 5:00 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢"
   },
   {
    "when": "Dec 22, 5:00 AM ET",
@@ -249,27 +263,6 @@
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 22, 4:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 22, 4:30 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 22, 4:30 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢"
   },
   {
@@ -320,6 +313,13 @@
    "kind": "NBA",
    "title": "Los Angeles to win",
    "detail": "Indiana @ Los Angeles · at 80¢"
+  },
+  {
+   "when": "Dec 21, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Illinois State to win",
+   "detail": "Belmont @ Illinois State · at 77¢"
   }
  ]
 }
