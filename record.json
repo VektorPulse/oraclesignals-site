@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 6:15 PM ET",
+ "updated": "Dec 21, 7:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 902,
+   "won": 903,
    "lost": 122
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1392,
-   "lost": 183
+   "won": 1393,
+   "lost": 184
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 420,
+   "won": 421,
    "lost": 48
   }
  ],
@@ -38,14 +38,14 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 200,
+   "won": 202,
    "lost": 59,
    "push": 0
   },
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 460,
+   "won": 465,
    "lost": 175,
    "push": 0
   },
@@ -80,27 +80,43 @@
  ],
  "calls": [
   {
+   "when": "Dec 21, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 21, 6:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 21, 6:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 21, 6:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 21, 6:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 21, 5:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 21, 5:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
    "result": "won"
   },
   {
@@ -120,43 +136,27 @@
    "result": "won"
   },
   {
-   "when": "Dec 21, 2:45 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 87¢",
+   "when": "Dec 21, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Aston Villa @ Chelsea · at 75¢",
    "result": "won"
   },
   {
-   "when": "Dec 21, 2:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Merrimack to win",
-   "detail": "Merrimack @ Maine · at 72¢",
+   "when": "Dec 21, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 5.5 goals",
+   "detail": "Betis @ Athletic · at 91¢",
    "result": "won"
   },
   {
-   "when": "Dec 21, 2:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Washington @ Toronto · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 21, 2:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Toronto +1.5",
-   "detail": "Washington @ Toronto · at 65¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 21, 2:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢",
+   "when": "Dec 21, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Betis +1.5",
+   "detail": "Betis @ Athletic · at 73¢",
    "result": "won"
   },
   {
@@ -210,25 +210,32 @@
  ],
  "wins": [
   {
+   "when": "Dec 21, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 21, 6:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 95¢"
+  },
+  {
+   "when": "Dec 21, 6:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
    "when": "Dec 21, 6:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 21, 5:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 21, 5:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 21, 5:00 PM ET",
@@ -245,39 +252,32 @@
    "detail": "called at 91¢"
   },
   {
+   "when": "Dec 21, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Aston Villa @ Chelsea · at 75¢"
+  },
+  {
+   "when": "Dec 21, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Under 5.5 goals",
+   "detail": "Betis @ Athletic · at 91¢"
+  },
+  {
+   "when": "Dec 21, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Betis +1.5",
+   "detail": "Betis @ Athletic · at 73¢"
+  },
+  {
    "when": "Dec 21, 2:45 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 21, 2:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Merrimack to win",
-   "detail": "Merrimack @ Maine · at 72¢"
-  },
-  {
-   "when": "Dec 21, 2:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Washington @ Toronto · at 73¢"
-  },
-  {
-   "when": "Dec 21, 2:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 21, 1:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 92¢"
   },
   {
    "when": "Dec 21, 8:15 AM ET",
