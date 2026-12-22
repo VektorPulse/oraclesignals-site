@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 11:00 PM ET",
+ "updated": "Dec 22, 12:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 909,
+   "won": 911,
    "lost": 122
   },
   {
@@ -31,8 +31,8 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 199,
-   "lost": 86,
+   "won": 200,
+   "lost": 87,
    "push": 0
   },
   {
@@ -59,8 +59,8 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 430,
-   "lost": 168,
+   "won": 435,
+   "lost": 169,
    "push": 0
   },
   {
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 22, 12:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 21, 11:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
   {
    "when": "Dec 21, 11:00 PM ET",
    "emoji": "🪙",
@@ -105,14 +121,6 @@
   },
   {
    "when": "Dec 21, 10:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 21, 10:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
@@ -125,14 +133,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 21, 10:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 95¢",
    "result": "won"
   },
   {
@@ -152,11 +152,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 21, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 229.5 points",
-   "detail": "Portland @ Brooklyn · at 72¢",
+   "when": "Dec 21, 8:15 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Under 44.5 points",
+   "detail": "Patriots @ Chiefs · at 75¢",
    "result": "won"
   },
   {
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Dec 22, 12:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Dec 21, 11:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
    "when": "Dec 21, 11:00 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -232,13 +246,6 @@
   },
   {
    "when": "Dec 21, 10:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 21, 10:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
@@ -250,13 +257,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 21, 10:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 95¢"
   },
   {
    "when": "Dec 21, 9:15 PM ET",
@@ -273,11 +273,11 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 21, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 229.5 points",
-   "detail": "Portland @ Brooklyn · at 72¢"
+   "when": "Dec 21, 8:15 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Under 44.5 points",
+   "detail": "Patriots @ Chiefs · at 75¢"
   },
   {
    "when": "Dec 21, 8:15 AM ET",
