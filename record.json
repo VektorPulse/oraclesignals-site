@@ -1,5 +1,5 @@
 {
- "updated": "Dec 22, 9:15 PM ET",
+ "updated": "Dec 22, 10:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,13 +11,13 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 945,
+   "won": 948,
    "lost": 124
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1431,
+   "won": 1432,
    "lost": 185
   },
   {
@@ -66,8 +66,8 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 618,
-   "lost": 251,
+   "won": 619,
+   "lost": 252,
    "push": 0
   },
   {
@@ -79,6 +79,38 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 22, 10:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 22, 10:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 22, 9:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 22, 9:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
   {
    "when": "Dec 22, 9:15 PM ET",
    "emoji": "🔥",
@@ -93,14 +125,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 22, 8:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 90¢",
    "result": "won"
   },
   {
@@ -120,22 +144,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 22, 7:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 22, 7:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 22, 7:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -145,18 +153,10 @@
   },
   {
    "when": "Dec 22, 6:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 22, 5:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Georgia Southern −3.5",
-   "detail": "Toledo @ Georgia Southern · at 71¢",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Drexel to win",
+   "detail": "Norfolk State @ Drexel · at 74¢",
    "result": "won"
   },
   {
@@ -210,6 +210,34 @@
  ],
  "wins": [
   {
+   "when": "Dec 22, 10:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 22, 10:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 22, 9:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Dec 22, 9:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
    "when": "Dec 22, 9:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -222,13 +250,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 22, 8:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 90¢"
   },
   {
    "when": "Dec 22, 8:00 PM ET",
@@ -245,20 +266,6 @@
    "detail": "called at 89¢"
   },
   {
-   "when": "Dec 22, 7:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 22, 7:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
    "when": "Dec 22, 7:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -267,17 +274,10 @@
   },
   {
    "when": "Dec 22, 6:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 22, 5:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Georgia Southern −3.5",
-   "detail": "Toledo @ Georgia Southern · at 71¢"
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Drexel to win",
+   "detail": "Norfolk State @ Drexel · at 74¢"
   },
   {
    "when": "Dec 22, 12:15 PM ET",
