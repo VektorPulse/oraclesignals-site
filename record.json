@@ -1,5 +1,5 @@
 {
- "updated": "Dec 24, 12:15 AM ET",
+ "updated": "Dec 24, 1:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,20 +11,20 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 983,
+   "won": 985,
    "lost": 129
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1460,
+   "won": 1461,
    "lost": 188
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 473,
-   "lost": 57
+   "won": 474,
+   "lost": 58
   }
  ],
  "sports": [
@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 211,
+   "won": 213,
    "lost": 62,
    "push": 0
   },
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 455,
+   "won": 457,
    "lost": 181,
    "push": 0
   },
@@ -79,6 +79,46 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 24, 1:15 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 24, 1:15 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 24, 1:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 24, 12:30 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 24, 12:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
   {
    "when": "Dec 24, 12:15 AM ET",
    "emoji": "🪙",
@@ -104,30 +144,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 23, 11:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 23, 11:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 23, 11:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 23, 11:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -144,14 +160,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 23, 10:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 23, 9:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -160,11 +168,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 23, 9:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 88¢",
+   "when": "Dec 23, 9:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "New Mexico +16.5",
+   "detail": "Liberty @ New Mexico · at 81¢",
    "result": "won"
   },
   {
@@ -173,14 +181,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 23, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "LaMelo Ball 6+ assists",
-   "detail": "Minnesota @ Milwaukee · at 73¢",
    "result": "won"
   },
   {
@@ -210,6 +210,34 @@
  ],
  "wins": [
   {
+   "when": "Dec 24, 1:15 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 24, 1:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 24, 12:30 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 24, 12:30 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
    "when": "Dec 24, 12:15 AM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -231,27 +259,6 @@
    "detail": "called at 89¢"
   },
   {
-   "when": "Dec 23, 11:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 23, 11:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 23, 11:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
    "when": "Dec 23, 11:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -266,13 +273,6 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 23, 10:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢"
-  },
-  {
    "when": "Dec 23, 9:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -280,11 +280,18 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 23, 9:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 88¢"
+   "when": "Dec 23, 9:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "New Mexico +16.5",
+   "detail": "Liberty @ New Mexico · at 81¢"
+  },
+  {
+   "when": "Dec 23, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Khaman Maluach under 10 rebounds",
+   "detail": "Indiana @ Phoenix · at 76¢"
   },
   {
    "when": "Dec 23, 8:45 PM ET",
@@ -292,13 +299,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 23, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "LaMelo Ball 6+ assists",
-   "detail": "Minnesota @ Milwaukee · at 73¢"
   },
   {
    "when": "Dec 23, 6:00 PM ET",
