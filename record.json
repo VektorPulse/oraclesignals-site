@@ -1,5 +1,5 @@
 {
- "updated": "Dec 23, 9:15 PM ET",
+ "updated": "Dec 23, 10:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,13 +11,13 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 976,
+   "won": 978,
    "lost": 128
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1456,
+   "won": 1457,
    "lost": 188
   },
   {
@@ -66,7 +66,7 @@
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 620,
+   "won": 621,
    "lost": 252,
    "push": 0
   },
@@ -79,6 +79,30 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 23, 10:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 23, 9:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 23, 9:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
   {
    "when": "Dec 23, 9:15 PM ET",
    "emoji": "₿",
@@ -120,28 +144,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 23, 8:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 23, 7:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 23, 7:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "lost"
   },
   {
    "when": "Dec 23, 7:15 PM ET",
@@ -160,14 +168,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 23, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "lost"
-  },
-  {
    "when": "Dec 23, 6:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -176,12 +176,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 23, 5:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "UTSA +21.5",
-   "detail": "UTSA @ Air Force · at 76¢",
-   "result": "lost"
+   "when": "Dec 23, 6:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Marquette to win",
+   "detail": "Marquette @ Butler · at 77¢",
+   "result": "won"
   },
   {
    "when": "Dec 23, 4:15 PM ET",
@@ -209,6 +209,27 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 23, 10:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Dec 23, 9:45 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
+   "when": "Dec 23, 9:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
   {
    "when": "Dec 23, 9:15 PM ET",
    "emoji": "₿",
@@ -245,13 +266,6 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Dec 23, 8:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
    "when": "Dec 23, 7:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -271,6 +285,13 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 23, 6:00 PM ET",
+   "emoji": "🏀",
+   "kind": "College basketball",
+   "title": "Marquette to win",
+   "detail": "Marquette @ Butler · at 77¢"
   },
   {
    "when": "Dec 23, 4:15 PM ET",
@@ -299,27 +320,6 @@
    "kind": "College football",
    "title": "Over 42.5 points",
    "detail": "Louisiana @ Jacksonville State · at 67¢"
-  },
-  {
-   "when": "Dec 22, 10:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 203.5 points",
-   "detail": "Dallas @ Golden State · at 91¢"
-  },
-  {
-   "when": "Dec 22, 10:00 PM ET",
-   "emoji": "🏀",
-   "kind": "College basketball",
-   "title": "Cal State Northridge to win",
-   "detail": "North Dakota State @ Cal State Northridge · at 70¢"
-  },
-  {
-   "when": "Dec 22, 9:40 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 8.5 goals",
-   "detail": "San Jose @ Seattle · at 75¢"
   }
  ]
 }
