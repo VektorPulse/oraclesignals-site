@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 4:45 PM ET",
+ "updated": "Dec 25, 6:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1510,
+   "won": 1512,
    "lost": 192
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 464,
+   "won": 466,
    "lost": 181,
    "push": 0
   },
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 25, 6:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 25, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
   {
    "when": "Dec 25, 4:45 PM ET",
    "emoji": "🐕",
@@ -112,11 +128,19 @@
    "result": "won"
   },
   {
-   "when": "Dec 25, 2:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
+   "when": "Dec 25, 2:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Boston +2.5",
+   "detail": "Miami @ Boston · at 72¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 25, 2:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Neemias Queta under 10 rebounds",
+   "detail": "Miami @ Boston · at 75¢",
    "result": "won"
   },
   {
@@ -160,14 +184,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 25, 12:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 25, 12:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
@@ -184,31 +200,29 @@
    "result": "won"
   },
   {
-   "when": "Dec 25, 10:45 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 25, 9:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 93¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 24, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Tank Bigsby under 80 rushing yards",
-   "detail": "Texans @ Eagles · at 75¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 25, 6:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 25, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 25, 4:45 PM ET",
    "emoji": "🐕",
@@ -224,11 +238,18 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 25, 2:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢"
+   "when": "Dec 25, 2:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Boston +2.5",
+   "detail": "Miami @ Boston · at 72¢"
+  },
+  {
+   "when": "Dec 25, 2:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Neemias Queta under 10 rebounds",
+   "detail": "Miami @ Boston · at 75¢"
   },
   {
    "when": "Dec 25, 1:30 PM ET",
@@ -257,13 +278,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 25, 12:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢"
   },
   {
    "when": "Dec 25, 12:00 PM ET",
@@ -306,20 +320,6 @@
    "kind": "NFL",
    "title": "Tank Bigsby under 80 rushing yards",
    "detail": "Texans @ Eagles · at 75¢"
-  },
-  {
-   "when": "Dec 24, 7:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 43.5 points",
-   "detail": "San Diego State @ UNLV · at 69¢"
-  },
-  {
-   "when": "Dec 24, 2:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Wyoming +7.5",
-   "detail": "Wyoming @ Tulane · at 75¢"
   }
  ]
 }
