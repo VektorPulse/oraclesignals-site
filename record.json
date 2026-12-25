@@ -1,10 +1,10 @@
 {
- "updated": "Dec 25, 2:45 PM ET",
+ "updated": "Dec 25, 3:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
   "won": 949,
-  "lost": 103,
+  "lost": 104,
   "since": "Oct 8, 2026"
  },
  "coins": [
@@ -24,7 +24,7 @@
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
    "won": 490,
-   "lost": 59
+   "lost": 60
   }
  ],
  "sports": [
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 463,
+   "won": 464,
    "lost": 181,
    "push": 0
   },
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 25, 3:45 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 25, 3:45 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 25, 2:45 PM ET",
    "emoji": "₿",
@@ -129,6 +145,14 @@
   },
   {
    "when": "Dec 25, 12:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "San Antonio +3.5",
+   "detail": "San Antonio @ New York · at 72¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 25, 12:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
@@ -152,27 +176,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 25, 10:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 25, 9:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 25, 8:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 94¢",
    "result": "won"
   },
   {
@@ -198,14 +206,6 @@
    "title": "San Diego State +13.5",
    "detail": "San Diego State @ UNLV · at 76¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 24, 7:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 43.5 points",
-   "detail": "San Diego State @ UNLV · at 69¢",
-   "result": "won"
   }
  ],
  "wins": [
@@ -253,6 +253,13 @@
   },
   {
    "when": "Dec 25, 12:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "San Antonio +3.5",
+   "detail": "San Antonio @ New York · at 72¢"
+  },
+  {
+   "when": "Dec 25, 12:00 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas UP in 15 minutes",
@@ -264,13 +271,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 25, 10:15 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 25, 9:00 AM ET",
