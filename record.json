@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 3:45 PM ET",
+ "updated": "Dec 25, 4:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1509,
+   "won": 1510,
    "lost": 192
   },
   {
@@ -31,8 +31,8 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 202,
-   "lost": 87,
+   "won": 203,
+   "lost": 88,
    "push": 0
   },
   {
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 25, 4:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
   {
    "when": "Dec 25, 3:45 PM ET",
    "emoji": "₿",
@@ -128,6 +136,22 @@
    "result": "won"
   },
   {
+   "when": "Dec 25, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Rome Odunze 3+ catches",
+   "detail": "Packers @ Bears · at 76¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 25, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Packers +9.5",
+   "detail": "Packers @ Bears · at 70¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 25, 12:45 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -160,14 +184,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 25, 11:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "lost"
-  },
-  {
    "when": "Dec 25, 10:45 AM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -187,28 +203,19 @@
    "when": "Dec 24, 8:15 PM ET",
    "emoji": "🏈",
    "kind": "NFL",
-   "title": "Eagles +13.5",
-   "detail": "Texans @ Eagles · at 70¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 24, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
    "title": "Tank Bigsby under 80 rushing yards",
    "detail": "Texans @ Eagles · at 75¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 24, 7:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "San Diego State +13.5",
-   "detail": "San Diego State @ UNLV · at 76¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 25, 4:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
   {
    "when": "Dec 25, 2:45 PM ET",
    "emoji": "₿",
@@ -236,6 +243,13 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 25, 1:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Packers +9.5",
+   "detail": "Packers @ Bears · at 70¢"
   },
   {
    "when": "Dec 25, 12:45 PM ET",
@@ -290,13 +304,6 @@
    "when": "Dec 24, 8:15 PM ET",
    "emoji": "🏈",
    "kind": "NFL",
-   "title": "Eagles +13.5",
-   "detail": "Texans @ Eagles · at 70¢"
-  },
-  {
-   "when": "Dec 24, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
    "title": "Tank Bigsby under 80 rushing yards",
    "detail": "Texans @ Eagles · at 75¢"
   },
@@ -313,13 +320,6 @@
    "kind": "College football",
    "title": "Wyoming +7.5",
    "detail": "Wyoming @ Tulane · at 75¢"
-  },
-  {
-   "when": "Dec 24, 1:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 90¢"
   }
  ]
 }
