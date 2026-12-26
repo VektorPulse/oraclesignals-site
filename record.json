@@ -1,5 +1,5 @@
 {
- "updated": "Dec 25, 6:30 PM ET",
+ "updated": "Dec 25, 8:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1513,
-   "lost": 192
+   "won": 1514,
+   "lost": 193
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -31,7 +31,7 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 203,
+   "won": 205,
    "lost": 88,
    "push": 0
   },
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 25, 8:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 25, 7:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 25, 6:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -96,19 +112,19 @@
    "result": "lost"
   },
   {
-   "when": "Dec 25, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢",
+   "when": "Dec 25, 4:30 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Bills +3.5",
+   "detail": "Bills @ Broncos · at 75¢",
    "result": "won"
   },
   {
-   "when": "Dec 25, 6:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
+   "when": "Dec 25, 4:30 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Evan Engram under 30 receiving yards",
+   "detail": "Bills @ Broncos · at 77¢",
    "result": "won"
   },
   {
@@ -171,14 +187,6 @@
    "when": "Dec 25, 1:00 PM ET",
    "emoji": "🏈",
    "kind": "NFL",
-   "title": "Rome Odunze 3+ catches",
-   "detail": "Packers @ Bears · at 76¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 25, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
    "title": "Packers +9.5",
    "detail": "Packers @ Bears · at 70¢",
    "result": "won"
@@ -192,14 +200,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 25, 12:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "San Antonio +3.5",
-   "detail": "San Antonio @ New York · at 72¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 25, 9:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 25, 7:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
    "when": "Dec 25, 6:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -217,18 +224,18 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 25, 6:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 94¢"
+   "when": "Dec 25, 4:30 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Bills +3.5",
+   "detail": "Bills @ Broncos · at 75¢"
   },
   {
-   "when": "Dec 25, 6:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
+   "when": "Dec 25, 4:30 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Evan Engram under 30 receiving yards",
+   "detail": "Bills @ Broncos · at 77¢"
   },
   {
    "when": "Dec 25, 2:45 PM ET",
@@ -306,13 +313,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 24, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Tank Bigsby under 80 rushing yards",
-   "detail": "Texans @ Eagles · at 75¢"
   },
   {
    "when": "Dec 24, 7:00 PM ET",
