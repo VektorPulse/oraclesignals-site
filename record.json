@@ -1,9 +1,9 @@
 {
- "updated": "Dec 26, 5:15 PM ET",
+ "updated": "Dec 26, 6:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 955,
+  "won": 957,
   "lost": 105,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1540,
+   "won": 1543,
    "lost": 196
   },
   {
@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 217,
+   "won": 219,
    "lost": 64,
    "push": 0
   },
@@ -80,6 +80,46 @@
  ],
  "calls": [
   {
+   "when": "Dec 26, 6:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 5:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 5:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 26, 5:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -96,27 +136,19 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 3:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 2:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢",
+   "when": "Dec 26, 2:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "James Madison +2.5",
+   "detail": "James Madison @ Pittsburgh · at 77¢",
    "result": "won"
   },
   {
    "when": "Dec 26, 2:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 43.5 points",
+   "detail": "James Madison @ Pittsburgh · at 71¢",
    "result": "won"
   },
   {
@@ -155,14 +187,6 @@
    "when": "Dec 26, 12:00 PM ET",
    "emoji": "🎓",
    "kind": "College football",
-   "title": "Virginia +10.5",
-   "detail": "Virginia @ Northwestern · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 12:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
    "title": "Over 38.5 points",
    "detail": "Virginia @ Northwestern · at 64¢",
    "result": "lost"
@@ -182,33 +206,44 @@
    "title": "Swansea +1.5",
    "detail": "Swansea @ Wolves · at 64¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 26, 5:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 5:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 25, 10:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 247.5 points",
-   "detail": "Denver @ Golden State · at 74¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 26, 6:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 26, 5:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 26, 5:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 26, 5:15 PM ET",
    "emoji": "₿",
@@ -224,25 +259,18 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 26, 3:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 26, 2:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 89¢"
+   "when": "Dec 26, 2:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "James Madison +2.5",
+   "detail": "James Madison @ Pittsburgh · at 77¢"
   },
   {
    "when": "Dec 26, 2:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 43.5 points",
+   "detail": "James Madison @ Pittsburgh · at 71¢"
   },
   {
    "when": "Dec 26, 1:15 PM ET",
@@ -266,13 +294,6 @@
    "detail": "Liverpool @ Hull · at 78¢"
   },
   {
-   "when": "Dec 26, 12:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Virginia +10.5",
-   "detail": "Virginia @ Northwestern · at 75¢"
-  },
-  {
    "when": "Dec 26, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
@@ -287,20 +308,6 @@
    "detail": "called at 93¢"
   },
   {
-   "when": "Dec 26, 5:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 26, 4:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
    "when": "Dec 25, 10:30 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
@@ -313,13 +320,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 25, 8:15 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Seahawks +2.5",
-   "detail": "Rams @ Seahawks · at 71¢"
   }
  ]
 }
