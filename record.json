@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 1:15 AM ET",
+ "updated": "Dec 26, 2:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -18,7 +18,7 @@
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
    "won": 1523,
-   "lost": 193
+   "lost": 195
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 468,
+   "won": 469,
    "lost": 183,
    "push": 0
   },
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 26, 2:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 26, 1:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 26, 1:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -88,19 +104,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 25, 11:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 25, 11:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢",
+   "when": "Dec 25, 10:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 247.5 points",
+   "detail": "Denver @ Golden State · at 74¢",
    "result": "won"
   },
   {
@@ -149,14 +157,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 85¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 25, 5:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Los Angeles +6.5",
-   "detail": "Philadelphia @ Los Angeles · at 68¢",
    "result": "lost"
   },
   {
@@ -217,18 +217,11 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Dec 25, 11:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 25, 11:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢"
+   "when": "Dec 25, 10:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 247.5 points",
+   "detail": "Denver @ Golden State · at 74¢"
   },
   {
    "when": "Dec 25, 8:30 PM ET",
@@ -320,6 +313,13 @@
    "kind": "College football",
    "title": "Wyoming +7.5",
    "detail": "Wyoming @ Tulane · at 75¢"
+  },
+  {
+   "when": "Dec 24, 1:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 90¢"
   }
  ]
 }
