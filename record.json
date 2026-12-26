@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 2:15 AM ET",
+ "updated": "Dec 26, 3:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1523,
+   "won": 1526,
    "lost": 195
   },
   {
@@ -80,27 +80,27 @@
  ],
  "calls": [
   {
-   "when": "Dec 26, 2:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 26, 1:30 AM ET",
+   "when": "Dec 26, 3:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "lost"
+   "detail": "called at 85¢",
+   "result": "won"
   },
   {
-   "when": "Dec 26, 1:15 AM ET",
+   "when": "Dec 26, 2:45 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 2:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
    "result": "won"
   },
   {
@@ -210,11 +210,25 @@
  ],
  "wins": [
   {
-   "when": "Dec 26, 1:15 AM ET",
+   "when": "Dec 26, 3:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 26, 2:45 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 26, 2:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
   },
   {
    "when": "Dec 25, 10:30 PM ET",
@@ -306,20 +320,6 @@
    "kind": "College football",
    "title": "Over 43.5 points",
    "detail": "San Diego State @ UNLV · at 69¢"
-  },
-  {
-   "when": "Dec 24, 2:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Wyoming +7.5",
-   "detail": "Wyoming @ Tulane · at 75¢"
-  },
-  {
-   "when": "Dec 24, 1:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 90¢"
   }
  ]
 }
