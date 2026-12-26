@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 5:45 AM ET",
+ "updated": "Dec 26, 7:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1529,
-   "lost": 195
+   "won": 1530,
+   "lost": 196
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 26, 7:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 26, 6:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 26, 5:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -109,22 +125,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 3:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 3:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
    "result": "won"
   },
   {
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 26, 6:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 95¢"
+  },
+  {
    "when": "Dec 26, 5:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -236,20 +243,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 89¢"
-  },
-  {
-   "when": "Dec 26, 3:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 26, 3:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
   },
   {
    "when": "Dec 25, 10:30 PM ET",
@@ -320,6 +313,13 @@
    "kind": "College football",
    "title": "Over 43.5 points",
    "detail": "San Diego State @ UNLV · at 69¢"
+  },
+  {
+   "when": "Dec 24, 2:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Wyoming +7.5",
+   "detail": "Wyoming @ Tulane · at 75¢"
   }
  ]
 }
