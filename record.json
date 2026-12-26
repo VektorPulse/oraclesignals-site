@@ -1,9 +1,9 @@
 {
- "updated": "Dec 26, 3:45 PM ET",
+ "updated": "Dec 26, 5:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 953,
+  "won": 955,
   "lost": 105,
   "since": "Oct 8, 2026"
  },
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 469,
+   "won": 470,
    "lost": 183,
    "push": 0
   },
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 26, 5:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 4:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
   {
    "when": "Dec 26, 3:45 PM ET",
    "emoji": "🐕",
@@ -109,6 +125,14 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 211.5 points",
+   "detail": "Portland @ Washington · at 76¢",
    "result": "won"
   },
   {
@@ -176,39 +200,29 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 4:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 25, 10:30 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
    "title": "Under 247.5 points",
    "detail": "Denver @ Golden State · at 74¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 25, 8:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 25, 3:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 26, 5:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 26, 4:30 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
   {
    "when": "Dec 26, 3:45 PM ET",
    "emoji": "🐕",
@@ -236,6 +250,13 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢"
+  },
+  {
+   "when": "Dec 26, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 211.5 points",
+   "detail": "Portland @ Washington · at 76¢"
   },
   {
    "when": "Dec 26, 12:30 PM ET",
@@ -299,27 +320,6 @@
    "kind": "NFL",
    "title": "Seahawks +2.5",
    "detail": "Rams @ Seahawks · at 71¢"
-  },
-  {
-   "when": "Dec 25, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jaden McDaniels under 8 rebounds",
-   "detail": "Oklahoma City @ Minnesota · at 74¢"
-  },
-  {
-   "when": "Dec 25, 2:45 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 25, 1:30 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 94¢"
   }
  ]
 }
