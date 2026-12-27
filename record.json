@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 10:15 PM ET",
+ "updated": "Dec 26, 11:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1546,
+   "won": 1548,
    "lost": 197
   },
   {
@@ -38,8 +38,8 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 222,
-   "lost": 65,
+   "won": 223,
+   "lost": 66,
    "push": 0
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 474,
+   "won": 477,
    "lost": 183,
    "push": 0
   },
@@ -73,12 +73,28 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 244,
-   "lost": 97,
+   "won": 250,
+   "lost": 100,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 26, 11:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 10:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
   {
    "when": "Dec 26, 10:15 PM ET",
    "emoji": "🐕",
@@ -96,20 +112,60 @@
    "result": "lost"
   },
   {
-   "when": "Dec 26, 8:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
+   "when": "Dec 26, 7:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 36.5 points",
+   "detail": "Minnesota @ UCF · at 67¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 26, 7:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "UCF +3.5",
+   "detail": "Minnesota @ UCF · at 74¢",
    "result": "won"
   },
   {
-   "when": "Dec 26, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢",
+   "when": "Dec 26, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Tristan da Silva under 6 rebounds",
+   "detail": "Toronto @ Orlando · at 74¢",
    "result": "won"
+  },
+  {
+   "when": "Dec 26, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Orlando +4.5",
+   "detail": "Toronto @ Orlando · at 71¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 5.5 goals",
+   "detail": "Pittsburgh @ Carolina · at 64¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 5.5 goals",
+   "detail": "Detroit @ Nashville · at 57¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 26, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 5.5 goals",
+   "detail": "Winnipeg @ Minnesota · at 58¢",
+   "result": "lost"
   },
   {
    "when": "Dec 26, 6:00 PM ET",
@@ -120,60 +176,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Egor Demin under 4 rebounds",
-   "detail": "New Orleans @ Brooklyn · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 213.5 points",
-   "detail": "New Orleans @ Brooklyn · at 76¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 6:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 3.5 goals",
-   "detail": "Tampa Bay @ Florida · at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 6:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Florida +1.5",
-   "detail": "Tampa Bay @ Florida · at 73¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 26, 5:30 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 26, 5:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Marshall +4.5",
-   "detail": "Marshall @ Central Michigan · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 5:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Under 57.5 points",
-   "detail": "Marshall @ Central Michigan · at 83¢",
-   "result": "lost"
   },
   {
    "when": "Dec 26, 5:15 PM ET",
@@ -192,14 +200,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 4:30 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Anthony Gould 15+ receiving yards",
-   "detail": "Bengals @ Colts · at 75¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 26, 1:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Dec 26, 11:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 26, 10:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
    "when": "Dec 26, 10:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -217,18 +231,32 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 26, 8:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢"
+   "when": "Dec 26, 7:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "UCF +3.5",
+   "detail": "Minnesota @ UCF · at 74¢"
   },
   {
-   "when": "Dec 26, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢"
+   "when": "Dec 26, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Tristan da Silva under 6 rebounds",
+   "detail": "Toronto @ Orlando · at 74¢"
+  },
+  {
+   "when": "Dec 26, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Orlando +4.5",
+   "detail": "Toronto @ Orlando · at 71¢"
+  },
+  {
+   "when": "Dec 26, 7:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 5.5 goals",
+   "detail": "Pittsburgh @ Carolina · at 64¢"
   },
   {
    "when": "Dec 26, 6:00 PM ET",
@@ -241,29 +269,8 @@
    "when": "Dec 26, 6:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Egor Demin under 4 rebounds",
-   "detail": "New Orleans @ Brooklyn · at 74¢"
-  },
-  {
-   "when": "Dec 26, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
    "title": "Over 213.5 points",
    "detail": "New Orleans @ Brooklyn · at 76¢"
-  },
-  {
-   "when": "Dec 26, 6:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 3.5 goals",
-   "detail": "Tampa Bay @ Florida · at 86¢"
-  },
-  {
-   "when": "Dec 26, 6:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Florida +1.5",
-   "detail": "Tampa Bay @ Florida · at 73¢"
   },
   {
    "when": "Dec 26, 5:30 PM ET",
@@ -271,13 +278,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 26, 5:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Marshall +4.5",
-   "detail": "Marshall @ Central Michigan · at 74¢"
   },
   {
    "when": "Dec 26, 5:15 PM ET",
