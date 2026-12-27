@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 3:00 PM ET",
+ "updated": "Dec 27, 3:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1562,
+   "won": 1563,
    "lost": 199
   },
   {
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Dec 27, 3:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 27, 3:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -110,14 +118,6 @@
    "title": "No draw",
    "detail": "Nottm Forest @ Man Utd · at 75¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 27, 10:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "lost"
   },
   {
    "when": "Dec 27, 9:00 AM ET",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 27, 3:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
    "when": "Dec 27, 3:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -292,13 +299,6 @@
    "kind": "NBA",
    "title": "Over 208.5 points",
    "detail": "Phoenix @ Dallas · at 79¢"
-  },
-  {
-   "when": "Dec 26, 7:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "UCF +3.5",
-   "detail": "Minnesota @ UCF · at 74¢"
   },
   {
    "when": "Dec 26, 6:00 PM ET",
