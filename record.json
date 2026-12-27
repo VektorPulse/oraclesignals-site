@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 9:15 PM ET",
+ "updated": "Dec 26, 10:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1545,
+   "won": 1546,
    "lost": 197
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 472,
+   "won": 474,
    "lost": 183,
    "push": 0
   },
@@ -73,12 +73,20 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 242,
+   "won": 244,
    "lost": 97,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 26, 10:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
   {
    "when": "Dec 26, 9:15 PM ET",
    "emoji": "₿",
@@ -104,19 +112,43 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "lost"
-  },
-  {
    "when": "Dec 26, 6:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Egor Demin under 4 rebounds",
+   "detail": "New Orleans @ Brooklyn · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 213.5 points",
+   "detail": "New Orleans @ Brooklyn · at 76¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 3.5 goals",
+   "detail": "Tampa Bay @ Florida · at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Florida +1.5",
+   "detail": "Tampa Bay @ Florida · at 73¢",
    "result": "won"
   },
   {
@@ -168,38 +200,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 4:30 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Bengals −2.5",
-   "detail": "Bengals @ Colts · at 77¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 3:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Illinois +20.5",
-   "detail": "Illinois @ North Carolina · at 79¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Onyeka Okongwu 2+ assists",
-   "detail": "Charlotte @ Atlanta · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 224.5 points",
-   "detail": "Charlotte @ Atlanta · at 71¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 26, 1:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -209,6 +209,13 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 26, 10:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
   {
    "when": "Dec 26, 8:15 PM ET",
    "emoji": "🐕",
@@ -229,6 +236,34 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Egor Demin under 4 rebounds",
+   "detail": "New Orleans @ Brooklyn · at 74¢"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 213.5 points",
+   "detail": "New Orleans @ Brooklyn · at 76¢"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 3.5 goals",
+   "detail": "Tampa Bay @ Florida · at 86¢"
+  },
+  {
+   "when": "Dec 26, 6:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Florida +1.5",
+   "detail": "Tampa Bay @ Florida · at 73¢"
   },
   {
    "when": "Dec 26, 5:30 PM ET",
@@ -271,41 +306,6 @@
    "kind": "NFL",
    "title": "Bengals −2.5",
    "detail": "Bengals @ Colts · at 77¢"
-  },
-  {
-   "when": "Dec 26, 3:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Illinois +20.5",
-   "detail": "Illinois @ North Carolina · at 79¢"
-  },
-  {
-   "when": "Dec 26, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Onyeka Okongwu 2+ assists",
-   "detail": "Charlotte @ Atlanta · at 73¢"
-  },
-  {
-   "when": "Dec 26, 3:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 224.5 points",
-   "detail": "Charlotte @ Atlanta · at 71¢"
-  },
-  {
-   "when": "Dec 26, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Man City @ Newcastle · at 76¢"
-  },
-  {
-   "when": "Dec 26, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Newcastle +1.5",
-   "detail": "Man City @ Newcastle · at 74¢"
   },
   {
    "when": "Dec 26, 1:15 PM ET",
