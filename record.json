@@ -1,9 +1,9 @@
 {
- "updated": "Dec 27, 1:15 AM ET",
+ "updated": "Dec 27, 2:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 957,
+  "won": 958,
   "lost": 106,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1550,
+   "won": 1551,
    "lost": 197
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 482,
+   "won": 484,
    "lost": 183,
    "push": 0
   },
@@ -73,12 +73,28 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 251,
-   "lost": 101,
+   "won": 256,
+   "lost": 104,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 27, 2:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 27, 1:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
   {
    "when": "Dec 27, 1:15 AM ET",
    "emoji": "🐕",
@@ -96,11 +112,43 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 11:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
+   "when": "Dec 26, 10:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Brook Lopez under 3 threes",
+   "detail": "Memphis @ LA · at 78¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 10:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 232.5 points",
+   "detail": "Memphis @ LA · at 73¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Utah @ Los Angeles · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "San Jose +2.5",
+   "detail": "Vegas @ San Jose · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Vegas @ San Jose · at 72¢",
    "result": "won"
   },
   {
@@ -126,46 +174,6 @@
    "title": "Vikings to win",
    "detail": "Commanders @ Vikings · at 76¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 26, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 234.5 points",
-   "detail": "Detroit @ Chicago · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Miles Bridges under 8 rebounds",
-   "detail": "Phoenix @ Dallas · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 208.5 points",
-   "detail": "Phoenix @ Dallas · at 79¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 8:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Columbus @ Washington · at 74¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 26, 8:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Columbus +2.5",
-   "detail": "Columbus @ Washington · at 72¢",
-   "result": "won"
   },
   {
    "when": "Dec 26, 6:00 PM ET",
@@ -198,17 +206,23 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 26, 1:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 27, 2:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 27, 1:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
   {
    "when": "Dec 27, 1:15 AM ET",
    "emoji": "🐕",
@@ -224,25 +238,39 @@
    "detail": "called at 85¢"
   },
   {
-   "when": "Dec 26, 11:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 26, 8:00 PM ET",
+   "when": "Dec 26, 10:30 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Under 234.5 points",
-   "detail": "Detroit @ Chicago · at 72¢"
+   "title": "Brook Lopez under 3 threes",
+   "detail": "Memphis @ LA · at 78¢"
   },
   {
-   "when": "Dec 26, 8:00 PM ET",
+   "when": "Dec 26, 10:30 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Miles Bridges under 8 rebounds",
-   "detail": "Phoenix @ Dallas · at 74¢"
+   "title": "Under 232.5 points",
+   "detail": "Memphis @ LA · at 73¢"
+  },
+  {
+   "when": "Dec 26, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Utah @ Los Angeles · at 74¢"
+  },
+  {
+   "when": "Dec 26, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "San Jose +2.5",
+   "detail": "Vegas @ San Jose · at 74¢"
+  },
+  {
+   "when": "Dec 26, 10:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Vegas @ San Jose · at 72¢"
   },
   {
    "when": "Dec 26, 8:00 PM ET",
@@ -250,13 +278,6 @@
    "kind": "NBA",
    "title": "Over 208.5 points",
    "detail": "Phoenix @ Dallas · at 79¢"
-  },
-  {
-   "when": "Dec 26, 8:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Columbus +2.5",
-   "detail": "Columbus @ Washington · at 72¢"
   },
   {
    "when": "Dec 26, 7:30 PM ET",
@@ -294,32 +315,11 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 26, 4:30 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Bengals −2.5",
-   "detail": "Bengals @ Colts · at 77¢"
-  },
-  {
-   "when": "Dec 26, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Man City @ Newcastle · at 76¢"
-  },
-  {
    "when": "Dec 26, 1:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢"
-  },
-  {
-   "when": "Dec 26, 5:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 93¢"
   }
  ]
 }
