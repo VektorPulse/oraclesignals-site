@@ -1,10 +1,10 @@
 {
- "updated": "Dec 26, 8:15 PM ET",
+ "updated": "Dec 26, 9:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
   "won": 957,
-  "lost": 105,
+  "lost": 106,
   "since": "Oct 8, 2026"
  },
  "coins": [
@@ -38,8 +38,8 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 221,
-   "lost": 64,
+   "won": 222,
+   "lost": 65,
    "push": 0
   },
   {
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Dec 26, 9:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 26, 8:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -118,6 +126,22 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
+  },
+  {
+   "when": "Dec 26, 5:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Marshall +4.5",
+   "detail": "Marshall @ Central Michigan · at 74¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 26, 5:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Under 57.5 points",
+   "detail": "Marshall @ Central Michigan · at 83¢",
+   "result": "lost"
   },
   {
    "when": "Dec 26, 5:15 PM ET",
@@ -176,36 +200,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Man City @ Newcastle · at 76¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 26, 3:00 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Newcastle +1.5",
-   "detail": "Man City @ Newcastle · at 74¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 26, 1:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 26, 11:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "lost"
   }
  ],
  "wins": [
@@ -236,6 +236,13 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 26, 5:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Marshall +4.5",
+   "detail": "Marshall @ Central Michigan · at 74¢"
   },
   {
    "when": "Dec 26, 5:15 PM ET",
@@ -299,13 +306,6 @@
    "kind": "Soccer",
    "title": "Newcastle +1.5",
    "detail": "Man City @ Newcastle · at 74¢"
-  },
-  {
-   "when": "Dec 26, 2:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "James Madison +2.5",
-   "detail": "James Madison @ Pittsburgh · at 77¢"
   },
   {
    "when": "Dec 26, 1:15 PM ET",
