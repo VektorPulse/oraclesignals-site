@@ -1,5 +1,5 @@
 {
- "updated": "Dec 26, 11:15 PM ET",
+ "updated": "Dec 27, 12:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1548,
+   "won": 1549,
    "lost": 197
   },
   {
@@ -32,7 +32,7 @@
    "label": "NFL",
    "emoji": "🏈",
    "won": 208,
-   "lost": 89,
+   "lost": 91,
    "push": 0
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 477,
+   "won": 482,
    "lost": 183,
    "push": 0
   },
@@ -73,12 +73,20 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 250,
-   "lost": 100,
+   "won": 251,
+   "lost": 101,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 27, 12:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
   {
    "when": "Dec 26, 11:15 PM ET",
    "emoji": "🐕",
@@ -96,14 +104,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 10:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 26, 9:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -112,60 +112,60 @@
    "result": "lost"
   },
   {
-   "when": "Dec 26, 7:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Over 36.5 points",
-   "detail": "Minnesota @ UCF · at 67¢",
+   "when": "Dec 26, 8:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Aaron Jones Sr. under 13 carries",
+   "detail": "Commanders @ Vikings · at 77¢",
    "result": "lost"
   },
   {
-   "when": "Dec 26, 7:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "UCF +3.5",
-   "detail": "Minnesota @ UCF · at 74¢",
-   "result": "won"
+   "when": "Dec 26, 8:00 PM ET",
+   "emoji": "🏈",
+   "kind": "NFL",
+   "title": "Vikings to win",
+   "detail": "Commanders @ Vikings · at 76¢",
+   "result": "lost"
   },
   {
-   "when": "Dec 26, 7:00 PM ET",
+   "when": "Dec 26, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Tristan da Silva under 6 rebounds",
-   "detail": "Toronto @ Orlando · at 74¢",
+   "title": "Under 234.5 points",
+   "detail": "Detroit @ Chicago · at 72¢",
    "result": "won"
   },
   {
-   "when": "Dec 26, 7:00 PM ET",
+   "when": "Dec 26, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Orlando +4.5",
-   "detail": "Toronto @ Orlando · at 71¢",
+   "title": "Miles Bridges under 8 rebounds",
+   "detail": "Phoenix @ Dallas · at 74¢",
    "result": "won"
   },
   {
-   "when": "Dec 26, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 5.5 goals",
-   "detail": "Pittsburgh @ Carolina · at 64¢",
+   "when": "Dec 26, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 208.5 points",
+   "detail": "Phoenix @ Dallas · at 79¢",
    "result": "won"
   },
   {
-   "when": "Dec 26, 7:00 PM ET",
+   "when": "Dec 26, 8:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
-   "title": "Over 5.5 goals",
-   "detail": "Detroit @ Nashville · at 57¢",
+   "title": "Under 7.5 goals",
+   "detail": "Columbus @ Washington · at 74¢",
    "result": "lost"
   },
   {
-   "when": "Dec 26, 7:00 PM ET",
+   "when": "Dec 26, 8:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
-   "title": "Over 5.5 goals",
-   "detail": "Winnipeg @ Minnesota · at 58¢",
-   "result": "lost"
+   "title": "Columbus +2.5",
+   "detail": "Columbus @ Washington · at 72¢",
+   "result": "won"
   },
   {
    "when": "Dec 26, 6:00 PM ET",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Dec 27, 12:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
    "when": "Dec 26, 11:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -224,11 +231,32 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Dec 26, 10:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
+   "when": "Dec 26, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 234.5 points",
+   "detail": "Detroit @ Chicago · at 72¢"
+  },
+  {
+   "when": "Dec 26, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Miles Bridges under 8 rebounds",
+   "detail": "Phoenix @ Dallas · at 74¢"
+  },
+  {
+   "when": "Dec 26, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 208.5 points",
+   "detail": "Phoenix @ Dallas · at 79¢"
+  },
+  {
+   "when": "Dec 26, 8:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Columbus +2.5",
+   "detail": "Columbus @ Washington · at 72¢"
   },
   {
    "when": "Dec 26, 7:30 PM ET",
@@ -238,39 +266,11 @@
    "detail": "Minnesota @ UCF · at 74¢"
   },
   {
-   "when": "Dec 26, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Tristan da Silva under 6 rebounds",
-   "detail": "Toronto @ Orlando · at 74¢"
-  },
-  {
-   "when": "Dec 26, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Orlando +4.5",
-   "detail": "Toronto @ Orlando · at 71¢"
-  },
-  {
-   "when": "Dec 26, 7:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Over 5.5 goals",
-   "detail": "Pittsburgh @ Carolina · at 64¢"
-  },
-  {
    "when": "Dec 26, 6:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 26, 6:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 213.5 points",
-   "detail": "New Orleans @ Brooklyn · at 76¢"
   },
   {
    "when": "Dec 26, 5:30 PM ET",
@@ -297,15 +297,15 @@
    "when": "Dec 26, 4:30 PM ET",
    "emoji": "🏈",
    "kind": "NFL",
-   "title": "Anthony Gould 15+ receiving yards",
-   "detail": "Bengals @ Colts · at 75¢"
-  },
-  {
-   "when": "Dec 26, 4:30 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
    "title": "Bengals −2.5",
    "detail": "Bengals @ Colts · at 77¢"
+  },
+  {
+   "when": "Dec 26, 3:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Man City @ Newcastle · at 76¢"
   },
   {
    "when": "Dec 26, 1:15 PM ET",
