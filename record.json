@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 5:15 PM ET",
+ "updated": "Dec 27, 6:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1565,
+   "won": 1568,
    "lost": 199
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 492,
-   "lost": 195,
+   "won": 493,
+   "lost": 196,
    "push": 0
   },
   {
@@ -80,28 +80,44 @@
  ],
  "calls": [
   {
-   "when": "Dec 27, 5:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 27, 4:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 27, 3:45 PM ET",
+   "when": "Dec 27, 6:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 84¢",
    "result": "won"
+  },
+  {
+   "when": "Dec 27, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 27, 5:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 27, 2:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "C Palace +2.5",
+   "detail": "Arsenal @ C Palace · at 76¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 27, 2:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Arsenal to win",
+   "detail": "Arsenal @ C Palace · at 71¢",
+   "result": "lost"
   },
   {
    "when": "Dec 27, 1:00 PM ET",
@@ -131,25 +147,9 @@
    "when": "Dec 27, 11:30 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Nottm Forest +1.5",
-   "detail": "Nottm Forest @ Man Utd · at 76¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 27, 11:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
    "title": "No draw",
    "detail": "Nottm Forest @ Man Utd · at 75¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 27, 9:00 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Under 3.5 goals",
-   "detail": "Chelsea @ Coventry · at 67¢",
-   "result": "lost"
   },
   {
    "when": "Dec 27, 6:15 AM ET",
@@ -210,25 +210,32 @@
  ],
  "wins": [
   {
-   "when": "Dec 27, 5:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 27, 4:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 27, 3:45 PM ET",
+   "when": "Dec 27, 6:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 27, 6:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 27, 5:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
+   "when": "Dec 27, 2:00 PM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "C Palace +2.5",
+   "detail": "Arsenal @ C Palace · at 76¢"
   },
   {
    "when": "Dec 27, 1:00 PM ET",
@@ -292,13 +299,6 @@
    "kind": "NBA",
    "title": "Under 232.5 points",
    "detail": "Memphis @ LA · at 73¢"
-  },
-  {
-   "when": "Dec 26, 10:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Utah @ Los Angeles · at 74¢"
   },
   {
    "when": "Dec 26, 6:00 PM ET",
