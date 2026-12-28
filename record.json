@@ -1,5 +1,5 @@
 {
- "updated": "Dec 27, 11:15 PM ET",
+ "updated": "Dec 28, 12:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 1005,
+   "won": 1006,
    "lost": 131
   },
   {
@@ -23,7 +23,7 @@
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 494,
+   "won": 495,
    "lost": 61
   }
  ],
@@ -31,7 +31,7 @@
   {
    "label": "NFL",
    "emoji": "🏈",
-   "won": 220,
+   "won": 222,
    "lost": 99,
    "push": 0
   },
@@ -59,8 +59,8 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 497,
-   "lost": 189,
+   "won": 500,
+   "lost": 190,
    "push": 0
   },
   {
@@ -73,12 +73,28 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 267,
+   "won": 270,
    "lost": 104,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 28, 12:15 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 28, 12:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
   {
    "when": "Dec 27, 11:15 PM ET",
    "emoji": "🐕",
@@ -128,35 +144,19 @@
    "result": "won"
   },
   {
-   "when": "Dec 27, 9:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 92¢",
+   "when": "Dec 27, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Ayo Dosunmu under 6 rebounds",
+   "detail": "Minnesota @ Golden State · at 74¢",
    "result": "won"
   },
   {
    "when": "Dec 27, 8:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 27, 7:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 27, 7:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Detroit +6.5",
-   "detail": "Portland @ Detroit · at 72¢",
+   "title": "Under 241.5 points",
+   "detail": "Minnesota @ Golden State · at 73¢",
    "result": "won"
   },
   {
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Dec 28, 12:15 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Dec 28, 12:00 AM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
    "when": "Dec 27, 11:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -245,11 +259,18 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 27, 9:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 92¢"
+   "when": "Dec 27, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Ayo Dosunmu under 6 rebounds",
+   "detail": "Minnesota @ Golden State · at 74¢"
+  },
+  {
+   "when": "Dec 27, 8:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 241.5 points",
+   "detail": "Minnesota @ Golden State · at 73¢"
   },
   {
    "when": "Dec 27, 8:30 PM ET",
@@ -257,27 +278,6 @@
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 27, 7:30 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 27, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Detroit +6.5",
-   "detail": "Portland @ Detroit · at 72¢"
-  },
-  {
-   "when": "Dec 27, 7:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Onyeka Okongwu 6+ rebounds",
-   "detail": "Atlanta @ San Antonio · at 75¢"
   },
   {
    "when": "Dec 27, 4:45 AM ET",
