@@ -59,8 +59,8 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 484,
-   "lost": 183,
+   "won": 485,
+   "lost": 184,
    "push": 0
   },
   {
@@ -73,7 +73,7 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 256,
+   "won": 258,
    "lost": 104,
    "push": 0
   }
@@ -104,6 +104,38 @@
    "result": "won"
   },
   {
+   "when": "Dec 27, 3:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Jared McCain 2+ assists",
+   "detail": "Oklahoma City @ Houston · at 73¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 27, 3:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Houston −4.5",
+   "detail": "Oklahoma City @ Houston · at 85¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 27, 3:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 3.5 goals",
+   "detail": "Philadelphia @ Chicago · at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 27, 3:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Chicago +1.5",
+   "detail": "Philadelphia @ Chicago · at 65¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 27, 2:00 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
@@ -125,30 +157,6 @@
    "kind": "NFL",
    "title": "Jets +4.5",
    "detail": "Patriots @ Jets · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 27, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "DK Metcalf under 70 receiving yards",
-   "detail": "Panthers @ Steelers · at 77¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 27, 1:00 PM ET",
-   "emoji": "🏈",
-   "kind": "NFL",
-   "title": "Panthers +3.5",
-   "detail": "Panthers @ Steelers · at 73¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 27, 11:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Nottm Forest @ Man Utd · at 75¢",
    "result": "won"
   },
   {
@@ -192,14 +200,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 26, 10:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Brook Lopez under 3 threes",
-   "detail": "Memphis @ LA · at 78¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 26, 9:15 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -231,6 +231,27 @@
    "detail": "called at 91¢"
   },
   {
+   "when": "Dec 27, 3:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Jared McCain 2+ assists",
+   "detail": "Oklahoma City @ Houston · at 73¢"
+  },
+  {
+   "when": "Dec 27, 3:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Over 3.5 goals",
+   "detail": "Philadelphia @ Chicago · at 86¢"
+  },
+  {
+   "when": "Dec 27, 3:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Chicago +1.5",
+   "detail": "Philadelphia @ Chicago · at 65¢"
+  },
+  {
    "when": "Dec 27, 2:00 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
@@ -259,13 +280,6 @@
    "detail": "Panthers @ Steelers · at 73¢"
   },
   {
-   "when": "Dec 27, 11:30 AM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Nottm Forest @ Man Utd · at 75¢"
-  },
-  {
    "when": "Dec 27, 4:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -285,20 +299,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 91¢"
-  },
-  {
-   "when": "Dec 26, 10:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Brook Lopez under 3 threes",
-   "detail": "Memphis @ LA · at 78¢"
-  },
-  {
-   "when": "Dec 26, 10:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 232.5 points",
-   "detail": "Memphis @ LA · at 73¢"
   },
   {
    "when": "Dec 26, 6:00 PM ET",
