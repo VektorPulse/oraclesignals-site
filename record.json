@@ -38,7 +38,7 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 223,
+   "won": 225,
    "lost": 66,
    "push": 0
   },
@@ -73,7 +73,7 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 270,
+   "won": 272,
    "lost": 104,
    "push": 0
   }
@@ -152,6 +152,14 @@
    "result": "won"
   },
   {
+   "when": "Dec 28, 2:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Army +4.5",
+   "detail": "Army @ Virginia Tech · at 75¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 28, 2:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -182,14 +190,6 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 90¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 27, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 209.5 points",
-   "detail": "Philadelphia @ LA · at 77¢",
-   "result": "won"
   },
   {
    "when": "Dec 27, 6:15 AM ET",
@@ -259,6 +259,27 @@
    "detail": "called at 91¢"
   },
   {
+   "when": "Dec 28, 2:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Army +4.5",
+   "detail": "Army @ Virginia Tech · at 75¢"
+  },
+  {
+   "when": "Dec 28, 2:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Over 41.5 points",
+   "detail": "Army @ Virginia Tech · at 56¢"
+  },
+  {
+   "when": "Dec 28, 2:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Vegas @ Minnesota · at 74¢"
+  },
+  {
    "when": "Dec 28, 2:30 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -271,27 +292,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 85¢"
-  },
-  {
-   "when": "Dec 27, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 209.5 points",
-   "detail": "Philadelphia @ LA · at 77¢"
-  },
-  {
-   "when": "Dec 27, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 230.5 points",
-   "detail": "Memphis @ Los Angeles · at 71¢"
-  },
-  {
-   "when": "Dec 27, 9:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Jaylen Wells 2+ rebounds",
-   "detail": "Memphis @ Los Angeles · at 75¢"
   },
   {
    "when": "Dec 27, 4:45 AM ET",
