@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 5:00 PM ET",
+ "updated": "Dec 29, 5:30 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1632,
+   "won": 1633,
    "lost": 202
   },
   {
@@ -38,15 +38,15 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 227,
-   "lost": 66,
+   "won": 228,
+   "lost": 67,
    "push": 0
   },
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 494,
-   "lost": 197,
+   "won": 505,
+   "lost": 205,
    "push": 0
   },
   {
@@ -67,7 +67,7 @@
    "label": "College basketball",
    "emoji": "🏀",
    "won": 623,
-   "lost": 252,
+   "lost": 253,
    "push": 0
   },
   {
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 29, 5:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
   {
    "when": "Dec 29, 5:00 PM ET",
    "emoji": "🪙",
@@ -144,14 +152,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 29, 3:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 29, 3:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -160,12 +160,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 29, 1:00 PM ET",
+   "when": "Dec 29, 2:45 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Over 1.5 goals",
-   "detail": "Blackburn @ Wrexham · at 73¢",
-   "result": "lost"
+   "title": "Under 3.5 goals",
+   "detail": "Wolves @ Watford · at 66¢",
+   "result": "won"
   },
   {
    "when": "Dec 29, 12:30 PM ET",
@@ -209,6 +209,13 @@
   }
  ],
  "wins": [
+  {
+   "when": "Dec 29, 5:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 90¢"
+  },
   {
    "when": "Dec 29, 5:00 PM ET",
    "emoji": "🪙",
@@ -259,13 +266,6 @@
    "detail": "called at 89¢"
   },
   {
-   "when": "Dec 29, 3:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
    "when": "Dec 29, 3:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -273,11 +273,18 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 29, 1:00 PM ET",
+   "when": "Dec 29, 2:45 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Blackburn @ Wrexham · at 74¢"
+   "title": "Under 3.5 goals",
+   "detail": "Wolves @ Watford · at 66¢"
+  },
+  {
+   "when": "Dec 29, 2:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "South Carolina −7.5",
+   "detail": "East Carolina @ South Carolina · at 65¢"
   },
   {
    "when": "Dec 29, 12:30 PM ET",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 88¢"
-  },
-  {
-   "when": "Dec 28, 10:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "LaMelo Ball 6+ assists",
-   "detail": "Minnesota @ Denver · at 72¢"
   }
  ]
 }
