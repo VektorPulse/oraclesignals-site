@@ -1,5 +1,5 @@
 {
- "updated": "Dec 28, 9:15 PM ET",
+ "updated": "Dec 28, 10:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,19 +11,19 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 1028,
+   "won": 1030,
    "lost": 137
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1606,
+   "won": 1608,
    "lost": 201
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 517,
+   "won": 518,
    "lost": 61
   }
  ],
@@ -80,6 +80,46 @@
  ],
  "calls": [
   {
+   "when": "Dec 28, 10:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 90¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 28, 10:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 28, 9:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 28, 9:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 95¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 28, 9:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 28, 9:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -112,51 +152,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 28, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 28, 7:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 28, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 28, 6:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 91¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 28, 5:00 PM ET",
    "emoji": "🎓",
    "kind": "College football",
    "title": "Arizona −3.5",
    "detail": "Duke @ Arizona · at 69¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 28, 5:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Under 61.5 points",
-   "detail": "Duke @ Arizona · at 76¢",
    "result": "won"
   },
   {
@@ -210,6 +210,41 @@
  ],
  "wins": [
   {
+   "when": "Dec 28, 10:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 90¢"
+  },
+  {
+   "when": "Dec 28, 10:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 28, 9:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Dec 28, 9:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 95¢"
+  },
+  {
+   "when": "Dec 28, 9:30 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
    "when": "Dec 28, 9:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -238,46 +273,11 @@
    "detail": "called at 88¢"
   },
   {
-   "when": "Dec 28, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 28, 7:15 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 28, 7:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 28, 6:30 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 91¢"
-  },
-  {
    "when": "Dec 28, 5:00 PM ET",
    "emoji": "🎓",
    "kind": "College football",
    "title": "Arizona −3.5",
    "detail": "Duke @ Arizona · at 69¢"
-  },
-  {
-   "when": "Dec 28, 5:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Under 61.5 points",
-   "detail": "Duke @ Arizona · at 76¢"
   },
   {
    "when": "Dec 28, 2:30 AM ET",
