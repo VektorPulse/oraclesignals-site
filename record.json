@@ -1,5 +1,5 @@
 {
- "updated": "Dec 30, 3:15 PM ET",
+ "updated": "Dec 30, 4:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -18,13 +18,13 @@
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
    "won": 1651,
-   "lost": 203
+   "lost": 204
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
    "won": 552,
-   "lost": 70
+   "lost": 71
   }
  ],
  "sports": [
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 30, 4:15 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "lost"
+  },
+  {
+   "when": "Dec 30, 3:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 30, 3:15 PM ET",
    "emoji": "🪙",
@@ -136,14 +152,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 30, 1:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 30, 11:45 AM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -158,14 +166,6 @@
    "title": "Under 63.5 points",
    "detail": "Louisville @ Auburn · at 80¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 30, 11:30 AM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Auburn −7.5",
-   "detail": "Louisville @ Auburn · at 66¢",
-   "result": "won"
   },
   {
    "when": "Dec 30, 11:00 AM ET",
@@ -259,13 +259,6 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 30, 1:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
    "when": "Dec 30, 11:45 AM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -278,13 +271,6 @@
    "kind": "College football",
    "title": "Auburn −7.5",
    "detail": "Louisville @ Auburn · at 66¢"
-  },
-  {
-   "when": "Dec 30, 11:30 AM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas DOWN in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 30, 11:00 AM ET",
@@ -320,6 +306,20 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 29, 10:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Over 211.5 points",
+   "detail": "Houston @ Los Angeles · at 78¢"
+  },
+  {
+   "when": "Dec 29, 10:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 239.5 points",
+   "detail": "Philadelphia @ Sacramento · at 74¢"
   }
  ]
 }
