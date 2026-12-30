@@ -1,17 +1,17 @@
 {
- "updated": "Dec 29, 9:15 PM ET",
+ "updated": "Dec 29, 10:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
   "won": 970,
-  "lost": 111,
+  "lost": 112,
   "since": "Oct 8, 2026"
  },
  "coins": [
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 1059,
+   "won": 1060,
    "lost": 142
   },
   {
@@ -39,7 +39,7 @@
    "label": "College football",
    "emoji": "🎓",
    "won": 228,
-   "lost": 67,
+   "lost": 69,
    "push": 0
   },
   {
@@ -79,6 +79,22 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 29, 10:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 29, 10:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 29, 9:15 PM ET",
    "emoji": "🪙",
@@ -152,20 +168,20 @@
    "result": "won"
   },
   {
-   "when": "Dec 29, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
+   "when": "Dec 29, 5:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Under 61.5 points",
+   "detail": "Oklahoma State @ Clemson · at 76¢",
+   "result": "lost"
   },
   {
-   "when": "Dec 29, 4:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
+   "when": "Dec 29, 5:30 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Clemson +4.5",
+   "detail": "Oklahoma State @ Clemson · at 73¢",
+   "result": "lost"
   },
   {
    "when": "Dec 29, 4:15 PM ET",
@@ -173,14 +189,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 29, 3:15 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Man City or draw",
-   "detail": "Man City @ Everton · at 83¢",
    "result": "won"
   },
   {
@@ -198,17 +206,16 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 29, 8:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 29, 10:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
   {
    "when": "Dec 29, 9:15 PM ET",
    "emoji": "🪙",
@@ -278,13 +285,6 @@
    "kind": "Gold call",
    "title": "Gold DOWN in 15 minutes",
    "detail": "called at 93¢"
-  },
-  {
-   "when": "Dec 29, 4:45 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 89¢"
   },
   {
    "when": "Dec 29, 4:15 PM ET",
