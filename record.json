@@ -1,5 +1,5 @@
 {
- "updated": "Dec 29, 10:15 PM ET",
+ "updated": "Dec 29, 11:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,8 +11,8 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 1060,
-   "lost": 142
+   "won": 1061,
+   "lost": 143
   },
   {
    "label": "DOGE 15-minute calls",
@@ -59,26 +59,42 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 508,
+   "won": 514,
    "lost": 197,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 623,
+   "won": 624,
    "lost": 253,
    "push": 0
   },
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 283,
-   "lost": 108,
+   "won": 293,
+   "lost": 111,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 29, 11:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 29, 10:30 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "lost"
+  },
   {
    "when": "Dec 29, 10:15 PM ET",
    "emoji": "🪙",
@@ -94,14 +110,6 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 87¢",
    "result": "lost"
-  },
-  {
-   "when": "Dec 29, 9:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢",
-   "result": "won"
   },
   {
    "when": "Dec 29, 9:15 PM ET",
@@ -168,20 +176,12 @@
    "result": "won"
   },
   {
-   "when": "Dec 29, 5:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Under 61.5 points",
-   "detail": "Oklahoma State @ Clemson · at 76¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 29, 5:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Clemson +4.5",
-   "detail": "Oklahoma State @ Clemson · at 73¢",
-   "result": "lost"
+   "when": "Dec 29, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 211.5 points",
+   "detail": "Orlando @ Charlotte · at 69¢",
+   "result": "won"
   },
   {
    "when": "Dec 29, 4:15 PM ET",
@@ -210,18 +210,18 @@
  ],
  "wins": [
   {
+   "when": "Dec 29, 11:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
    "when": "Dec 29, 10:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
    "title": "Gold DOWN in 15 minutes",
    "detail": "called at 87¢"
-  },
-  {
-   "when": "Dec 29, 9:15 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢"
   },
   {
    "when": "Dec 29, 9:15 PM ET",
@@ -280,11 +280,18 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Dec 29, 5:00 PM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 93¢"
+   "when": "Dec 29, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 211.5 points",
+   "detail": "Orlando @ Charlotte · at 69¢"
+  },
+  {
+   "when": "Dec 29, 7:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Ivica Zubac under 14 rebounds",
+   "detail": "LA @ Indiana · at 74¢"
   },
   {
    "when": "Dec 29, 4:15 PM ET",
@@ -292,13 +299,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 29, 3:15 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "Man City or draw",
-   "detail": "Man City @ Everton · at 83¢"
   },
   {
    "when": "Dec 29, 12:30 PM ET",
