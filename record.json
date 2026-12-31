@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 11:15 AM ET",
+ "updated": "Dec 31, 12:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -11,14 +11,14 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 1114,
+   "won": 1116,
    "lost": 147
   },
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1673,
-   "lost": 207
+   "won": 1674,
+   "lost": 208
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -80,6 +80,38 @@
  ],
  "calls": [
   {
+   "when": "Dec 31, 12:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 31, 12:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 31, 11:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 31, 11:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 31, 11:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -104,14 +136,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 31, 10:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "lost"
-  },
-  {
    "when": "Dec 31, 10:15 AM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -120,35 +144,11 @@
    "result": "lost"
   },
   {
-   "when": "Dec 31, 10:00 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 95¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 31, 9:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 31, 9:30 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 94¢",
-   "result": "lost"
-  },
-  {
-   "when": "Dec 31, 9:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢",
    "result": "won"
   },
   {
@@ -210,6 +210,27 @@
  ],
  "wins": [
   {
+   "when": "Dec 31, 12:15 PM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
+   "when": "Dec 31, 12:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
+   "when": "Dec 31, 11:45 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 91¢"
+  },
+  {
    "when": "Dec 31, 11:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -231,25 +252,11 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Dec 31, 10:00 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold DOWN in 15 minutes",
-   "detail": "called at 95¢"
-  },
-  {
    "when": "Dec 31, 9:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 31, 9:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 31, 9:30 AM ET",
@@ -313,13 +320,6 @@
    "kind": "NHL",
    "title": "Under 7.5 goals",
    "detail": "Toronto @ Los Angeles · at 74¢"
-  },
-  {
-   "when": "Dec 30, 9:30 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Seattle @ Vancouver · at 71¢"
   }
  ]
 }
