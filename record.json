@@ -1,9 +1,9 @@
 {
- "updated": "Dec 31, 8:15 AM ET",
+ "updated": "Dec 31, 9:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 989,
+  "won": 990,
   "lost": 113,
   "since": "Oct 8, 2026"
  },
@@ -11,7 +11,7 @@
   {
    "label": "Gold 15-minute calls",
    "emoji": "🪙",
-   "won": 1111,
+   "won": 1112,
    "lost": 146
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Dec 31, 9:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 31, 9:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
    "when": "Dec 31, 8:15 AM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
@@ -117,14 +133,6 @@
    "kind": "Gold call",
    "title": "Gold DOWN in 15 minutes",
    "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 31, 6:30 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 84¢",
    "result": "won"
   },
   {
@@ -198,17 +206,23 @@
    "title": "Houston +1.5",
    "detail": "Houston @ Golden State · at 76¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 30, 9:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 31, 9:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Dec 31, 9:00 AM ET",
+   "emoji": "🪙",
+   "kind": "Gold call",
+   "title": "Gold UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Dec 31, 8:15 AM ET",
    "emoji": "🔥",
@@ -243,13 +257,6 @@
    "kind": "Gold call",
    "title": "Gold DOWN in 15 minutes",
    "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 31, 6:30 AM ET",
-   "emoji": "🪙",
-   "kind": "Gold call",
-   "title": "Gold UP in 15 minutes",
-   "detail": "called at 84¢"
   },
   {
    "when": "Dec 31, 6:30 AM ET",
@@ -313,13 +320,6 @@
    "kind": "NHL",
    "title": "Toronto +2.5",
    "detail": "Toronto @ Los Angeles · at 74¢"
-  },
-  {
-   "when": "Dec 30, 9:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 85¢"
   }
  ]
 }
