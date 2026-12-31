@@ -1,5 +1,5 @@
 {
- "updated": "Dec 31, 4:15 PM ET",
+ "updated": "Dec 31, 5:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,13 +17,13 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1679,
+   "won": 1681,
    "lost": 208
   },
   {
    "label": "Natural gas 15-minute calls",
    "emoji": "🔥",
-   "won": 565,
+   "won": 566,
    "lost": 73
   }
  ],
@@ -59,14 +59,14 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 529,
+   "won": 530,
    "lost": 208,
    "push": 0
   },
   {
    "label": "College basketball",
    "emoji": "🏀",
-   "won": 625,
+   "won": 627,
    "lost": 255,
    "push": 0
   },
@@ -79,6 +79,30 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 31, 5:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 31, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 31, 5:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
   {
    "when": "Dec 31, 4:15 PM ET",
    "emoji": "🪙",
@@ -113,14 +137,6 @@
   },
   {
    "when": "Dec 31, 3:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 31, 3:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
@@ -136,22 +152,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 31, 2:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 31, 2:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 31, 1:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -160,11 +160,11 @@
    "result": "won"
   },
   {
-   "when": "Dec 31, 12:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Nebraska +11.5",
-   "detail": "Florida @ Nebraska · at 80¢",
+   "when": "Dec 31, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "San Antonio to win",
+   "detail": "San Antonio @ Charlotte · at 78¢",
    "result": "won"
   },
   {
@@ -210,6 +210,27 @@
  ],
  "wins": [
   {
+   "when": "Dec 31, 5:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Dec 31, 5:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Dec 31, 5:00 PM ET",
+   "emoji": "🔥",
+   "kind": "Natural gas call",
+   "title": "Natural gas UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
    "when": "Dec 31, 4:15 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -239,13 +260,6 @@
   },
   {
    "when": "Dec 31, 3:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 31, 3:15 PM ET",
    "emoji": "🔥",
    "kind": "Natural gas call",
    "title": "Natural gas DOWN in 15 minutes",
@@ -259,20 +273,6 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Dec 31, 2:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢"
-  },
-  {
-   "when": "Dec 31, 2:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 85¢"
-  },
-  {
    "when": "Dec 31, 1:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -280,11 +280,11 @@
    "detail": "called at 84¢"
   },
   {
-   "when": "Dec 31, 12:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Nebraska +11.5",
-   "detail": "Florida @ Nebraska · at 80¢"
+   "when": "Dec 31, 1:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "San Antonio to win",
+   "detail": "San Antonio @ Charlotte · at 78¢"
   },
   {
    "when": "Dec 31, 10:45 AM ET",
