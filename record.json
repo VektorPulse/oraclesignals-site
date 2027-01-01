@@ -46,7 +46,7 @@
    "label": "Soccer",
    "emoji": "⚽",
    "won": 521,
-   "lost": 214,
+   "lost": 215,
    "push": 0
   },
   {
@@ -102,6 +102,14 @@
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 92¢",
    "result": "won"
+  },
+  {
+   "when": "Jan 1, 7:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Wolves or draw",
+   "detail": "Wolves @ Millwall · at 74¢",
+   "result": "lost"
   },
   {
    "when": "Jan 1, 5:00 AM ET",
@@ -197,14 +205,6 @@
    "kind": "NHL",
    "title": "Calgary +1.5",
    "detail": "Winnipeg @ Calgary · at 67¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 31, 7:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Baylor +11.5",
-   "detail": "Baylor @ Missouri · at 77¢",
    "result": "won"
   }
  ],
