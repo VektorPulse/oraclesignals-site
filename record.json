@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 4:15 PM ET",
+ "updated": "Jan 1, 4:30 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1709,
+   "won": 1710,
    "lost": 211
   },
   {
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Jan 1, 4:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
    "when": "Jan 1, 4:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -94,14 +102,6 @@
    "title": "DOGE DOWN in 15 minutes",
    "detail": "called at 92¢",
    "result": "won"
-  },
-  {
-   "when": "Jan 1, 3:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "lost"
   },
   {
    "when": "Jan 1, 12:30 PM ET",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Jan 1, 4:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
    "when": "Jan 1, 4:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -299,13 +306,6 @@
    "kind": "NBA",
    "title": "Giannis Antetokounmpo 4+ assists",
    "detail": "Miami @ Oklahoma City · at 74¢"
-  },
-  {
-   "when": "Dec 31, 8:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Winnipeg @ Calgary · at 74¢"
   },
   {
    "when": "Dec 31, 7:00 PM ET",
