@@ -1,9 +1,9 @@
 {
- "updated": "Dec 31, 6:15 PM ET",
+ "updated": "Dec 31, 7:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 994,
+  "won": 995,
   "lost": 113,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1681,
+   "won": 1682,
    "lost": 208
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 530,
+   "won": 538,
    "lost": 208,
    "push": 0
   },
@@ -73,12 +73,28 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 312,
+   "won": 313,
    "lost": 125,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Dec 31, 7:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Dec 31, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
   {
    "when": "Dec 31, 6:15 PM ET",
    "emoji": "₿",
@@ -128,14 +144,6 @@
    "result": "won"
   },
   {
-   "when": "Dec 31, 3:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
-  },
-  {
    "when": "Dec 31, 3:30 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -153,18 +161,18 @@
   },
   {
    "when": "Dec 31, 3:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 87¢",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Cleveland −1.5",
+   "detail": "LA @ Cleveland · at 81¢",
    "result": "won"
   },
   {
-   "when": "Dec 31, 2:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "UCLA −3.5",
-   "detail": "SMU @ UCLA · at 70¢",
+   "when": "Dec 31, 3:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Anthony Black 10+ points",
+   "detail": "Orlando @ Indiana · at 75¢",
    "result": "won"
   },
   {
@@ -198,17 +206,23 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 31, 7:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 31, 7:00 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Dec 31, 7:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
   {
    "when": "Dec 31, 6:15 PM ET",
    "emoji": "₿",
@@ -252,13 +266,6 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Dec 31, 3:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
    "when": "Dec 31, 3:30 PM ET",
    "emoji": "🪙",
    "kind": "Gold call",
@@ -274,17 +281,17 @@
   },
   {
    "when": "Dec 31, 3:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 87¢"
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Cleveland −1.5",
+   "detail": "LA @ Cleveland · at 81¢"
   },
   {
-   "when": "Dec 31, 2:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "UCLA −3.5",
-   "detail": "SMU @ UCLA · at 70¢"
+   "when": "Dec 31, 3:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Anthony Black 10+ points",
+   "detail": "Orlando @ Indiana · at 75¢"
   },
   {
    "when": "Dec 31, 1:00 PM ET",
@@ -312,13 +319,6 @@
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 31, 7:30 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
    "detail": "called at 86¢"
   }
  ]
