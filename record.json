@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 1:00 PM ET",
+ "updated": "Jan 1, 1:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1703,
+   "won": 1704,
    "lost": 210
   },
   {
@@ -45,8 +45,8 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 521,
-   "lost": 215,
+   "won": 530,
+   "lost": 221,
    "push": 0
   },
   {
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Jan 1, 1:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
    "when": "Jan 1, 1:00 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -96,19 +104,27 @@
    "result": "won"
   },
   {
-   "when": "Jan 1, 12:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
+   "when": "Jan 1, 10:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "QPR @ Watford · at 73¢",
    "result": "won"
   },
   {
-   "when": "Jan 1, 7:30 AM ET",
+   "when": "Jan 1, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Wolves or draw",
-   "detail": "Wolves @ Millwall · at 74¢",
+   "title": "No draw",
+   "detail": "Stoke @ West Brom · at 72¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 1, 10:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Wrexham or draw",
+   "detail": "Bolton @ Wrexham · at 77¢",
    "result": "lost"
   },
   {
@@ -190,25 +206,16 @@
    "title": "Giannis Antetokounmpo 4+ assists",
    "detail": "Miami @ Oklahoma City · at 74¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 31, 8:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Winnipeg @ Calgary · at 74¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 31, 8:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Calgary +1.5",
-   "detail": "Winnipeg @ Calgary · at 67¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Jan 1, 1:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
   {
    "when": "Jan 1, 1:00 PM ET",
    "emoji": "🐕",
@@ -224,11 +231,18 @@
    "detail": "called at 94¢"
   },
   {
-   "when": "Jan 1, 12:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢"
+   "when": "Jan 1, 10:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "QPR @ Watford · at 73¢"
+  },
+  {
+   "when": "Jan 1, 10:00 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Stoke @ West Brom · at 72¢"
   },
   {
    "when": "Jan 1, 4:15 AM ET",
@@ -294,13 +308,6 @@
    "detail": "Winnipeg @ Calgary · at 67¢"
   },
   {
-   "when": "Dec 31, 7:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Baylor +11.5",
-   "detail": "Baylor @ Missouri · at 77¢"
-  },
-  {
    "when": "Dec 31, 7:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 31, 6:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Utah +1.5",
-   "detail": "Colorado @ Utah · at 69¢"
   }
  ]
 }
