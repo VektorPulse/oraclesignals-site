@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 6:45 AM ET",
+ "updated": "Jan 1, 8:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1696,
+   "won": 1699,
    "lost": 210
   },
   {
@@ -80,28 +80,28 @@
  ],
  "calls": [
   {
-   "when": "Jan 1, 6:45 AM ET",
+   "when": "Jan 1, 8:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 1, 6:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
+   "title": "DOGE UP in 15 minutes",
    "detail": "called at 93¢",
    "result": "won"
   },
   {
-   "when": "Jan 1, 6:15 AM ET",
+   "when": "Jan 1, 8:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 88¢",
-   "result": "lost"
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 1, 7:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
   },
   {
    "when": "Jan 1, 5:00 AM ET",
@@ -210,18 +210,25 @@
  ],
  "wins": [
   {
-   "when": "Jan 1, 6:45 AM ET",
+   "when": "Jan 1, 8:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 85¢"
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 93¢"
   },
   {
-   "when": "Jan 1, 6:30 AM ET",
+   "when": "Jan 1, 8:00 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 93¢"
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Jan 1, 7:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 89¢"
   },
   {
    "when": "Jan 1, 4:15 AM ET",
@@ -313,13 +320,6 @@
    "kind": "NHL",
    "title": "Utah +1.5",
    "detail": "Colorado @ Utah · at 69¢"
-  },
-  {
-   "when": "Dec 31, 5:00 PM ET",
-   "emoji": "🔥",
-   "kind": "Natural gas call",
-   "title": "Natural gas UP in 15 minutes",
-   "detail": "called at 84¢"
   }
  ]
 }
