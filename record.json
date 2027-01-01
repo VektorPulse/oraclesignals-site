@@ -1,9 +1,9 @@
 {
- "updated": "Dec 31, 8:15 PM ET",
+ "updated": "Dec 31, 9:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 995,
+  "won": 996,
   "lost": 113,
   "since": "Oct 8, 2026"
  },
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Dec 31, 9:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
   {
    "when": "Dec 31, 8:15 PM ET",
    "emoji": "🐕",
@@ -198,17 +206,16 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 31, 9:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Dec 31, 9:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
   {
    "when": "Dec 31, 8:15 PM ET",
    "emoji": "🐕",
@@ -309,13 +316,6 @@
   },
   {
    "when": "Dec 31, 9:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Dec 31, 9:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
