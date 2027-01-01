@@ -1,9 +1,9 @@
 {
- "updated": "Jan 1, 12:00 AM ET",
+ "updated": "Jan 1, 1:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 996,
+  "won": 997,
   "lost": 113,
   "since": "Oct 8, 2026"
  },
@@ -60,7 +60,7 @@
    "label": "NBA",
    "emoji": "🏀",
    "won": 544,
-   "lost": 210,
+   "lost": 211,
    "push": 0
   },
   {
@@ -79,6 +79,14 @@
   }
  ],
  "calls": [
+  {
+   "when": "Jan 1, 1:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
   {
    "when": "Jan 1, 12:00 AM ET",
    "emoji": "🐕",
@@ -112,19 +120,19 @@
    "result": "won"
   },
   {
+   "when": "Dec 31, 9:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 222.5 points",
+   "detail": "New York @ Phoenix · at 70¢",
+   "result": "lost"
+  },
+  {
    "when": "Dec 31, 8:15 PM ET",
    "emoji": "🏈",
    "kind": "NFL",
    "title": "Ravens +17.5",
    "detail": "Ravens @ Bengals · at 68¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 31, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Los Angeles −1.5",
-   "detail": "Los Angeles @ New Orleans · at 81¢",
    "result": "won"
   },
   {
@@ -198,17 +206,16 @@
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 84¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 31, 9:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Jan 1, 1:15 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 86¢"
+  },
   {
    "when": "Jan 1, 12:00 AM ET",
    "emoji": "🐕",
@@ -243,13 +250,6 @@
    "kind": "NFL",
    "title": "Ravens +17.5",
    "detail": "Ravens @ Bengals · at 68¢"
-  },
-  {
-   "when": "Dec 31, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Los Angeles −1.5",
-   "detail": "Los Angeles @ New Orleans · at 81¢"
   },
   {
    "when": "Dec 31, 8:00 PM ET",
@@ -301,6 +301,13 @@
    "detail": "called at 94¢"
   },
   {
+   "when": "Dec 31, 6:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Utah +1.5",
+   "detail": "Colorado @ Utah · at 69¢"
+  },
+  {
    "when": "Dec 31, 1:00 PM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -313,13 +320,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 84¢"
-  },
-  {
-   "when": "Dec 31, 9:45 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 86¢"
   }
  ]
 }
