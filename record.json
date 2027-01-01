@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 3:15 PM ET",
+ "updated": "Jan 1, 4:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1707,
+   "won": 1709,
    "lost": 211
   },
   {
@@ -38,14 +38,14 @@
   {
    "label": "College football",
    "emoji": "🎓",
-   "won": 239,
+   "won": 241,
    "lost": 74,
    "push": 0
   },
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 530,
+   "won": 531,
    "lost": 221,
    "push": 0
   },
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Jan 1, 4:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 91¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 1, 3:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
    "when": "Jan 1, 3:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -88,27 +104,27 @@
    "result": "lost"
   },
   {
-   "when": "Jan 1, 3:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 1, 2:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 1, 10:00 AM ET",
+   "when": "Jan 1, 12:30 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "No draw",
-   "detail": "QPR @ Watford · at 73¢",
+   "detail": "Sheffield Utd @ Burnley · at 73¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 1, 12:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Iowa +21.5",
+   "detail": "Iowa @ Notre Dame · at 78¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 1, 12:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Under 56.5 points",
+   "detail": "Iowa @ Notre Dame · at 81¢",
    "result": "won"
   },
   {
@@ -190,45 +206,43 @@
    "title": "Ravens +17.5",
    "detail": "Ravens @ Bengals · at 68¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 31, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Under 236.5 points",
-   "detail": "Miami @ Oklahoma City · at 72¢",
-   "result": "won"
-  },
-  {
-   "when": "Dec 31, 8:00 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Giannis Antetokounmpo 4+ assists",
-   "detail": "Miami @ Oklahoma City · at 74¢",
-   "result": "won"
   }
  ],
  "wins": [
   {
-   "when": "Jan 1, 3:00 PM ET",
+   "when": "Jan 1, 4:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 87¢"
+   "detail": "called at 91¢"
   },
   {
-   "when": "Jan 1, 2:45 PM ET",
+   "when": "Jan 1, 3:30 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢"
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 92¢"
   },
   {
-   "when": "Jan 1, 10:00 AM ET",
+   "when": "Jan 1, 12:30 PM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "No draw",
-   "detail": "QPR @ Watford · at 73¢"
+   "detail": "Sheffield Utd @ Burnley · at 73¢"
+  },
+  {
+   "when": "Jan 1, 12:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Iowa +21.5",
+   "detail": "Iowa @ Notre Dame · at 78¢"
+  },
+  {
+   "when": "Jan 1, 12:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Under 56.5 points",
+   "detail": "Iowa @ Notre Dame · at 81¢"
   },
   {
    "when": "Jan 1, 10:00 AM ET",
@@ -292,20 +306,6 @@
    "kind": "NHL",
    "title": "Under 7.5 goals",
    "detail": "Winnipeg @ Calgary · at 74¢"
-  },
-  {
-   "when": "Dec 31, 8:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Calgary +1.5",
-   "detail": "Winnipeg @ Calgary · at 67¢"
-  },
-  {
-   "when": "Dec 31, 7:30 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Baylor +11.5",
-   "detail": "Baylor @ Missouri · at 77¢"
   },
   {
    "when": "Dec 31, 7:00 PM ET",
