@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 8:15 PM ET",
+ "updated": "Jan 1, 10:00 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1715,
+   "won": 1717,
    "lost": 211
   },
   {
@@ -73,12 +73,28 @@
   {
    "label": "NHL",
    "emoji": "🏒",
-   "won": 322,
-   "lost": 129,
+   "won": 323,
+   "lost": 130,
    "push": 0
   }
  ],
  "calls": [
+  {
+   "when": "Jan 1, 10:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 1, 9:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "won"
+  },
   {
    "when": "Jan 1, 8:15 PM ET",
    "emoji": "🐕",
@@ -88,19 +104,19 @@
    "result": "won"
   },
   {
-   "when": "Jan 1, 7:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢",
-   "result": "won"
+   "when": "Jan 1, 6:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Pittsburgh +2.5",
+   "detail": "Minnesota @ Pittsburgh · at 69¢",
+   "result": "lost"
   },
   {
-   "when": "Jan 1, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
+   "when": "Jan 1, 6:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Minnesota @ Pittsburgh · at 70¢",
    "result": "won"
   },
   {
@@ -125,22 +141,6 @@
    "kind": "College football",
    "title": "Under 59.5 points",
    "detail": "BYU @ Georgia · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 1, 4:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Anaheim +1.5",
-   "detail": "New Jersey @ Anaheim · at 65¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 1, 4:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "San Jose +1.5",
-   "detail": "Philadelphia @ San Jose · at 74¢",
    "result": "won"
   },
   {
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Jan 1, 10:00 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
+   "when": "Jan 1, 9:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢"
+  },
+  {
    "when": "Jan 1, 8:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -217,18 +231,11 @@
    "detail": "called at 86¢"
   },
   {
-   "when": "Jan 1, 7:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 86¢"
-  },
-  {
-   "when": "Jan 1, 7:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢"
+   "when": "Jan 1, 6:00 PM ET",
+   "emoji": "🏒",
+   "kind": "NHL",
+   "title": "Under 7.5 goals",
+   "detail": "Minnesota @ Pittsburgh · at 70¢"
   },
   {
    "when": "Jan 1, 5:00 PM ET",
@@ -255,20 +262,6 @@
    "when": "Jan 1, 4:00 PM ET",
    "emoji": "🏒",
    "kind": "NHL",
-   "title": "Anaheim +1.5",
-   "detail": "New Jersey @ Anaheim · at 65¢"
-  },
-  {
-   "when": "Jan 1, 4:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "San Jose +1.5",
-   "detail": "Philadelphia @ San Jose · at 74¢"
-  },
-  {
-   "when": "Jan 1, 4:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
    "title": "Under 7.5 goals",
    "detail": "Philadelphia @ San Jose · at 75¢"
   },
@@ -278,6 +271,13 @@
    "kind": "Soccer",
    "title": "No draw",
    "detail": "Sheffield Utd @ Burnley · at 73¢"
+  },
+  {
+   "when": "Jan 1, 12:00 PM ET",
+   "emoji": "🎓",
+   "kind": "College football",
+   "title": "Under 56.5 points",
+   "detail": "Iowa @ Notre Dame · at 81¢"
   },
   {
    "when": "Jan 1, 4:15 AM ET",
