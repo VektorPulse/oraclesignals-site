@@ -1,9 +1,9 @@
 {
- "updated": "Jan 1, 11:45 PM ET",
+ "updated": "Jan 2, 1:00 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 999,
+  "won": 1000,
   "lost": 115,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1720,
+   "won": 1721,
    "lost": 211
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 550,
+   "won": 551,
    "lost": 212,
    "push": 0
   },
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Jan 2, 1:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 2, 12:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
    "when": "Jan 1, 11:45 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -96,11 +112,11 @@
    "result": "won"
   },
   {
-   "when": "Jan 1, 10:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢",
+   "when": "Jan 1, 9:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 234.5 points",
+   "detail": "Boston @ Utah · at 72¢",
    "result": "won"
   },
   {
@@ -117,14 +133,6 @@
    "kind": "NBA",
    "title": "Philadelphia −1.5",
    "detail": "Philadelphia @ Milwaukee · at 85¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 1, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 208.5 points",
-   "detail": "LA @ Toronto · at 75¢",
    "result": "won"
   },
   {
@@ -198,17 +206,23 @@
    "title": "BTC UP in 15 minutes",
    "detail": "called at 86¢",
    "result": "won"
-  },
-  {
-   "when": "Dec 31, 9:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Jan 2, 1:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 86¢"
+  },
+  {
+   "when": "Jan 2, 12:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
   {
    "when": "Jan 1, 11:45 PM ET",
    "emoji": "🐕",
@@ -224,11 +238,11 @@
    "detail": "called at 95¢"
   },
   {
-   "when": "Jan 1, 10:30 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢"
+   "when": "Jan 1, 9:30 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Under 234.5 points",
+   "detail": "Boston @ Utah · at 72¢"
   },
   {
    "when": "Jan 1, 8:00 PM ET",
@@ -243,13 +257,6 @@
    "kind": "NBA",
    "title": "Philadelphia −1.5",
    "detail": "Philadelphia @ Milwaukee · at 85¢"
-  },
-  {
-   "when": "Jan 1, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Over 208.5 points",
-   "detail": "LA @ Toronto · at 75¢"
   },
   {
    "when": "Jan 1, 6:00 PM ET",
@@ -312,13 +319,6 @@
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
-   "detail": "called at 94¢"
-  },
-  {
-   "when": "Dec 31, 6:15 PM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢"
   }
  ]
