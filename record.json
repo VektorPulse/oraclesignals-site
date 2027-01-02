@@ -1,9 +1,9 @@
 {
- "updated": "Jan 2, 10:15 AM ET",
+ "updated": "Jan 2, 11:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 1005,
+  "won": 1006,
   "lost": 115,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1734,
+   "won": 1736,
    "lost": 213
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 532,
+   "won": 533,
    "lost": 222,
    "push": 0
   },
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Jan 2, 11:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 2, 11:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 94¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 2, 10:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
    "when": "Jan 2, 10:15 AM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -96,14 +120,6 @@
    "result": "won"
   },
   {
-   "when": "Jan 2, 9:45 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 84¢",
-   "result": "lost"
-  },
-  {
    "when": "Jan 2, 9:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -112,11 +128,11 @@
    "result": "won"
   },
   {
-   "when": "Jan 2, 8:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢",
+   "when": "Jan 2, 7:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Brighton or draw",
+   "detail": "Man Utd @ Brighton · at 77¢",
    "result": "won"
   },
   {
@@ -149,14 +165,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 2, 1:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 86¢",
    "result": "won"
   },
   {
@@ -198,17 +206,30 @@
    "title": "Under 7.5 goals",
    "detail": "Minnesota @ Pittsburgh · at 70¢",
    "result": "won"
-  },
-  {
-   "when": "Jan 1, 4:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Georgia −10.5",
-   "detail": "BYU @ Georgia · at 67¢",
-   "result": "won"
   }
  ],
  "wins": [
+  {
+   "when": "Jan 2, 11:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Jan 2, 11:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC UP in 15 minutes",
+   "detail": "called at 94¢"
+  },
+  {
+   "when": "Jan 2, 10:30 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
   {
    "when": "Jan 2, 10:15 AM ET",
    "emoji": "🐕",
@@ -231,11 +252,11 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Jan 2, 8:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 90¢"
+   "when": "Jan 2, 7:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "Brighton or draw",
+   "detail": "Man Utd @ Brighton · at 77¢"
   },
   {
    "when": "Jan 2, 6:45 AM ET",
@@ -264,13 +285,6 @@
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 94¢"
-  },
-  {
-   "when": "Jan 2, 1:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 86¢"
   },
   {
    "when": "Jan 1, 9:30 PM ET",
@@ -306,20 +320,6 @@
    "kind": "College football",
    "title": "Georgia −10.5",
    "detail": "BYU @ Georgia · at 67¢"
-  },
-  {
-   "when": "Jan 1, 4:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Under 59.5 points",
-   "detail": "BYU @ Georgia · at 75¢"
-  },
-  {
-   "when": "Jan 1, 4:00 PM ET",
-   "emoji": "🏒",
-   "kind": "NHL",
-   "title": "Under 7.5 goals",
-   "detail": "Philadelphia @ San Jose · at 75¢"
   }
  ]
 }
