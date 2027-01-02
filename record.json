@@ -1,5 +1,5 @@
 {
- "updated": "Jan 1, 11:15 PM ET",
+ "updated": "Jan 1, 11:45 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1719,
+   "won": 1720,
    "lost": 211
   },
   {
@@ -59,7 +59,7 @@
   {
    "label": "NBA",
    "emoji": "🏀",
-   "won": 547,
+   "won": 550,
    "lost": 212,
    "push": 0
   },
@@ -80,6 +80,14 @@
  ],
  "calls": [
   {
+   "when": "Jan 1, 11:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢",
+   "result": "won"
+  },
+  {
    "when": "Jan 1, 11:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -96,28 +104,20 @@
    "result": "won"
   },
   {
-   "when": "Jan 1, 10:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢",
+   "when": "Jan 1, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Kel'el Ware 8+ rebounds",
+   "detail": "Philadelphia @ Milwaukee · at 75¢",
    "result": "won"
   },
   {
-   "when": "Jan 1, 7:30 PM ET",
+   "when": "Jan 1, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Detroit +3.5",
-   "detail": "Orlando @ Detroit · at 77¢",
+   "title": "Philadelphia −1.5",
+   "detail": "Philadelphia @ Milwaukee · at 85¢",
    "result": "won"
-  },
-  {
-   "when": "Jan 1, 7:30 PM ET",
-   "emoji": "🏀",
-   "kind": "NBA",
-   "title": "Tristan da Silva 2+ threes",
-   "detail": "Orlando @ Detroit · at 74¢",
-   "result": "lost"
   },
   {
    "when": "Jan 1, 7:30 PM ET",
@@ -210,6 +210,13 @@
  ],
  "wins": [
   {
+   "when": "Jan 1, 11:45 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 93¢"
+  },
+  {
    "when": "Jan 1, 11:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -224,18 +231,18 @@
    "detail": "called at 92¢"
   },
   {
-   "when": "Jan 1, 10:00 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
-   "when": "Jan 1, 7:30 PM ET",
+   "when": "Jan 1, 8:00 PM ET",
    "emoji": "🏀",
    "kind": "NBA",
-   "title": "Detroit +3.5",
-   "detail": "Orlando @ Detroit · at 77¢"
+   "title": "Kel'el Ware 8+ rebounds",
+   "detail": "Philadelphia @ Milwaukee · at 75¢"
+  },
+  {
+   "when": "Jan 1, 8:00 PM ET",
+   "emoji": "🏀",
+   "kind": "NBA",
+   "title": "Philadelphia −1.5",
+   "detail": "Philadelphia @ Milwaukee · at 85¢"
   },
   {
    "when": "Jan 1, 7:30 PM ET",
@@ -271,13 +278,6 @@
    "kind": "NHL",
    "title": "Under 7.5 goals",
    "detail": "Philadelphia @ San Jose · at 75¢"
-  },
-  {
-   "when": "Jan 1, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Sheffield Utd @ Burnley · at 73¢"
   },
   {
    "when": "Jan 1, 4:15 AM ET",
