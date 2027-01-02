@@ -1,5 +1,5 @@
 {
- "updated": "Jan 2, 6:45 AM ET",
+ "updated": "Jan 2, 8:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1730,
+   "won": 1732,
    "lost": 212
   },
   {
@@ -80,6 +80,22 @@
  ],
  "calls": [
   {
+   "when": "Jan 2, 8:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 2, 8:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
    "when": "Jan 2, 6:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -92,22 +108,6 @@
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 2, 6:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 85¢",
-   "result": "lost"
-  },
-  {
-   "when": "Jan 2, 5:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
    "detail": "called at 89¢",
    "result": "won"
   },
@@ -210,6 +210,20 @@
  ],
  "wins": [
   {
+   "when": "Jan 2, 8:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Jan 2, 8:00 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 87¢"
+  },
+  {
    "when": "Jan 2, 6:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -221,13 +235,6 @@
    "emoji": "🐕",
    "kind": "DOGE call",
    "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Jan 2, 5:30 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
    "detail": "called at 89¢"
   },
   {
@@ -299,13 +306,6 @@
    "kind": "NHL",
    "title": "Under 7.5 goals",
    "detail": "Philadelphia @ San Jose · at 75¢"
-  },
-  {
-   "when": "Jan 1, 12:30 PM ET",
-   "emoji": "⚽",
-   "kind": "Soccer",
-   "title": "No draw",
-   "detail": "Sheffield Utd @ Burnley · at 73¢"
   },
   {
    "when": "Jan 1, 4:15 AM ET",
