@@ -1,9 +1,9 @@
 {
- "updated": "Jan 2, 9:00 AM ET",
+ "updated": "Jan 2, 10:15 AM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 1004,
+  "won": 1005,
   "lost": 115,
   "since": "Oct 8, 2026"
  },
@@ -17,8 +17,8 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1733,
-   "lost": 212
+   "won": 1734,
+   "lost": 213
   },
   {
    "label": "Natural gas 15-minute calls",
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 531,
+   "won": 532,
    "lost": 222,
    "push": 0
   },
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Jan 2, 10:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 2, 10:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 87¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 2, 9:45 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 84¢",
+   "result": "lost"
+  },
+  {
    "when": "Jan 2, 9:00 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
@@ -96,27 +120,19 @@
    "result": "won"
   },
   {
-   "when": "Jan 2, 8:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 2, 8:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢",
-   "result": "won"
-  },
-  {
    "when": "Jan 2, 6:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 2, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Genoa @ Cagliari · at 68¢",
    "result": "won"
   },
   {
@@ -190,25 +206,23 @@
    "title": "Georgia −10.5",
    "detail": "BYU @ Georgia · at 67¢",
    "result": "won"
-  },
-  {
-   "when": "Jan 1, 4:00 PM ET",
-   "emoji": "🎓",
-   "kind": "College football",
-   "title": "Under 59.5 points",
-   "detail": "BYU @ Georgia · at 75¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 1, 5:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 90¢",
-   "result": "lost"
   }
  ],
  "wins": [
+  {
+   "when": "Jan 2, 10:15 AM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 85¢"
+  },
+  {
+   "when": "Jan 2, 10:00 AM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 87¢"
+  },
   {
    "when": "Jan 2, 9:00 AM ET",
    "emoji": "₿",
@@ -224,25 +238,18 @@
    "detail": "called at 90¢"
   },
   {
-   "when": "Jan 2, 8:15 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE DOWN in 15 minutes",
-   "detail": "called at 89¢"
-  },
-  {
-   "when": "Jan 2, 8:00 AM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢"
-  },
-  {
    "when": "Jan 2, 6:45 AM ET",
    "emoji": "₿",
    "kind": "BTC call",
    "title": "BTC DOWN in 15 minutes",
    "detail": "called at 85¢"
+  },
+  {
+   "when": "Jan 2, 6:30 AM ET",
+   "emoji": "⚽",
+   "kind": "Soccer",
+   "title": "No draw",
+   "detail": "Genoa @ Cagliari · at 68¢"
   },
   {
    "when": "Jan 2, 3:15 AM ET",
@@ -313,13 +320,6 @@
    "kind": "NHL",
    "title": "Under 7.5 goals",
    "detail": "Philadelphia @ San Jose · at 75¢"
-  },
-  {
-   "when": "Jan 1, 4:15 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC UP in 15 minutes",
-   "detail": "called at 88¢"
   }
  ]
 }
