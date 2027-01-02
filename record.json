@@ -1,9 +1,9 @@
 {
- "updated": "Jan 2, 1:15 PM ET",
+ "updated": "Jan 2, 2:15 PM ET",
  "btc": {
   "label": "BTC 15-minute calls",
   "emoji": "📡",
-  "won": 1009,
+  "won": 1010,
   "lost": 115,
   "since": "Oct 8, 2026"
  },
@@ -17,7 +17,7 @@
   {
    "label": "DOGE 15-minute calls",
    "emoji": "🐕",
-   "won": 1740,
+   "won": 1742,
    "lost": 213
   },
   {
@@ -45,7 +45,7 @@
   {
    "label": "Soccer",
    "emoji": "⚽",
-   "won": 536,
+   "won": 542,
    "lost": 222,
    "push": 0
   },
@@ -80,6 +80,30 @@
  ],
  "calls": [
   {
+   "when": "Jan 2, 2:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 89¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 2, 2:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 88¢",
+   "result": "won"
+  },
+  {
+   "when": "Jan 2, 1:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢",
+   "result": "won"
+  },
+  {
    "when": "Jan 2, 1:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -93,22 +117,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 2, 12:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 2, 12:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢",
    "result": "won"
   },
   {
@@ -144,35 +152,27 @@
    "result": "won"
   },
   {
-   "when": "Jan 2, 9:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 92¢",
-   "result": "won"
-  },
-  {
-   "when": "Jan 2, 9:00 AM ET",
+   "when": "Jan 2, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "No draw",
-   "detail": "Lazio @ Fiorentina · at 76¢",
+   "detail": "Fulham @ Nottm Forest · at 73¢",
    "result": "won"
   },
   {
-   "when": "Jan 2, 9:00 AM ET",
+   "when": "Jan 2, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Fiorentina +1.5",
-   "detail": "Lazio @ Fiorentina · at 74¢",
+   "title": "Fulham +1.5",
+   "detail": "Fulham @ Nottm Forest · at 74¢",
    "result": "won"
   },
   {
-   "when": "Jan 2, 9:00 AM ET",
+   "when": "Jan 2, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Torino or draw",
-   "detail": "Venezia @ Torino · at 72¢",
+   "title": "Hull +1.5",
+   "detail": "Hull @ Sunderland · at 78¢",
    "result": "won"
   },
   {
@@ -210,6 +210,27 @@
  ],
  "wins": [
   {
+   "when": "Jan 2, 2:15 PM ET",
+   "emoji": "₿",
+   "kind": "BTC call",
+   "title": "BTC DOWN in 15 minutes",
+   "detail": "called at 89¢"
+  },
+  {
+   "when": "Jan 2, 2:15 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE DOWN in 15 minutes",
+   "detail": "called at 88¢"
+  },
+  {
+   "when": "Jan 2, 1:30 PM ET",
+   "emoji": "🐕",
+   "kind": "DOGE call",
+   "title": "DOGE UP in 15 minutes",
+   "detail": "called at 92¢"
+  },
+  {
    "when": "Jan 2, 1:15 PM ET",
    "emoji": "🐕",
    "kind": "DOGE call",
@@ -222,20 +243,6 @@
    "kind": "BTC call",
    "title": "BTC UP in 15 minutes",
    "detail": "called at 92¢"
-  },
-  {
-   "when": "Jan 2, 12:45 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
-   "when": "Jan 2, 12:15 PM ET",
-   "emoji": "🐕",
-   "kind": "DOGE call",
-   "title": "DOGE UP in 15 minutes",
-   "detail": "called at 87¢"
   },
   {
    "when": "Jan 2, 11:45 AM ET",
@@ -266,32 +273,25 @@
    "detail": "called at 87¢"
   },
   {
-   "when": "Jan 2, 9:00 AM ET",
-   "emoji": "₿",
-   "kind": "BTC call",
-   "title": "BTC DOWN in 15 minutes",
-   "detail": "called at 92¢"
-  },
-  {
-   "when": "Jan 2, 9:00 AM ET",
+   "when": "Jan 2, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
    "title": "No draw",
-   "detail": "Lazio @ Fiorentina · at 76¢"
+   "detail": "Fulham @ Nottm Forest · at 73¢"
   },
   {
-   "when": "Jan 2, 9:00 AM ET",
+   "when": "Jan 2, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Fiorentina +1.5",
-   "detail": "Lazio @ Fiorentina · at 74¢"
+   "title": "Fulham +1.5",
+   "detail": "Fulham @ Nottm Forest · at 74¢"
   },
   {
-   "when": "Jan 2, 9:00 AM ET",
+   "when": "Jan 2, 10:00 AM ET",
    "emoji": "⚽",
    "kind": "Soccer",
-   "title": "Torino or draw",
-   "detail": "Venezia @ Torino · at 72¢"
+   "title": "Hull +1.5",
+   "detail": "Hull @ Sunderland · at 78¢"
   },
   {
    "when": "Jan 1, 9:30 PM ET",
